@@ -3021,8 +3021,8 @@
   },
   {
   "name": "Luigi's Purple Coins",
-  "requires": "Puprles when I figure them out",
-  "region": "Toy Time P - ",
+  "requires": "|Purples when I figure them out| and |Has Long Jump| and (|Has Air Spin| or |Hard Logic|)",
+  "region": "Toy Time P - Luigi",
   "category": [
     "Engine",
     "Power Stars"
@@ -3032,7 +3032,7 @@
   {
     "name": "Toy Time Purple Luigi's Fist 1-Up",
     "requires": "",
-    "region": "Toy Time P - ",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Engine",
       "1-Ups"
@@ -3582,7 +3582,7 @@
   {
     "name": "The Sinking Lava Spire",
     "requires": "{OptOne(|Spin|)} AND {OptOne(|Pull Stars|)} AND (({OptOne(|Ground Pound|)} AND {OptOne(|Wall Jump|)}) OR {YamlEnabled(Advanced_Logic)})",
-    "region": "Melty Molten Galaxy (52)",
+    "region": "Melty Molten ",
     "category": [
       "Garden",
       "Power Stars"
@@ -16152,9 +16152,9 @@
     "sort-key": "row-10-1119"
   },
   {
-    "name": "Toy Time Left Leg Purple Coin #1",
+    "name": "Toy Time - Left Leg Purple Coin #1",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16162,9 +16162,9 @@
     "sort-key": "row-10-1727"
   },
   {
-    "name": "Toy Time Left Leg Purple Coin #2",
+    "name": "Toy Time - Left Leg Purple Coin #2",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16172,9 +16172,9 @@
     "sort-key": "row-10-1728"
   },
   {
-    "name": "Toy Time Left Leg Purple Coin #3",
+    "name": "Toy Time - Left Leg Purple Coin #3",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16182,9 +16182,9 @@
     "sort-key": "row-10-1729"
   },
   {
-    "name": "Toy Time Left Leg Purple Coin #4",
+    "name": "Toy Time - Left Leg Purple Coin #4",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16192,9 +16192,9 @@
     "sort-key": "row-10-1730"
   },
   {
-    "name": "Toy Time Left Leg Purple Coin #5",
+    "name": "Toy Time - Left Leg Purple Coin #5",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16202,9 +16202,9 @@
     "sort-key": "row-10-1731"
   },
   {
-    "name": "Toy Time Left Leg Purple Coin #6",
+    "name": "Toy Time - Left Leg Purple Coin #6",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16212,9 +16212,9 @@
     "sort-key": "row-10-1732"
   },
   {
-    "name": "Toy Time Left Leg Purple Coin #7",
+    "name": "Toy Time - Left Leg Purple Coin #7",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16222,9 +16222,9 @@
     "sort-key": "row-10-1733"
   },
   {
-    "name": "Toy Time Left Leg Purple Coin in Air #1",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Left Leg Purple Coin in Air #1",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Mostly Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16232,9 +16232,9 @@
     "sort-key": "row-10-1734"
   },
   {
-    "name": "Toy Time Left Leg Purple Coin in Air #2",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Left Leg Purple Coin in Air #2",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Mostly Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16242,9 +16242,9 @@
     "sort-key": "row-10-1735"
   },
   {
-    "name": "Toy Time Left Leg Purple Coin in Air #3",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Left Leg Purple Coin in Air #3",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Mostly Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16252,9 +16252,9 @@
     "sort-key": "row-10-1736"
   },
   {
-    "name": "Toy Time Left Leg Purple Coin in Air #4",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Left Leg Purple Coin in Air #4",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Mostly Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16262,9 +16262,9 @@
     "sort-key": "row-10-1737"
   },
   {
-    "name": "Toy Time Left Leg Purple Coin in Air #5",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Left Leg Purple Coin in Air #5",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Mostly Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16272,9 +16272,9 @@
     "sort-key": "row-10-1738"
   },
   {
-    "name": "Toy Time Left Leg Purple Coin in Air #6",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Left Leg Purple Coin in Air #6",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Mostly Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16282,9 +16282,9 @@
     "sort-key": "row-10-1739"
   },
   {
-    "name": "Toy Time Left Leg Purple Coin in Air #7",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Left Leg Purple Coin in Air #7",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Mostly Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16292,9 +16292,9 @@
     "sort-key": "row-10-1740"
   },
   {
-    "name": "Toy Time Left Leg Purple Coin in Air #8",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Left Leg Purple Coin in Air #8",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Mostly Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16302,9 +16302,9 @@
     "sort-key": "row-10-1741"
   },
   {
-    "name": "Toy Time Left Leg Purple Coin in Air #9",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Left Leg Purple Coin in Air #9",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Mostly Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16312,9 +16312,9 @@
     "sort-key": "row-10-1742"
   },
   {
-    "name": "Toy Time Left Hand Purple Coin #1",
+    "name": "Toy Time - Left Hand Purple Coin #1",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16322,9 +16322,9 @@
     "sort-key": "row-10-1743"
   },
   {
-    "name": "Toy Time Left Hand Purple Coin #2",
+    "name": "Toy Time - Left Hand Purple Coin #2",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16332,9 +16332,9 @@
     "sort-key": "row-10-1744"
   },
   {
-    "name": "Toy Time Left Hand Purple Coin #3",
+    "name": "Toy Time - Left Hand Purple Coin #3",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16342,9 +16342,9 @@
     "sort-key": "row-10-1745"
   },
   {
-    "name": "Toy Time Left Hand Purple Coin #4",
+    "name": "Toy Time - Left Hand Purple Coin #4",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16352,9 +16352,9 @@
     "sort-key": "row-10-1746"
   },
   {
-    "name": "Toy Time Left Hand Purple Coin #5",
+    "name": "Toy Time - Left Hand Purple Coin #5",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16362,9 +16362,9 @@
     "sort-key": "row-10-1747"
   },
   {
-    "name": "Toy Time Left Arm Purple Coin #1",
+    "name": "Toy Time - Left Arm Purple Coin #1",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16372,9 +16372,9 @@
     "sort-key": "row-10-1748"
   },
   {
-    "name": "Toy Time Left Arm Purple Coin #2",
+    "name": "Toy Time - Left Arm Purple Coin #2",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16382,9 +16382,9 @@
     "sort-key": "row-10-1749"
   },
   {
-    "name": "Toy Time Left Arm Purple Coin #3",
+    "name": "Toy Time - Left Arm Purple Coin #3",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16392,9 +16392,9 @@
     "sort-key": "row-10-1750"
   },
   {
-    "name": "Toy Time Left Arm Purple Coin #4",
+    "name": "Toy Time - Left Arm Purple Coin #4",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16402,9 +16402,9 @@
     "sort-key": "row-10-1751"
   },
   {
-    "name": "Toy Time Left Arm Purple Coin #5",
+    "name": "Toy Time - Left Arm Purple Coin #5",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16412,9 +16412,9 @@
     "sort-key": "row-10-1752"
   },
   {
-    "name": "Toy Time Left Arm Purple Coin #6",
+    "name": "Toy Time - Left Arm Purple Coin #6",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16422,9 +16422,9 @@
     "sort-key": "row-10-1753"
   },
   {
-    "name": "Toy Time Left Elbow Cluster Purple Coin #1",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Left Elbow Cluster Purple Coin #1",
+    "requires": "",
+    "region": "Toy Time P - Off the Side",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16432,9 +16432,9 @@
     "sort-key": "row-10-1754"
   },
   {
-    "name": "Toy Time Left Elbow Cluster Purple Coin #2",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Left Elbow Cluster Purple Coin #2",
+    "requires": "",
+    "region": "Toy Time P - Off the Side",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16442,9 +16442,9 @@
     "sort-key": "row-10-1755"
   },
   {
-    "name": "Toy Time Left Elbow Cluster Purple Coin #3",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Left Elbow Cluster Purple Coin #3",
+    "requires": "",
+    "region": "Toy Time P - Off the Side",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16452,9 +16452,9 @@
     "sort-key": "row-10-1756"
   },
   {
-    "name": "Toy Time Left Elbow Cluster Purple Coin #4",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Left Elbow Cluster Purple Coin #4",
+    "requires": "",
+    "region": "Toy Time P - Off the Side",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16462,9 +16462,9 @@
     "sort-key": "row-10-1757"
   },
   {
-    "name": "Toy Time Left Elbow Cluster Purple Coin #5",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Left Elbow Cluster Purple Coin #5",
+    "requires": "",
+    "region": "Toy Time P - Off the Side",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16472,9 +16472,9 @@
     "sort-key": "row-10-1758"
   },
   {
-    "name": "Toy Time Left Shoulder Long Jump Purple Coin #1",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Left Shoulder Long Jump Purple Coin #1",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Mostly Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16482,9 +16482,9 @@
     "sort-key": "row-10-1759"
   },
   {
-    "name": "Toy Time Left Shoulder Long Jump Purple Coin #2",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Left Shoulder Long Jump Purple Coin #2",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Mostly Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16492,9 +16492,9 @@
     "sort-key": "row-10-1760"
   },
   {
-    "name": "Toy Time Left Shoulder Long Jump Purple Coin #3",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Left Shoulder Long Jump Purple Coin #3",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Mostly Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16502,9 +16502,9 @@
     "sort-key": "row-10-1761"
   },
   {
-    "name": "Toy Time Left Shoulder Long Jump Purple Coin #4",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Left Shoulder Long Jump Purple Coin #4",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Mostly Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16512,9 +16512,9 @@
     "sort-key": "row-10-1762"
   },
   {
-    "name": "Toy Time Left Shoulder Long Jump Purple Coin #5",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Left Shoulder Long Jump Purple Coin #5",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Mostly Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16522,9 +16522,9 @@
     "sort-key": "row-10-1763"
   },
   {
-    "name": "Toy Time Left Shoulder Long Jump Purple Coin #6",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Left Shoulder Long Jump Purple Coin #6",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Mostly Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16532,9 +16532,9 @@
     "sort-key": "row-10-1764"
   },
   {
-    "name": "Toy Time Purple Coin In Air Above Left Shoulder #1",
+    "name": "Toy Time - Purple Coin In Air Above Left Shoulder #1",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Long Jump Mostly Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16542,9 +16542,9 @@
     "sort-key": "row-10-1765"
   },
   {
-    "name": "Toy Time Purple Coin In Air Above Left Shoulder #2",
+    "name": "Toy Time - Purple Coin In Air Above Left Shoulder #2",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16552,9 +16552,9 @@
     "sort-key": "row-10-1766"
   },
   {
-    "name": "Toy Time Back of Head Purple Coin#1",
+    "name": "Toy Time - Back of Head Purple Coin#1",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16562,9 +16562,9 @@
     "sort-key": "row-10-1767"
   },
   {
-    "name": "Toy Time Back of Head Purple Coin#2",
+    "name": "Toy Time - Back of Head Purple Coin#2",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16572,9 +16572,9 @@
     "sort-key": "row-10-1768"
   },
   {
-    "name": "Toy Time Back of Head Purple Coin#3",
+    "name": "Toy Time - Back of Head Purple Coin#3",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16582,9 +16582,9 @@
     "sort-key": "row-10-1769"
   },
   {
-    "name": "Toy Time Back of Head Purple Coin#4",
+    "name": "Toy Time - Back of Head Purple Coin#4",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16592,9 +16592,9 @@
     "sort-key": "row-10-1770"
   },
   {
-    "name": "Toy Time Back of Head Purple Coin#5",
+    "name": "Toy Time - Back of Head Purple Coin#5",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16602,9 +16602,9 @@
     "sort-key": "row-10-1771"
   },
   {
-    "name": "Toy Time Back of Head Purple Coin#6",
+    "name": "Toy Time - Back of Head Purple Coin#6",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16612,9 +16612,9 @@
     "sort-key": "row-10-1772"
   },
   {
-    "name": "Toy Time Back of Head Purple Coin#7",
+    "name": "Toy Time - Back of Head Purple Coin#7",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16622,9 +16622,9 @@
     "sort-key": "row-10-1773"
   },
   {
-    "name": "Toy Time Back of Head Purple Coin#9",
+    "name": "Toy Time - Back of Head Purple Coin#9",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16632,9 +16632,9 @@
     "sort-key": "row-10-1774"
   },
   {
-    "name": "Toy Time Back of Head Cluster Purple Coin #1",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Back of Head Cluster Purple Coin #1",
+    "requires": "",
+    "region": "Toy Time P - Off the Side",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16642,9 +16642,9 @@
     "sort-key": "row-10-1775"
   },
   {
-    "name": "Toy Time Back of Head Cluster Purple Coin #2",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Back of Head Cluster Purple Coin #2",
+    "requires": "",
+    "region": "Toy Time P - Off the Side",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16652,9 +16652,9 @@
     "sort-key": "row-10-1776"
   },
   {
-    "name": "Toy Time Back of Head Cluster Purple Coin #3",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Back of Head Cluster Purple Coin #3",
+    "requires": "",
+    "region": "Toy Time P - Off the Side",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16662,9 +16662,9 @@
     "sort-key": "row-10-1777"
   },
   {
-    "name": "Toy Time Back of Head Cluster Purple Coin #4",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Back of Head Cluster Purple Coin #4",
+    "requires": "",
+    "region": "Toy Time P - Off the Side",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16672,9 +16672,9 @@
     "sort-key": "row-10-1778"
   },
   {
-    "name": "Toy Time Back of Head Cluster Purple Coin #5",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Back of Head Cluster Purple Coin #5",
+    "requires": "",
+    "region": "Toy Time P - Off the Side",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16682,9 +16682,9 @@
     "sort-key": "row-10-1779"
   },
   {
-    "name": "Toy Time Face Purple Coin #1",
+    "name": "Toy Time - Face Purple Coin #1",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16692,9 +16692,9 @@
     "sort-key": "row-10-1780"
   },
   {
-    "name": "Toy Time Face Purple Coin #2",
+    "name": "Toy Time - Face Purple Coin #2",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16702,9 +16702,9 @@
     "sort-key": "row-10-1781"
   },
   {
-    "name": "Toy Time Face Purple Coin #3",
+    "name": "Toy Time - Face Purple Coin #3",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16712,9 +16712,9 @@
     "sort-key": "row-10-1782"
   },
   {
-    "name": "Toy Time Face Purple Coin #4",
+    "name": "Toy Time - Face Purple Coin #4",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16722,9 +16722,9 @@
     "sort-key": "row-10-1783"
   },
   {
-    "name": "Toy Time Face Purple Coin #5",
+    "name": "Toy Time - Face Purple Coin #5",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16732,9 +16732,9 @@
     "sort-key": "row-10-1784"
   },
   {
-    "name": "Toy Time Face Purple Coin #6",
+    "name": "Toy Time - Face Purple Coin #6",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16742,9 +16742,9 @@
     "sort-key": "row-10-1785"
   },
   {
-    "name": "Toy Time Face Purple Coin #7",
+    "name": "Toy Time - Face Purple Coin #7",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16752,9 +16752,9 @@
     "sort-key": "row-10-1786"
   },
   {
-    "name": "Toy Time Face Purple Coin #8",
+    "name": "Toy Time - Face Purple Coin #8",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16762,9 +16762,9 @@
     "sort-key": "row-10-1787"
   },
   {
-    "name": "Toy Time Face Purple Coin #9",
+    "name": "Toy Time - Face Purple Coin #9",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16772,9 +16772,9 @@
     "sort-key": "row-10-1788"
   },
   {
-    "name": "Toy Time Face Purple Coin #10",
+    "name": "Toy Time - Face Purple Coin #10",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16782,9 +16782,9 @@
     "sort-key": "row-10-1789"
   },
   {
-    "name": "Toy Time Face Purple Coin #11",
+    "name": "Toy Time - Face Purple Coin #11",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16792,9 +16792,9 @@
     "sort-key": "row-10-1790"
   },
   {
-    "name": "Toy Time Face Purple Coin #12",
+    "name": "Toy Time - Face Purple Coin #12",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16802,9 +16802,9 @@
     "sort-key": "row-10-1791"
   },
   {
-    "name": "Toy Time Face Purple Coin #13",
+    "name": "Toy Time - Face Purple Coin #13",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16812,9 +16812,9 @@
     "sort-key": "row-10-1792"
   },
   {
-    "name": "Toy Time Face Purple Coin #14",
+    "name": "Toy Time - Face Purple Coin #14",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16822,9 +16822,9 @@
     "sort-key": "row-10-1793"
   },
   {
-    "name": "Toy Time Face Purple Coin #15",
+    "name": "Toy Time - Face Purple Coin #15",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16832,9 +16832,9 @@
     "sort-key": "row-10-1794"
   },
   {
-    "name": "Toy Time Face Purple Coin #16",
+    "name": "Toy Time - Face Purple Coin #16",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16842,9 +16842,9 @@
     "sort-key": "row-10-1795"
   },
   {
-    "name": "Toy Time Right Arm Purple Coin #1",
+    "name": "Toy Time - Right Arm Purple Coin #1",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16852,9 +16852,9 @@
     "sort-key": "row-10-1796"
   },
   {
-    "name": "Toy Time Right Arm Purple Coin #2",
+    "name": "Toy Time - Right Arm Purple Coin #2",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16862,9 +16862,9 @@
     "sort-key": "row-10-1797"
   },
   {
-    "name": "Toy Time Right Arm Purple Coin #3",
+    "name": "Toy Time - Right Arm Purple Coin #3",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16872,9 +16872,9 @@
     "sort-key": "row-10-1798"
   },
   {
-    "name": "Toy Time Right Arm Purple Coin #4",
+    "name": "Toy Time - Right Arm Purple Coin #4",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16882,9 +16882,9 @@
     "sort-key": "row-10-1799"
   },
   {
-    "name": "Toy Time Right Arm Purple Coin #5",
+    "name": "Toy Time - Right Arm Purple Coin #5",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16892,9 +16892,9 @@
     "sort-key": "row-10-1800"
   },
   {
-    "name": "Toy Time Right Arm Purple Coin #6",
+    "name": "Toy Time - Right Arm Purple Coin #6",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16902,9 +16902,9 @@
     "sort-key": "row-10-1801"
   },
   {
-    "name": "Toy Time Right Arm Purple Coin #7",
+    "name": "Toy Time - Right Arm Purple Coin #7",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16912,9 +16912,9 @@
     "sort-key": "row-10-1802"
   },
   {
-    "name": "Toy Time Right Arm Purple Coin #8",
+    "name": "Toy Time - Right Arm Purple Coin #8",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16922,9 +16922,9 @@
     "sort-key": "row-10-1803"
   },
   {
-    "name": "Toy Time Right Arm Purple Coin #9",
+    "name": "Toy Time - Right Arm Purple Coin #9",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16932,9 +16932,9 @@
     "sort-key": "row-10-1804"
   },
   {
-    "name": "Toy Time Right Arm Purple Coin #10",
+    "name": "Toy Time - Right Arm Purple Coin #10",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16942,9 +16942,9 @@
     "sort-key": "row-10-1805"
   },
   {
-    "name": "Toy Time Right Arm Purple Coin #12",
+    "name": "Toy Time - Right Arm Purple Coin #12",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16952,9 +16952,9 @@
     "sort-key": "row-10-1806"
   },
   {
-    "name": "Toy Time Right Arm Purple Coin #13",
+    "name": "Toy Time - Right Arm Purple Coin #13",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16962,9 +16962,9 @@
     "sort-key": "row-10-1807"
   },
   {
-    "name": "Toy Time Right Arm Purple Coin #14",
+    "name": "Toy Time - Right Arm Purple Coin #14",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16972,9 +16972,9 @@
     "sort-key": "row-10-1808"
   },
   {
-    "name": "Toy Time Right Arm Purple Coin #15",
+    "name": "Toy Time - Right Arm Purple Coin #15",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16982,9 +16982,9 @@
     "sort-key": "row-10-1809"
   },
   {
-    "name": "Toy Time Right Arm Purple Coin #16",
+    "name": "Toy Time - Right Arm Purple Coin #16",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -16992,9 +16992,9 @@
     "sort-key": "row-10-1810"
   },
   {
-    "name": "Toy Time Right Arm Purple Coin #17",
+    "name": "Toy Time - Right Arm Purple Coin #17",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17002,9 +17002,9 @@
     "sort-key": "row-10-1811"
   },
   {
-    "name": "Toy Time Right Arm Purple Coin #18",
+    "name": "Toy Time - Right Arm Purple Coin #18",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17012,9 +17012,9 @@
     "sort-key": "row-10-1812"
   },
   {
-    "name": "Toy Time Right Arm Purple Coin #19",
+    "name": "Toy Time - Right Arm Purple Coin #19",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17022,9 +17022,9 @@
     "sort-key": "row-10-1813"
   },
   {
-    "name": "Toy Time Right Elbow Cluster Purple Coin #1",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Right Elbow Cluster Purple Coin #1",
+    "requires": "",
+    "region": "Toy Time P - Off the Side",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17032,9 +17032,9 @@
     "sort-key": "row-10-1814"
   },
   {
-    "name": "Toy Time Right Elbow Cluster Purple Coin #2",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Right Elbow Cluster Purple Coin #2",
+    "requires": "",
+    "region": "Toy Time P - Off the Side",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17042,9 +17042,9 @@
     "sort-key": "row-10-1815"
   },
   {
-    "name": "Toy Time Right Elbow Cluster Purple Coin #3",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Right Elbow Cluster Purple Coin #3",
+    "requires": "",
+    "region": "Toy Time P - Off the Side",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17052,9 +17052,9 @@
     "sort-key": "row-10-1816"
   },
   {
-    "name": "Toy Time Right Elbow Cluster Purple Coin #4",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Right Elbow Cluster Purple Coin #4",
+    "requires": "",
+    "region": "Toy Time P - Off the Side",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17062,9 +17062,9 @@
     "sort-key": "row-10-1817"
   },
   {
-    "name": "Toy Time Right Elbow Cluster Purple Coin #5",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Right Elbow Cluster Purple Coin #5",
+    "requires": "",
+    "region": "Toy Time P - Off the Side",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17072,9 +17072,9 @@
     "sort-key": "row-10-1818"
   },
   {
-    "name": "Toy Time Right Arm Long Jump Purple Coin #1",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Right Arm Long Jump Purple Coin #1",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17082,9 +17082,9 @@
     "sort-key": "row-10-1819"
   },
   {
-    "name": "Toy Time Right Arm Long Jump Purple Coin #2",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Right Arm Long Jump Purple Coin #2",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17092,9 +17092,9 @@
     "sort-key": "row-10-1820"
   },
   {
-    "name": "Toy Time Right Arm Long Jump Purple Coin #3",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Right Arm Long Jump Purple Coin #3",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17102,9 +17102,9 @@
     "sort-key": "row-10-1821"
   },
   {
-    "name": "Toy Time Right Arm Long Jump Purple Coin #4",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Right Arm Long Jump Purple Coin #4",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17112,9 +17112,9 @@
     "sort-key": "row-10-1822"
   },
   {
-    "name": "Toy Time Right Arm Long Jump Purple Coin #5",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Right Arm Long Jump Purple Coin #5",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17122,9 +17122,9 @@
     "sort-key": "row-10-1823"
   },
   {
-    "name": "Toy Time Right Arm Long Jump Purple Coin #6",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Right Arm Long Jump Purple Coin #6",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17132,9 +17132,9 @@
     "sort-key": "row-10-1824"
   },
   {
-    "name": "Toy Time Right Arm Long Jump Purple Coin #7",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Right Arm Long Jump Purple Coin #7",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17142,9 +17142,9 @@
     "sort-key": "row-10-1825"
   },
   {
-    "name": "Toy Time Chest Purple Coin #1",
+    "name": "Toy Time - Chest Purple Coin #1",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17152,9 +17152,9 @@
     "sort-key": "row-10-1826"
   },
   {
-    "name": "Toy Time Chest Purple Coin #2",
+    "name": "Toy Time - Chest Purple Coin #2",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17162,9 +17162,9 @@
     "sort-key": "row-10-1827"
   },
   {
-    "name": "Toy Time Chest Purple Coin #3",
+    "name": "Toy Time - Chest Purple Coin #3",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17172,9 +17172,9 @@
     "sort-key": "row-10-1828"
   },
   {
-    "name": "Toy Time Chest Long Jump Purple Coin #1",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Chest Long Jump Purple Coin #1",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Mostly Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17182,9 +17182,9 @@
     "sort-key": "row-10-1829"
   },
   {
-    "name": "Toy Time Chest Long Jump Purple Coin #2",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Chest Long Jump Purple Coin #2",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Mostly Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17192,9 +17192,9 @@
     "sort-key": "row-10-1830"
   },
   {
-    "name": "Toy Time Chest Long Jump Purple Coin #3",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Chest Long Jump Purple Coin #3",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Mostly Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17202,9 +17202,9 @@
     "sort-key": "row-10-1831"
   },
   {
-    "name": "Toy Time Chest Long Jump Purple Coin #4",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Chest Long Jump Purple Coin #4",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Mostly Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17212,9 +17212,9 @@
     "sort-key": "row-10-1832"
   },
   {
-    "name": "Toy Time Chest Long Jump Purple Coin #5",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Chest Long Jump Purple Coin #5",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Mostly Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17222,9 +17222,9 @@
     "sort-key": "row-10-1833"
   },
   {
-    "name": "Toy Time Chest Long Jump Purple Coin #6",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)} OR {OptOne(|Spin|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Chest Long Jump Purple Coin #6",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Mostly Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17232,9 +17232,9 @@
     "sort-key": "row-10-1834"
   },
   {
-    "name": "Toy Time Chest Purple Coin Over Poison #1",
+    "name": "Toy Time - Chest Purple Coin Over Poison #1",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17242,9 +17242,9 @@
     "sort-key": "row-10-1835"
   },
   {
-    "name": "Toy Time Chest Purple Coin Over Poison #2",
+    "name": "Toy Time - Chest Purple Coin Over Poison #2",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17252,9 +17252,9 @@
     "sort-key": "row-10-1836"
   },
   {
-    "name": "Toy Time Button Purple Coin #1",
+    "name": "Toy Time - Button Purple Coin #1",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17262,9 +17262,9 @@
     "sort-key": "row-10-1837"
   },
   {
-    "name": "Toy Time Button Purple Coin #2",
+    "name": "Toy Time - Button Purple Coin #2",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17272,9 +17272,9 @@
     "sort-key": "row-10-1838"
   },
   {
-    "name": "Toy Time Button Purple Coin #3",
+    "name": "Toy Time - Button Purple Coin #3",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17282,9 +17282,9 @@
     "sort-key": "row-10-1839"
   },
   {
-    "name": "Toy Time Button Purple Coin #4",
+    "name": "Toy Time - Button Purple Coin #4",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17292,9 +17292,9 @@
     "sort-key": "row-10-1840"
   },
   {
-    "name": "Toy Time Button Purple Coin #5",
+    "name": "Toy Time - Button Purple Coin #5",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17302,9 +17302,9 @@
     "sort-key": "row-10-1841"
   },
   {
-    "name": "Toy Time Button Purple Coin #6",
+    "name": "Toy Time - Button Purple Coin #6",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17312,9 +17312,9 @@
     "sort-key": "row-10-1842"
   },
   {
-    "name": "Toy Time Button Purple Coin #7",
+    "name": "Toy Time - Button Purple Coin #7",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17322,9 +17322,9 @@
     "sort-key": "row-10-1843"
   },
   {
-    "name": "Toy Time Button Purple Coin #8",
+    "name": "Toy Time - Button Purple Coin #8",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17332,9 +17332,9 @@
     "sort-key": "row-10-1844"
   },
   {
-    "name": "Toy Time Button Long Jump Purple Coin #1",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Button Long Jump Purple Coin #1",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17342,9 +17342,9 @@
     "sort-key": "row-10-1845"
   },
   {
-    "name": "Toy Time Button Long Jump Purple Coin #2",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Button Long Jump Purple Coin #2",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17352,9 +17352,9 @@
     "sort-key": "row-10-1846"
   },
   {
-    "name": "Toy Time Button Long Jump Purple Coin #3",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Button Long Jump Purple Coin #3",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17362,9 +17362,9 @@
     "sort-key": "row-10-1847"
   },
   {
-    "name": "Toy Time Button Long Jump Purple Coin #4",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Button Long Jump Purple Coin #4",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17372,9 +17372,9 @@
     "sort-key": "row-10-1848"
   },
   {
-    "name": "Toy Time Button Long Jump Purple Coin #5",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Button Long Jump Purple Coin #5",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17382,9 +17382,9 @@
     "sort-key": "row-10-1849"
   },
   {
-    "name": "Toy Time Button Long Jump Purple Coin #6",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Button Long Jump Purple Coin #6",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17392,9 +17392,9 @@
     "sort-key": "row-10-1850"
   },
   {
-    "name": "Toy Time Button Long Jump Purple Coin #7",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Button Long Jump Purple Coin #7",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17402,9 +17402,9 @@
     "sort-key": "row-10-1851"
   },
   {
-    "name": "Toy Time Button Long Jump Purple Coin #8",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Button Long Jump Purple Coin #8",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17412,9 +17412,9 @@
     "sort-key": "row-10-1852"
   },
   {
-    "name": "Toy Time Button Long Jump Purple Coin #9",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Button Long Jump Purple Coin #9",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17422,9 +17422,9 @@
     "sort-key": "row-10-1853"
   },
   {
-    "name": "Toy Time Button Long Jump Purple Coin #10",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Button Long Jump Purple Coin #10",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17432,9 +17432,9 @@
     "sort-key": "row-10-1854"
   },
   {
-    "name": "Toy Time Button Long Jump Purple Coin #11",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Button Long Jump Purple Coin #11",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17442,9 +17442,9 @@
     "sort-key": "row-10-1855"
   },
   {
-    "name": "Toy Time Button Long Jump Purple Coin #12",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Button Long Jump Purple Coin #12",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17452,9 +17452,9 @@
     "sort-key": "row-10-1856"
   },
   {
-    "name": "Toy Time Button Long Jump Purple Coin #13",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Button Long Jump Purple Coin #13",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17462,9 +17462,9 @@
     "sort-key": "row-10-1857"
   },
   {
-    "name": "Toy Time Button Long Jump Purple Coin #14",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Button Long Jump Purple Coin #14",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17472,9 +17472,9 @@
     "sort-key": "row-10-1858"
   },
   {
-    "name": "Toy Time Right Foot Purple Coin #1",
+    "name": "Toy Time - Right Foot Purple Coin #1",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17482,9 +17482,9 @@
     "sort-key": "row-10-1859"
   },
   {
-    "name": "Toy Time Right Foot Purple Coin #2",
+    "name": "Toy Time - Right Foot Purple Coin #2",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17492,9 +17492,9 @@
     "sort-key": "row-10-1860"
   },
   {
-    "name": "Toy Time Right Foot Purple Coin #3",
+    "name": "Toy Time - Right Foot Purple Coin #3",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17502,9 +17502,9 @@
     "sort-key": "row-10-1861"
   },
   {
-    "name": "Toy Time Right Foot Purple Coin #4",
+    "name": "Toy Time - Right Foot Purple Coin #4",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17512,9 +17512,9 @@
     "sort-key": "row-10-1862"
   },
   {
-    "name": "Toy Time Right Foot Purple Coin #5",
+    "name": "Toy Time - Right Foot Purple Coin #5",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17522,9 +17522,9 @@
     "sort-key": "row-10-1863"
   },
   {
-    "name": "Toy Time Right Foot Purple Coin #6",
+    "name": "Toy Time - Right Foot Purple Coin #6",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17532,9 +17532,9 @@
     "sort-key": "row-10-1864"
   },
   {
-    "name": "Toy Time Right Foot Purple Coin #7",
+    "name": "Toy Time - Right Foot Purple Coin #7",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17542,9 +17542,9 @@
     "sort-key": "row-10-1865"
   },
   {
-    "name": "Toy Time Right Foot Purple Coin #8",
+    "name": "Toy Time - Right Foot Purple Coin #8",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17552,9 +17552,9 @@
     "sort-key": "row-10-1866"
   },
   {
-    "name": "Toy Time Right Foot Purple Coin #9",
+    "name": "Toy Time - Right Foot Purple Coin #9",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17562,9 +17562,9 @@
     "sort-key": "row-10-1867"
   },
   {
-    "name": "Toy Time Right Foot Purple Coin #10",
+    "name": "Toy Time - Right Foot Purple Coin #10",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17572,9 +17572,9 @@
     "sort-key": "row-10-1868"
   },
   {
-    "name": "Toy Time Right Foot Purple Coin #11",
+    "name": "Toy Time - Right Foot Purple Coin #11",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17582,9 +17582,9 @@
     "sort-key": "row-10-1869"
   },
   {
-    "name": "Toy Time Right Foot Purple Coin #12",
+    "name": "Toy Time - Right Foot Purple Coin #12",
     "requires": "",
-    "region": "Toy Time Galaxy (40)",
+    "region": "Toy Time P - Luigi",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17592,9 +17592,9 @@
     "sort-key": "row-10-1870"
   },
   {
-    "name": "Toy Time Right Foot Long Jump Purple Coin #1",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Right Foot Long Jump Purple Coin #1",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17602,9 +17602,9 @@
     "sort-key": "row-10-1871"
   },
   {
-    "name": "Toy Time Right Foot Long Jump Purple Coin #2",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Right Foot Long Jump Purple Coin #2",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17612,9 +17612,9 @@
     "sort-key": "row-10-1872"
   },
   {
-    "name": "Toy Time Right Foot Long Jump Purple Coin #3",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Right Foot Long Jump Purple Coin #3",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17622,9 +17622,9 @@
     "sort-key": "row-10-1873"
   },
   {
-    "name": "Toy Time Right Foot Long Jump Purple Coin #4",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Right Foot Long Jump Purple Coin #4",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17632,9 +17632,9 @@
     "sort-key": "row-10-1874"
   },
   {
-    "name": "Toy Time Right Foot Long Jump Purple Coin #5",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Right Foot Long Jump Purple Coin #5",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"
@@ -17642,9 +17642,9 @@
     "sort-key": "row-10-1875"
   },
   {
-    "name": "Toy Time Right Foot Long Jump Purple Coin #6",
-    "requires": "({YamlEnabled(Advanced_Logic)} OR {OptOne(|Long Jump|)})",
-    "region": "Toy Time Galaxy (40)",
+    "name": "Toy Time - Right Foot Long Jump Purple Coin #6",
+    "requires": "",
+    "region": "Toy Time P - Long Jump Coins",
     "category": [
       "Toy Time Purple Coins",
       "Purple Coin Locations"

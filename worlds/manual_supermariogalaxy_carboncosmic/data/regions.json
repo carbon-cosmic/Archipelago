@@ -2282,7 +2282,7 @@
         "Toy Time 2 - Train",
         "Toy Time 3 - Train",
         "Toy Time C - Flipswitch Chain",
-        "Toy Time P - Luigi's Foot"
+        "Toy Time P - Luigi"
       ],
       "requires": ""
     },
@@ -2436,11 +2436,25 @@
       "connects_to": [],
       "requires": "{can_access_comet(3, Toy Time)}"
     },
-    "Toy Time P - Luigi's Foot": {
+    "Toy Time P - Luigi": {
       "connects_to": [
-        "Toy Time P - "
+        "Toy Time P - Off the Side",
+        "Toy Time P - Long Jump Mostly Coins",
+        "Toy Time P - Long Jump Coins"
       ],
-      "requires": ""
+      "requires": "{can_access_comet(4, Toy Time)}"
+    },
+    "Toy Time P - Off the Side": {
+      "connects_to": [],
+      "requires": "|Has Air Spin| or |Hard Logic|"
+    },
+    "Toy Time P - Long Jump Mostly Coins": {
+      "connects_to": [],
+      "requires": "|Has Air Spin| or |Has Long Jump| or |Hard Logic|"
+    },
+    "Toy Time P - Long Jump Coins": {
+      "connects_to": [],
+      "requires": "|Has Long Jump| or |Hard Logic|"
     },
     "Toy Time S - Flipswitch Chain": {
       "connects_to": [],
