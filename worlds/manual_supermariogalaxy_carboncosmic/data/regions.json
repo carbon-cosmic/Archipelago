@@ -2242,6 +2242,36 @@
       "connects_to": [],
       "requires": "{can_access_comets(2, Sea Slide)}"
     },
+    "Sea Slide P - Ocean Ring": {
+      "connects_to": [
+        "Sea Slide P - Clouds",
+        "Sea Slide P - Palm Trees",
+        "Sea Slide P - Red Starshroom",
+        "Sea Slide P - Tower Palm Tree",
+        "Sea Slide P - Egg"
+      ],
+      "requires": "{can_access_comet(4, Sea Slide)}"
+    },
+    "Sea Slide P - Clouds": {
+      "connects_to": [],
+      "requires": "|Bee Crystals|"
+    },
+    "Sea Slide P - Palm Trees": {
+      "connects_to": [],
+      "requires": "|Bee Crystals| or (|Medium Logic| and (|Narrow Jump 5| or (|Can Back or Sideflip| and |Has Wall Jump|) or |Can Wall Spin|))"
+    },
+    "Sea Slide P - Red Starshroom": {
+      "connects_to": [],
+      "requires": "|Bee Crystals| or (|Hard Logic| and |Jump Height 5| and |Can Wall Spin|)"
+    },
+    "Sea Slide P - Tower Palm Tree": {
+      "connects_to": [],
+      "requires": "|Bee Crystals| or (|Can Wall Spin| and |Has Long Jump| and |Hard Logic|)"
+    },
+    "Sea Slide P - Egg": {
+      "connects_to": [],
+      "requires": "|Bee Crystals| OR (|Narrow Jump 5| and |Hard Logic|))"
+    },
     "Sea Slide S - Satellite": {
       "connects_to": [],
       "requires": "|Has Cannon Permit|"

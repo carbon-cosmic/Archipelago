@@ -2722,7 +2722,7 @@
   {
     "name": "Going after Guppy",
     "requires": "|Has Koopa Shell| or ?",
-    "region": "Sea Slide Galaxy (36)",
+    "region": "Sea Slide 1 - Ocean Ring",
     "category": [
       "Engine",
       "Power Stars"
@@ -2821,8 +2821,8 @@
   },
   {
   "name": "Purple Coins by the Seaside",
-  "requires": "|Figure this out|",
-  "region": "Sea Slide Galaxy (36)",
+  "requires": "|Figure this out| and |Bee Crystals|",
+  "region": "Sea Slide P - Ocean Ring",
   "category": [
     "Engine",
     "Power Stars"
@@ -15152,9 +15152,9 @@
     "sort-key": "row-10-1018"
   },
   {
-    "name": "Sea Slide Clouds by Start Purple Coin #1",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Clouds by Start Purple Coin #1",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15162,9 +15162,9 @@
     "sort-key": "row-10-1020"
   },
   {
-    "name": "Sea Slide Clouds by Start Purple Coin #2",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Clouds by Start Purple Coin #2",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15172,9 +15172,9 @@
     "sort-key": "row-10-1021"
   },
   {
-    "name": "Sea Slide Clouds by Start Purple Coin #3",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Clouds by Start Purple Coin #3",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15182,9 +15182,9 @@
     "sort-key": "row-10-1022"
   },
   {
-    "name": "Sea Slide Purple Coin on Palm Tree by Start",
-    "requires": "((({OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})) OR ({OptOne(|Spin|)} AND {YamlEnabled(Advanced_Logic)} AND ({OptOne(|Backflip|)} OR {OptOne(|Sideflip|)}))) AND ({OptOne(|Spin|)} OR {OptOne(|Wall Jump|)}))",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin on Palm Tree by Start",
+    "requires": "",
+    "region": "Sea Slide P - Palm Trees",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15192,9 +15192,9 @@
     "sort-key": "row-10-1023"
   },
   {
-    "name": "Sea Slide Purple Coin Around Stone Arch #1",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin Around Stone Arch #1",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15202,9 +15202,9 @@
     "sort-key": "row-10-1024"
   },
   {
-    "name": "Sea Slide Purple Coin Around Stone Arch #2",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin Around Stone Arch #2",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15212,9 +15212,9 @@
     "sort-key": "row-10-1025"
   },
   {
-    "name": "Sea Slide Purple Coin Around Stone Arch #3",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin Around Stone Arch #3",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15222,9 +15222,9 @@
     "sort-key": "row-10-1026"
   },
   {
-    "name": "Sea Slide Purple Coin Around Stone Arch #4",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin Around Stone Arch #4",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15232,9 +15232,9 @@
     "sort-key": "row-10-1027"
   },
   {
-    "name": "Sea Slide Purple Coin Around Stone Arch #5",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin Around Stone Arch #5",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15242,9 +15242,9 @@
     "sort-key": "row-10-1028"
   },
   {
-    "name": "Sea Slide Purple Coin Around Stone Arch #6",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin Around Stone Arch #6",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15252,9 +15252,9 @@
     "sort-key": "row-10-1029"
   },
   {
-    "name": "Sea Slide Purple Coin on Palm Tree Before Beach",
-    "requires": "(({OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})) OR ({OptOne(|Spin|)} AND {YamlEnabled(Advanced_Logic)} AND ({OptOne(|Backflip|)} OR {OptOne(|Sideflip|)})))",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin on Palm Tree Before Beach",
+    "requires": "",
+    "region": "Sea Slide P - Palm Trees",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15262,9 +15262,9 @@
     "sort-key": "row-10-1030"
   },
   {
-    "name": "Sea Slide Purple Coin on Stone Near Beach",
+    "name": "Sea Slide - Purple Coin on Stone Near Beach",
     "requires": "",
-    "region": "Sea Slide Galaxy (36)",
+    "region": "Sea Slide P - Ocean Ring",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15272,9 +15272,9 @@
     "sort-key": "row-10-1031"
   },
   {
-    "name": "Sea Slide Purple Coin on Red Starshroom #1",
-    "requires": "(({OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})) OR ({OptOne(|Spin|)} AND {OptOne(|Wall Jump|)} AND {YamlEnabled(Advanced_Logic)} AND ({OptOne(|Backflip|)} OR {OptOne(|Sideflip|)} OR {OptOne(|Triple Jump|)})))",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin on Red Starshroom #1",
+    "requires": "",
+    "region": "Sea Slide P - Red Starshroom",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15282,9 +15282,9 @@
     "sort-key": "row-10-1032"
   },
   {
-    "name": "Sea Slide Purple Coin on Red Starshroom #2",
-    "requires": "(({OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})) OR ({OptOne(|Spin|)} AND {OptOne(|Wall Jump|)} AND {YamlEnabled(Advanced_Logic)} AND ({OptOne(|Backflip|)} OR {OptOne(|Sideflip|)} OR {OptOne(|Triple Jump|)})))",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin on Red Starshroom #2",
+    "requires": "",
+    "region": "Sea Slide P - Red Starshroom",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15292,9 +15292,9 @@
     "sort-key": "row-10-1033"
   },
   {
-    "name": "Sea Slide Purple Coin on Red Starshroom #3",
-    "requires": "(({OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})) OR ({OptOne(|Spin|)} AND {OptOne(|Wall Jump|)} AND {YamlEnabled(Advanced_Logic)} AND ({OptOne(|Backflip|)} OR {OptOne(|Sideflip|)} OR {OptOne(|Triple Jump|)})))",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin on Red Starshroom #3",
+    "requires": "",
+    "region": "Sea Slide P - Red Starshroom",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15302,9 +15302,9 @@
     "sort-key": "row-10-1034"
   },
   {
-    "name": "Sea Slide Clouds by Beach Purple Coin #1",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Clouds by Beach Purple Coin #1",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15312,9 +15312,9 @@
     "sort-key": "row-10-1035"
   },
   {
-    "name": "Sea Slide Clouds by Beach Purple Coin #2",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Clouds by Beach Purple Coin #2",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15322,9 +15322,9 @@
     "sort-key": "row-10-1036"
   },
   {
-    "name": "Sea Slide Clouds by Beach Purple Coin #3",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Clouds by Beach Purple Coin #3",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15332,9 +15332,9 @@
     "sort-key": "row-10-1037"
   },
   {
-    "name": "Sea Slide Clouds by Beach Purple Coin #4",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Clouds by Beach Purple Coin #4",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15342,9 +15342,9 @@
     "sort-key": "row-10-1038"
   },
   {
-    "name": "Sea Slide Clouds by Beach Purple Coin #5",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Clouds by Beach Purple Coin #5",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15352,9 +15352,9 @@
     "sort-key": "row-10-1039"
   },
   {
-    "name": "Sea Slide Clouds by Beach Purple Coin #6",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Clouds by Beach Purple Coin #6",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15362,9 +15362,9 @@
     "sort-key": "row-10-1040"
   },
   {
-    "name": "Sea Slide Clouds by Beach Purple Coin #7",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Clouds by Beach Purple Coin #7",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15372,9 +15372,9 @@
     "sort-key": "row-10-1041"
   },
   {
-    "name": "Sea Slide Clouds by Beach Purple Coin #8",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Clouds by Beach Purple Coin #8",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15382,9 +15382,9 @@
     "sort-key": "row-10-1042"
   },
   {
-    "name": "Sea Slide Clouds by Beach Purple Coin #9",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Clouds by Beach Purple Coin #9",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15392,9 +15392,9 @@
     "sort-key": "row-10-1043"
   },
   {
-    "name": "Sea Slide Purple Coin Under Block by Cannon",
+    "name": "Sea Slide - Purple Coin Under Block by Cannon",
     "requires": "",
-    "region": "Sea Slide Galaxy (36)",
+    "region": "Sea Slide P - Ocean Ring",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15402,9 +15402,9 @@
     "sort-key": "row-10-1044"
   },
   {
-    "name": "Sea Slide Outer Purple Coin Under Start Banner",
-    "requires": "(({OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})) OR (({OptOne(|Backflip|)} OR {OptOne(|Sideflip|)}) AND ({OptOne(|Spin|)} OR {YamlEnabled(Advanced_Logic)})) OR {OptOne(|Triple Jump|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Outer Purple Coin Under Start Banner",
+    "requires": "|Bee Crystals| or (|Jump Height 5| and |Medium Logic|) or (|Can Back or Sideflip| and |Hard Logic|)",
+    "region": "Sea Slide P - Ocean Ring",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15412,9 +15412,9 @@
     "sort-key": "row-10-1045"
   },
   {
-    "name": "Sea Slide Middle Purple Coin Under Start Banner",
-    "requires": "(({OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})) OR ({OptOne(|Spin|)} AND ({OptOne(|Backflip|)} OR {OptOne(|Sideflip|)} OR {OptOne(|Triple Jump|)})))",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Middle Purple Coin Under Start Banner",
+    "requires": "|Bee Crystals| or (||Jump Height 5| and |Has Air Spin| and |Medium Logic|)",
+    "region": "Sea Slide P - Ocean Ring",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15422,9 +15422,9 @@
     "sort-key": "row-10-1046"
   },
   {
-    "name": "Sea Slide Inner Purple Coin Under Start Banner",
-    "requires": "(({OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})) OR ({OptOne(|Spin|)} AND {YamlEnabled(Advanced_Logic)} AND {OptOne(|Backflip|)}))",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Inner Purple Coin Under Start Banner",
+    "requires": "|Bee Crytals| or (|Has Backflip| and |Has Air Spin| and |Hard Logic|)",
+    "region": "Sea Slide P - Ocean Ring",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15432,9 +15432,9 @@
     "sort-key": "row-10-1047"
   },
   {
-    "name": "Sea Slide Purple Coin on Palm Tree After Beach",
-    "requires": "(({OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})) OR ({OptOne(|Spin|)} AND {YamlEnabled(Advanced_Logic)} AND ({OptOne(|Backflip|)} OR {OptOne(|Sideflip|)})))",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin on Palm Tree After Beach",
+    "requires": "",
+    "region": "Sea Slide P - Palm Trees",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15442,9 +15442,9 @@
     "sort-key": "row-10-1048"
   },
   {
-    "name": "Sea Slide Purple Coin on Clouds Before Tower Island #1",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin on Clouds Before Tower Island #1",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15452,9 +15452,9 @@
     "sort-key": "row-10-1049"
   },
   {
-    "name": "Sea Slide Purple Coin on Clouds Before Tower Island #2",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin on Clouds Before Tower Island #2",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15462,9 +15462,9 @@
     "sort-key": "row-10-1050"
   },
   {
-    "name": "Sea Slide Purple Coin on Clouds Before Tower Island #3",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin on Clouds Before Tower Island #3",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15472,9 +15472,9 @@
     "sort-key": "row-10-1051"
   },
   {
-    "name": "Sea Slide Purple Coin on Clouds Before Tower Island #4",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin on Clouds Before Tower Island #4",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15482,9 +15482,9 @@
     "sort-key": "row-10-1052"
   },
   {
-    "name": "Sea Slide Purple Coin on Bridge by Tower #1",
+    "name": "Sea Slide - Purple Coin on Bridge by Tower #1",
     "requires": "",
-    "region": "Sea Slide Galaxy (36)",
+    "region": "Sea Slide P - Ocean Ring",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15492,9 +15492,9 @@
     "sort-key": "row-10-1053"
   },
   {
-    "name": "Sea Slide Purple Coin on Bridge by Tower #2",
+    "name": "Sea Slide - Purple Coin on Bridge by Tower #2",
     "requires": "",
-    "region": "Sea Slide Galaxy (36)",
+    "region": "Sea Slide P - Ocean Ring",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15502,9 +15502,9 @@
     "sort-key": "row-10-1054"
   },
   {
-    "name": "Sea Slide Coin Trail to Tower Palm Tree Furthest Purple Coin",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Coin Trail to Tower Palm Tree Furthest Purple Coin",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15512,9 +15512,9 @@
     "sort-key": "row-10-1055"
   },
   {
-    "name": "Sea Slide Coin Trail to Tower Palm Tree Middle Purple Coin",
-    "requires": "(({OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})) OR ({OptOne(|Spin|)} AND {OptOne(|Wall Jump|)} AND {OptOne(|Long Jump|)} AND {YamlEnabled(Advanced_Logic)}))",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Coin Trail to Tower Palm Tree Middle Purple Coin",
+    "requires": "",
+    "region": "Sea Slide P - Tower Palm Tree",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15522,9 +15522,9 @@
     "sort-key": "row-10-1056"
   },
   {
-    "name": "Sea Slide Coin Trail to Tower Palm Tree Closest Purple Coin",
-    "requires": "(({OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})) OR ({OptOne(|Spin|)} AND {OptOne(|Wall Jump|)} AND {OptOne(|Long Jump|)} AND {YamlEnabled(Advanced_Logic)}))",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Coin Trail to Tower Palm Tree Closest Purple Coin",
+    "requires": "",
+    "region": "Sea Slide P - Tower Palm Tree",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15532,9 +15532,9 @@
     "sort-key": "row-10-1057"
   },
   {
-    "name": "Sea Slide Tower Palm Tree Purple Coin",
-    "requires": "(({OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})) OR ({OptOne(|Spin|)} AND {OptOne(|Wall Jump|)} AND {OptOne(|Long Jump|)} AND {YamlEnabled(Advanced_Logic)}))",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Tower Palm Tree Purple Coin",
+    "requires": "",
+    "region": "Sea Slide P - Tower Palm Tree",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15542,9 +15542,9 @@
     "sort-key": "row-10-1058"
   },
   {
-    "name": "Sea Slide Coin Trail From Tower Palm Tree Purple Coin #1",
-    "requires": "(({OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})) OR ({OptOne(|Spin|)} AND {OptOne(|Wall Jump|)} AND {OptOne(|Long Jump|)} AND {YamlEnabled(Advanced_Logic)}))",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Coin Trail From Tower Palm Tree Purple Coin #1",
+    "requires": "",
+    "region": "Sea Slide P - Tower Palm Tree",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15552,9 +15552,9 @@
     "sort-key": "row-10-1059"
   },
   {
-    "name": "Sea Slide Coin Trail From Tower Palm Tree Purple Coin #2",
-    "requires": "(({OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})) OR ({OptOne(|Spin|)} AND {OptOne(|Wall Jump|)} AND {OptOne(|Long Jump|)} AND {YamlEnabled(Advanced_Logic)}))",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Coin Trail From Tower Palm Tree Purple Coin #2",
+    "requires": "",
+    "region": "Sea Slide P - Tower Palm Tree",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15562,9 +15562,9 @@
     "sort-key": "row-10-1060"
   },
   {
-    "name": "Sea Slide Coin Trail From Tower Palm Tree Purple Coin #3",
-    "requires": "(({OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})) OR ({OptOne(|Spin|)} AND {OptOne(|Wall Jump|)} AND {OptOne(|Long Jump|)} AND {YamlEnabled(Advanced_Logic)}))",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Coin Trail From Tower Palm Tree Purple Coin #3",
+    "requires": "",
+    "region": "Sea Slide P - Tower Palm Tree",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15572,9 +15572,9 @@
     "sort-key": "row-10-1061"
   },
   {
-    "name": "Sea Slide Purple Coin in Air Behind Tower",
-    "requires": "(({OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})) OR ({OptOne(|Spin|)} AND {OptOne(|Wall Jump|)} AND {YamlEnabled(Advanced_Logic)} AND ({OptOne(|Backflip|)} OR {OptOne(|Sideflip|)})))",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin in Air Behind Tower",
+    "requires": "|Bee Crystals| or (|Can Wall Spin| and |Medium Logic| and |Can Back or Sideflip|)",
+    "region": "Sea Slide P - ",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15582,9 +15582,9 @@
     "sort-key": "row-10-1062"
   },
   {
-    "name": "Sea Slide Purple Coin on Top of Tower #1",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin on Top of Tower #1",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15592,9 +15592,9 @@
     "sort-key": "row-10-1063"
   },
   {
-    "name": "Sea Slide Purple Coin on Top of Tower #2",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin on Top of Tower #2",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15602,9 +15602,9 @@
     "sort-key": "row-10-1064"
   },
   {
-    "name": "Sea Slide Purple Coin on Top of Tower #3",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin on Top of Tower #3",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15612,9 +15612,9 @@
     "sort-key": "row-10-1065"
   },
   {
-    "name": "Sea Slide Purple Coin Over Water Behind Tower #1",
+    "name": "Sea Slide - Purple Coin Over Water Behind Tower #1",
     "requires": "",
-    "region": "Sea Slide Galaxy (36)",
+    "region": "Sea Slide P - Ocean Ring",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15622,9 +15622,9 @@
     "sort-key": "row-10-1066"
   },
   {
-    "name": "Sea Slide Purple Coin Over Water Behind Tower #2",
+    "name": "Sea Slide - Purple Coin Over Water Behind Tower #2",
     "requires": "",
-    "region": "Sea Slide Galaxy (36)",
+    "region": "Sea Slide P - Ocean Ring",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15632,9 +15632,9 @@
     "sort-key": "row-10-1067"
   },
   {
-    "name": "Sea Slide Purple Coin Over Water Behind Tower #3",
+    "name": "Sea Slide - Purple Coin Over Water Behind Tower #3",
     "requires": "",
-    "region": "Sea Slide Galaxy (36)",
+    "region": "Sea Slide P - Ocean Ring",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15642,9 +15642,9 @@
     "sort-key": "row-10-1068"
   },
   {
-    "name": "Sea Slide Purple Coin on Blue Starshroom #1",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin on Blue Starshroom #1",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15652,9 +15652,9 @@
     "sort-key": "row-10-1069"
   },
   {
-    "name": "Sea Slide Purple Coin on Blue Starshroom #2",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin on Blue Starshroom #2",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15662,9 +15662,9 @@
     "sort-key": "row-10-1070"
   },
   {
-    "name": "Sea Slide Purple Coin in Air Before Egg #1",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin in Air Before Egg #1",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15672,9 +15672,9 @@
     "sort-key": "row-10-1071"
   },
   {
-    "name": "Sea Slide Purple Coin in Air Before Egg #2",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin in Air Before Egg #2",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15682,9 +15682,9 @@
     "sort-key": "row-10-1072"
   },
   {
-    "name": "Sea Slide Purple Coin in Air Before Egg #3",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin in Air Before Egg #3",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15692,9 +15692,9 @@
     "sort-key": "row-10-1073"
   },
   {
-    "name": "Sea Slide Purple Coin in Air Before Egg #4",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin in Air Before Egg #4",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15702,9 +15702,9 @@
     "sort-key": "row-10-1074"
   },
   {
-    "name": "Sea Slide Purple Coin on Egg #1",
-    "requires": "(({OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})) OR ({OptOne(|Spin|)} AND {YamlEnabled(Advanced_Logic)} AND ({OptOne(|Backflip|)} OR {OptOne(|Sideflip|)})))",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin on Egg #1",
+    "requires": "",
+    "region": "Sea Slide P - Egg",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15712,9 +15712,9 @@
     "sort-key": "row-10-1075"
   },
   {
-    "name": "Sea Slide Purple Coin on Egg #2",
-    "requires": "(({OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})) OR ({OptOne(|Spin|)} AND {YamlEnabled(Advanced_Logic)} AND ({OptOne(|Backflip|)} OR {OptOne(|Sideflip|)})))",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin on Egg #2",
+    "requires": "",
+    "region": "Sea Slide P - Egg",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15722,9 +15722,9 @@
     "sort-key": "row-10-1076"
   },
   {
-    "name": "Sea Slide Purple Coin on Egg #3",
-    "requires": "(({OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})) OR ({OptOne(|Spin|)} AND {YamlEnabled(Advanced_Logic)} AND ({OptOne(|Backflip|)} OR {OptOne(|Sideflip|)})))",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin on Egg #3",
+    "requires": "",
+    "region": "Sea Slide P - Egg",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15732,9 +15732,9 @@
     "sort-key": "row-10-1077"
   },
   {
-    "name": "Sea Slide Purple Coin on Egg #4",
-    "requires": "(({OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})) OR ({OptOne(|Spin|)} AND {YamlEnabled(Advanced_Logic)} AND ({OptOne(|Backflip|)} OR {OptOne(|Sideflip|)})))",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin on Egg #4",
+    "requires": "",
+    "region": "Sea Slide P - Egg",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15742,9 +15742,9 @@
     "sort-key": "row-10-1078"
   },
   {
-    "name": "Sea Slide Purple Coin Among Clouds After Egg #1",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin Among Clouds After Egg #1",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15752,9 +15752,9 @@
     "sort-key": "row-10-1079"
   },
   {
-    "name": "Sea Slide Purple Coin Among Clouds After Egg #2",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin Among Clouds After Egg #2",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15762,9 +15762,9 @@
     "sort-key": "row-10-1080"
   },
   {
-    "name": "Sea Slide Purple Coin Among Clouds After Egg #3",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin Among Clouds After Egg #3",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15772,9 +15772,9 @@
     "sort-key": "row-10-1081"
   },
   {
-    "name": "Sea Slide Purple Coin Among Clouds After Egg #4",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin Among Clouds After Egg #4",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15782,9 +15782,9 @@
     "sort-key": "row-10-1082"
   },
   {
-    "name": "Sea Slide Purple Coin Among Clouds After Egg #5",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin Among Clouds After Egg #5",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15792,9 +15792,9 @@
     "sort-key": "row-10-1083"
   },
   {
-    "name": "Sea Slide Purple Coin Among Clouds After Egg #6",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin Among Clouds After Egg #6",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15802,9 +15802,9 @@
     "sort-key": "row-10-1084"
   },
   {
-    "name": "Sea Slide Purple Coin Among Clouds After Egg #7",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin Among Clouds After Egg #7",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15812,9 +15812,9 @@
     "sort-key": "row-10-1085"
   },
   {
-    "name": "Sea Slide Purple Coin Among Clouds After Egg #8",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin Among Clouds After Egg #8",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15822,9 +15822,9 @@
     "sort-key": "row-10-1086"
   },
   {
-    "name": "Sea Slide Green Starshroom Purple Coin",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Green Starshroom Purple Coin",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15832,9 +15832,9 @@
     "sort-key": "row-10-1087"
   },
   {
-    "name": "Sea Slide Gear Platform Purple Coin #1",
+    "name": "Sea Slide - Gear Platform Purple Coin #1",
     "requires": "",
-    "region": "Sea Slide Galaxy (36)",
+    "region": "Sea Slide P - Ocean Ring",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15842,9 +15842,9 @@
     "sort-key": "row-10-1088"
   },
   {
-    "name": "Sea Slide Gear Platform Purple Coin #2",
+    "name": "Sea Slide - Gear Platform Purple Coin #2",
     "requires": "",
-    "region": "Sea Slide Galaxy (36)",
+    "region": "Sea Slide P - Ocean Ring",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15852,9 +15852,9 @@
     "sort-key": "row-10-1089"
   },
   {
-    "name": "Sea Slide Gear Platform Purple Coin #3",
+    "name": "Sea Slide - Gear Platform Purple Coin #3",
     "requires": "",
-    "region": "Sea Slide Galaxy (36)",
+    "region": "Sea Slide P - Ocean Ring",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15862,9 +15862,9 @@
     "sort-key": "row-10-1090"
   },
   {
-    "name": "Sea Slide Gear Platform Purple Coin #4",
+    "name": "Sea Slide - Gear Platform Purple Coin #4",
     "requires": "",
-    "region": "Sea Slide Galaxy (36)",
+    "region": "Sea Slide P - Ocean Ring",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15872,9 +15872,9 @@
     "sort-key": "row-10-1091"
   },
   {
-    "name": "Sea Slide Gear Platform Purple Coin #5",
+    "name": "Sea Slide - Gear Platform Purple Coin #5",
     "requires": "",
-    "region": "Sea Slide Galaxy (36)",
+    "region": "Sea Slide P - Ocean Ring",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15882,9 +15882,9 @@
     "sort-key": "row-10-1092"
   },
   {
-    "name": "Sea Slide Purple Coin on Tree Climb #1",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin on Tree Climb #1",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15892,9 +15892,9 @@
     "sort-key": "row-10-1093"
   },
   {
-    "name": "Sea Slide Purple Coin on Tree Climb #2",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin on Tree Climb #2",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15902,9 +15902,9 @@
     "sort-key": "row-10-1094"
   },
   {
-    "name": "Sea Slide Purple Coin on Tree Climb #3",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin on Tree Climb #3",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15912,9 +15912,9 @@
     "sort-key": "row-10-1095"
   },
   {
-    "name": "Sea Slide Purple Coin on Tree Climb #4",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin on Tree Climb #4",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15922,9 +15922,9 @@
     "sort-key": "row-10-1096"
   },
   {
-    "name": "Sea Slide Purple Coin on Tree Climb #5",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin on Tree Climb #5",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15932,9 +15932,9 @@
     "sort-key": "row-10-1097"
   },
   {
-    "name": "Sea Slide Purple Coin on Tree Climb #6",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin on Tree Climb #6",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15942,9 +15942,9 @@
     "sort-key": "row-10-1098"
   },
   {
-    "name": "Sea Slide Purple Coin on Tree Climb #7",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin on Tree Climb #7",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15952,9 +15952,9 @@
     "sort-key": "row-10-1099"
   },
   {
-    "name": "Sea Slide Purple Coin on Tree Climb #8",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin on Tree Climb #8",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15962,9 +15962,9 @@
     "sort-key": "row-10-1100"
   },
   {
-    "name": "Sea Slide Purple Coin on Tree Top #1",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin on Tree Top #1",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15972,9 +15972,9 @@
     "sort-key": "row-10-1101"
   },
   {
-    "name": "Sea Slide Purple Coin on Tree Top #2",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin on Tree Top #2",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15982,9 +15982,9 @@
     "sort-key": "row-10-1102"
   },
   {
-    "name": "Sea Slide Purple Coin on Tree Top #3",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin on Tree Top #3",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -15992,9 +15992,9 @@
     "sort-key": "row-10-1103"
   },
   {
-    "name": "Sea Slide Purple Coin on Tree Top #4",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin on Tree Top #4",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -16002,9 +16002,9 @@
     "sort-key": "row-10-1104"
   },
   {
-    "name": "Sea Slide Purple Coin in Air Behind Tree #1",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin in Air Behind Tree #1",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -16012,9 +16012,9 @@
     "sort-key": "row-10-1105"
   },
   {
-    "name": "Sea Slide Purple Coin in Air Behind Tree #2",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin in Air Behind Tree #2",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -16022,9 +16022,9 @@
     "sort-key": "row-10-1106"
   },
   {
-    "name": "Sea Slide Purple Coin in Air Behind Tree #3",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin in Air Behind Tree #3",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -16032,9 +16032,9 @@
     "sort-key": "row-10-1107"
   },
   {
-    "name": "Sea Slide Purple Coin in Air Behind Tree #4",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin in Air Behind Tree #4",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -16042,9 +16042,9 @@
     "sort-key": "row-10-1108"
   },
   {
-    "name": "Sea Slide Purple Coin in Air Behind Tree #5",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin in Air Behind Tree #5",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -16052,9 +16052,9 @@
     "sort-key": "row-10-1109"
   },
   {
-    "name": "Sea Slide Purple Coin in Air Behind Tree #6",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin in Air Behind Tree #6",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -16062,9 +16062,9 @@
     "sort-key": "row-10-1110"
   },
   {
-    "name": "Sea Slide Purple Coin in Air Behind Start #1",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin in Air Behind Start #1",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -16072,9 +16072,9 @@
     "sort-key": "row-10-1111"
   },
   {
-    "name": "Sea Slide Purple Coin in Air Behind Start #2",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin in Air Behind Start #2",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -16082,9 +16082,9 @@
     "sort-key": "row-10-1112"
   },
   {
-    "name": "Sea Slide Purple Coin in Air Behind Start #3",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin in Air Behind Start #3",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -16092,9 +16092,9 @@
     "sort-key": "row-10-1113"
   },
   {
-    "name": "Sea Slide Purple Coin in Air Behind Start #4",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin in Air Behind Start #4",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -16102,9 +16102,9 @@
     "sort-key": "row-10-1114"
   },
   {
-    "name": "Sea Slide Purple Coin in Air Behind Start #5",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin in Air Behind Start #5",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -16112,9 +16112,9 @@
     "sort-key": "row-10-1115"
   },
   {
-    "name": "Sea Slide Purple Coin in Air Behind Start #6",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin in Air Behind Start #6",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -16122,9 +16122,9 @@
     "sort-key": "row-10-1116"
   },
   {
-    "name": "Sea Slide Purple Coin in Air Behind Start #7",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin in Air Behind Start #7",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -16132,9 +16132,9 @@
     "sort-key": "row-10-1117"
   },
   {
-    "name": "Sea Slide Purple Coin in Air Behind Start #8",
-    "requires": "{OptOne(|Bee Mushroom|)} AND ({OptOne(|Ground Pound|)} OR {OptOne(|Spin|)})",
-    "region": "Sea Slide Galaxy (36)",
+    "name": "Sea Slide - Purple Coin in Air Behind Start #8",
+    "requires": "",
+    "region": "Sea Slide P - Clouds",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -16142,9 +16142,9 @@
     "sort-key": "row-10-1118"
   },
   {
-    "name": "Sea Slide Purple Coin on Stone Behind Start",
+    "name": "Sea Slide - Purple Coin on Stone Behind Start",
     "requires": "",
-    "region": "Sea Slide Galaxy (36)",
+    "region": "Sea Slide P - Ocean Ring",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
