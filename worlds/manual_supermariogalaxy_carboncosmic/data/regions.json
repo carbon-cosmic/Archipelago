@@ -708,7 +708,9 @@
       "requires": "|Has Pull Stars|"
     },
     "Space Junk 3 - Sling Pods Start": {
-      "connects_to": ["Space Junk 3 - Sling Pods"],
+      "connects_to": [
+        "Space Junk 3 - Sling Pods"
+      ],
       "requires": ""
     },
     "Space Junk 3 - Sling Pods": {
@@ -785,7 +787,9 @@
       "requires": ""
     },
     "Battlerock 2 - Start": {
-      "connects_to": ["Battlerock 2 - Molecule Planet"],
+      "connects_to": [
+        "Battlerock 2 - Molecule Planet"
+      ],
       "requires": ""
     },
     "Battlerock 2 - Molecule Planet": {
@@ -958,15 +962,22 @@
       "requires": ""
     },
     "Beach Bowl 3 - Ocean": {
-      "connects_to": ["Beach Bowl 3 - Underwater"],
+      "connects_to": [
+        "Beach Bowl 3 - Underwater"
+      ],
       "requires": ""
     },
     "Beach Bowl 3 - Underwater": {
-      "connects_to": ["Beach Bowl 3 - Cavern", "Beach Bowl S - Waterfalls"],
+      "connects_to": [
+        "Beach Bowl 3 - Cavern",
+        "Beach Bowl S - Waterfalls"
+      ],
       "requires": ""
     },
     "Beach Bowl 3 - Cavern": {
-      "connects_to": ["Beach Bowl 3 - Cyclone Stone"],
+      "connects_to": [
+        "Beach Bowl 3 - Cyclone Stone"
+      ],
       "requires": "|Has Koopa Shell|"
     },
     "Beach Bowl 3 - Cyclone Stone": {
@@ -1248,7 +1259,9 @@
       "requires": "|Power Star (Drip Drop Access)|"
     },
     "Drip Drop - Island": {
-      "connects_to": ["Drip Drop - Underwater"],
+      "connects_to": [
+        "Drip Drop - Underwater"
+      ],
       "requires": ""
     },
     "Drip Drop - Underwater": {
@@ -1919,7 +1932,9 @@
       "requires": ""
     },
     "Bowser's Dark Matter Plant": {
-      "connects_to": ["Dark Matter Plant - Start"]
+      "connects_to": [
+        "Dark Matter Plant - Start"
+      ]
     },
     "Dark Matter Plant - Start": {
       "connects_to": [
@@ -2162,9 +2177,15 @@
     },
     "Gold Leaf P - Tower Climb": {
       "connects_to": [
-        "Gold Leaf P - Tower Top"
+        "Gold Leaf P - Tower Grass Ledge"
       ],
       "requires": "|Has Air Spin|"
+    },
+    "Gold Leaf P - Tower Grass Ledge": {
+      "connects_to": [
+        "Gold Leaf P - Tower Top"
+      ],
+      "requires": "|Jump Height 3| or |Has Ground Pound| or |Has Wall Jump|"
     },
     "Gold Leaf P - Tower Top": {
       "connects_to": [],

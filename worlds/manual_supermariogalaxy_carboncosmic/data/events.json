@@ -68,11 +68,11 @@
     "requires": "{OptOne(|Ice Flower|)}"
   },
   {
-    "name": "Has Flight",
+    "name": "Has Red Star",
     "requires": "{OptOne(|Red Star|)}"
   },
   {
-    "name": "Has Invincibility",
+    "name": "Has Rainbow Star",
     "requires": "{OptOne(|Rainbow Star|)}"
   },
   {
@@ -97,7 +97,7 @@
   },
   {
     "name": "Red Crystals",
-    "requires": "|Has Flight| and |Can Break Crates|"
+    "requires": "|Has Red Star| and |Can Break Crates|"
   },
   {
     "name": "Has Star Ball",

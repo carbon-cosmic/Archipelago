@@ -71,7 +71,7 @@
   },
   {
   "name": "Gateway's Purple Coins",
-  "requires": "{OptOne(|Gateway Purple Coin:100|)} and |Has Flight|",
+  "requires": "{OptOne(|Gateway Purple Coin:100|)} and |Has Red Star|",
   "region": "Gateway 2 - In Air",
   "category": [
     "Gateway",
@@ -1831,7 +1831,7 @@
 },
   {
     "name": "The Golden Chomp",
-    "requires": "|Has Invincibility|",
+    "requires": "|Has Rainbow Star|",
     "region": "Gusty Garden 3 - Rolling Rocks",
     "category": [
       "Bedroom",
@@ -2600,9 +2600,9 @@
     "sort-key": "row-07-004"
   },
   {
-    "name": "Gold Leaf Top Area Bonus Room ? Coin",
+    "name": "Gold Leaf - Top Area Bonus Room ? Coin",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf - Bonus Room",
     "category": [
       "Engine",
       "? Coins"
@@ -2612,7 +2612,7 @@
   {
     "name": "Cataquack to the Skies",
     "requires": "|Has Bee|",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf 2 - Final Planet",
     "category": [
       "Engine",
       "Power Stars"
@@ -14107,7 +14107,8 @@
     "region": "Dusty Dune P - Blue Side",
     "category": [
       "Dusty Dune Purple Coins",
-         "Purple Coins"  ],
+      "Purple Coins"
+    ],
     "sort-key": "row-10-107"
   },
   {
@@ -14116,7 +14117,8 @@
     "region": "Dusty Dune P - Blue Side Tower",
     "category": [
       "Dusty Dune Purple Coins",
-         "Purple Coins"  ],
+      "Purple Coins"
+    ],
     "sort-key": "row-10-108"
   },
   {
@@ -14125,7 +14127,8 @@
     "region": "Dusty Dune P - Blue Side Tower",
     "category": [
       "Dusty Dune Purple Coins",
-         "Purple Coins"  ],
+      "Purple Coins"
+    ],
     "sort-key": "row-10-109"
   },
   {
@@ -14134,7 +14137,8 @@
     "region": "Dusty Dune P - Blue Side Tower",
     "category": [
       "Dusty Dune Purple Coins",
-         "Purple Coins"  ],
+      "Purple Coins"
+    ],
     "sort-key": "row-10-110"
   },
   {
@@ -14143,13 +14147,14 @@
     "region": "Dusty Dune P - Blue Side Tower",
     "category": [
       "Dusty Dune Purple Coins",
-         "Purple Coins"  ],
+      "Purple Coins"
+    ],
     "sort-key": "row-10-111"
   },
   {
-    "name": "Gold Leaf Start Blocks Purple Coin #1",
+    "name": "Gold Leaf - Start Blocks Purple Coin #1",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Start",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14157,9 +14162,9 @@
     "sort-key": "row-10-919"
   },
   {
-    "name": "Gold Leaf Start Blocks Purple Coin #2",
+    "name": "Gold Leaf - Start Blocks Purple Coin #2",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Start",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14167,9 +14172,9 @@
     "sort-key": "row-10-920"
   },
   {
-    "name": "Gold Leaf Start Blocks Purple Coin #3",
+    "name": "Gold Leaf - Start Blocks Purple Coin #3",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Start",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14177,9 +14182,9 @@
     "sort-key": "row-10-921"
   },
   {
-    "name": "Gold Leaf Lower Wooden Platform Purple Coin #1",
+    "name": "Gold Leaf - Lower Wooden Platform Purple Coin #1",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Start",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14187,9 +14192,9 @@
     "sort-key": "row-10-922"
   },
   {
-    "name": "Gold Leaf Lower Wooden Platform Purple Coin #2",
+    "name": "Gold Leaf - Lower Wooden Platform Purple Coin #2",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Start",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14197,9 +14202,9 @@
     "sort-key": "row-10-923"
   },
   {
-    "name": "Gold Leaf Lower Wooden Platform Purple Coin #3",
+    "name": "Gold Leaf - Lower Wooden Platform Purple Coin #3",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Start",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14207,9 +14212,9 @@
     "sort-key": "row-10-924"
   },
   {
-    "name": "Gold Leaf Lower Wooden Platform Purple Coin #4",
+    "name": "Gold Leaf - Lower Wooden Platform Purple Coin #4",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Start",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14217,9 +14222,9 @@
     "sort-key": "row-10-925"
   },
   {
-    "name": "Gold Leaf Lower Wooden Platform Purple Coin #5",
+    "name": "Gold Leaf - Lower Wooden Platform Purple Coin #5",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Start",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14227,9 +14232,9 @@
     "sort-key": "row-10-926"
   },
   {
-    "name": "Gold Leaf Lower Wooden Platform Purple Coin #6",
+    "name": "Gold Leaf - Lower Wooden Platform Purple Coin #6",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Start",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14237,9 +14242,9 @@
     "sort-key": "row-10-927"
   },
   {
-    "name": "Gold Leaf Lower Wooden Platform Purple Coin #7",
+    "name": "Gold Leaf - Lower Wooden Platform Purple Coin #7",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Start",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14247,9 +14252,9 @@
     "sort-key": "row-10-928"
   },
   {
-    "name": "Gold Leaf Lower Wooden Platform Purple Coin #8",
+    "name": "Gold Leaf - Lower Wooden Platform Purple Coin #8",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Start",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14257,9 +14262,9 @@
     "sort-key": "row-10-929"
   },
   {
-    "name": "Gold Leaf Lower Wooden Platform Purple Coin #9",
+    "name": "Gold Leaf - Lower Wooden Platform Purple Coin #9",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Start",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14267,9 +14272,9 @@
     "sort-key": "row-10-930"
   },
   {
-    "name": "Gold Leaf Lower Wooden Platform Purple Coin #10",
+    "name": "Gold Leaf - Lower Wooden Platform Purple Coin #10",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Start",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14277,9 +14282,9 @@
     "sort-key": "row-10-931"
   },
   {
-    "name": "Gold Leaf Lower Wooden Platform Purple Coin #11",
+    "name": "Gold Leaf - Lower Wooden Platform Purple Coin #11",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Start",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14287,9 +14292,9 @@
     "sort-key": "row-10-932"
   },
   {
-    "name": "Gold Leaf Stump Circle Purple Coin #1",
+    "name": "Gold Leaf - Stump Circle Purple Coin #1",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Start",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14297,9 +14302,9 @@
     "sort-key": "row-10-933"
   },
   {
-    "name": "Gold Leaf Stump Circle Purple Coin #2",
+    "name": "Gold Leaf - Stump Circle Purple Coin #2",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Start",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14307,9 +14312,9 @@
     "sort-key": "row-10-934"
   },
   {
-    "name": "Gold Leaf Stump Circle Purple Coin #3",
+    "name": "Gold Leaf - Stump Circle Purple Coin #3",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Start",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14317,9 +14322,9 @@
     "sort-key": "row-10-935"
   },
   {
-    "name": "Gold Leaf Stump Circle Purple Coin #4",
+    "name": "Gold Leaf - Stump Circle Purple Coin #4",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Start",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14327,9 +14332,9 @@
     "sort-key": "row-10-936"
   },
   {
-    "name": "Gold Leaf Second Block Staircase Purple Coin #1",
+    "name": "Gold Leaf - Second Block Staircase Purple Coin #1",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Start",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14337,9 +14342,9 @@
     "sort-key": "row-10-937"
   },
   {
-    "name": "Gold Leaf Second Block Staircase Purple Coin #2",
+    "name": "Gold Leaf - Second Block Staircase Purple Coin #2",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Start",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14347,9 +14352,9 @@
     "sort-key": "row-10-938"
   },
   {
-    "name": "Gold Leaf Planks Purple Coin #1",
+    "name": "Gold Leaf - Planks Purple Coin #1",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14357,9 +14362,9 @@
     "sort-key": "row-10-939"
   },
   {
-    "name": "Gold Leaf Planks Purple Coin #2",
+    "name": "Gold Leaf - Planks Purple Coin #2",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14367,9 +14372,9 @@
     "sort-key": "row-10-940"
   },
   {
-    "name": "Gold Leaf Planks Purple Coin #3",
+    "name": "Gold Leaf - Planks Purple Coin #3",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14377,9 +14382,9 @@
     "sort-key": "row-10-941"
   },
   {
-    "name": "Gold Leaf Planks Purple Coin #4",
+    "name": "Gold Leaf - Planks Purple Coin #4",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14387,9 +14392,9 @@
     "sort-key": "row-10-942"
   },
   {
-    "name": "Gold Leaf Planks Purple Coin #5",
+    "name": "Gold Leaf - Planks Purple Coin #5",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14397,9 +14402,9 @@
     "sort-key": "row-10-943"
   },
   {
-    "name": "Gold Leaf Planks Purple Coin #6",
+    "name": "Gold Leaf - Planks Purple Coin #6",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14407,9 +14412,9 @@
     "sort-key": "row-10-944"
   },
   {
-    "name": "Gold Leaf Planks Purple Coin #7",
+    "name": "Gold Leaf - Planks Purple Coin #7",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14417,9 +14422,9 @@
     "sort-key": "row-10-945"
   },
   {
-    "name": "Gold Leaf Planks Purple Coin #8",
+    "name": "Gold Leaf - Planks Purple Coin #8",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14427,9 +14432,9 @@
     "sort-key": "row-10-946"
   },
   {
-    "name": "Gold Leaf Planks Purple Coin #9",
+    "name": "Gold Leaf - Planks Purple Coin #9",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14437,9 +14442,9 @@
     "sort-key": "row-10-947"
   },
   {
-    "name": "Gold Leaf Planks Purple Coin #10",
+    "name": "Gold Leaf - Planks Purple Coin #10",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14447,9 +14452,9 @@
     "sort-key": "row-10-948"
   },
   {
-    "name": "Gold Leaf Planks Purple Coin #11",
+    "name": "Gold Leaf - Planks Purple Coin #11",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14457,9 +14462,9 @@
     "sort-key": "row-10-949"
   },
   {
-    "name": "Gold Leaf Planks Purple Coin #12",
+    "name": "Gold Leaf - Planks Purple Coin #12",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14467,9 +14472,9 @@
     "sort-key": "row-10-950"
   },
   {
-    "name": "Gold Leaf Planks Purple Coin #13",
+    "name": "Gold Leaf - Planks Purple Coin #13",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14477,9 +14482,9 @@
     "sort-key": "row-10-951"
   },
   {
-    "name": "Gold Leaf Planks Purple Coin #14",
+    "name": "Gold Leaf - Planks Purple Coin #14",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14487,9 +14492,9 @@
     "sort-key": "row-10-952"
   },
   {
-    "name": "Gold Leaf Planks Purple Coin #15",
+    "name": "Gold Leaf - Planks Purple Coin #15",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14497,9 +14502,9 @@
     "sort-key": "row-10-953"
   },
   {
-    "name": "Gold Leaf Planks Purple Coin #16",
+    "name": "Gold Leaf - Planks Purple Coin #16",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14507,9 +14512,9 @@
     "sort-key": "row-10-954"
   },
   {
-    "name": "Gold Leaf Planks Purple Coin #17",
+    "name": "Gold Leaf - Planks Purple Coin #17",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14517,9 +14522,9 @@
     "sort-key": "row-10-955"
   },
   {
-    "name": "Gold Leaf Planks Purple Coin #18",
+    "name": "Gold Leaf - Planks Purple Coin #18",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14527,9 +14532,9 @@
     "sort-key": "row-10-956"
   },
   {
-    "name": "Gold Leaf Planks Purple Coin #19",
+    "name": "Gold Leaf - Planks Purple Coin #19",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14537,9 +14542,9 @@
     "sort-key": "row-10-957"
   },
   {
-    "name": "Gold Leaf Planks Purple Coin #20",
+    "name": "Gold Leaf - Planks Purple Coin #20",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14547,9 +14552,9 @@
     "sort-key": "row-10-958"
   },
   {
-    "name": "Gold Leaf Planks Purple Coin #21",
+    "name": "Gold Leaf - Planks Purple Coin #21",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14557,9 +14562,9 @@
     "sort-key": "row-10-959"
   },
   {
-    "name": "Gold Leaf Planks Purple Coin #22",
+    "name": "Gold Leaf - Planks Purple Coin #22",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14567,9 +14572,9 @@
     "sort-key": "row-10-960"
   },
   {
-    "name": "Gold Leaf Planks Purple Coin #23",
+    "name": "Gold Leaf - Planks Purple Coin #23",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14577,9 +14582,9 @@
     "sort-key": "row-10-961"
   },
   {
-    "name": "Gold Leaf Planks Purple Coin #24",
+    "name": "Gold Leaf - Planks Purple Coin #24",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14587,9 +14592,9 @@
     "sort-key": "row-10-962"
   },
   {
-    "name": "Gold Leaf Planks Purple Coin #25",
+    "name": "Gold Leaf - Planks Purple Coin #25",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14597,9 +14602,9 @@
     "sort-key": "row-10-963"
   },
   {
-    "name": "Gold Leaf Planks Spring Purple Coin #1",
+    "name": "Gold Leaf - Planks Spring Purple Coin #1",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14607,9 +14612,9 @@
     "sort-key": "row-10-964"
   },
   {
-    "name": "Gold Leaf Planks Spring Purple Coin #2",
+    "name": "Gold Leaf - Planks Spring Purple Coin #2",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14617,7 +14622,7 @@
     "sort-key": "row-10-965"
   },
   {
-    "name": "Gold Leaf Planks Spring Purple Coin #3",
+    "name": "Gold Leaf - Planks Spring Purple Coin #3",
     "requires": "",
     "region": "Gold Leaf P - Planks",
     "category": [
@@ -14627,7 +14632,7 @@
     "sort-key": "row-10-966"
   },
   {
-    "name": "Gold Leaf Planks Spring Purple Coin #4",
+    "name": "Gold Leaf - Planks Spring Purple Coin #4",
     "requires": "|Has Ground Pound| or |Has Air Spin|",
     "region": "Gold Leaf P - Planks",
     "category": [
@@ -14637,7 +14642,7 @@
     "sort-key": "row-10-967"
   },
   {
-    "name": "Gold Leaf Planks Spring Purple Coin #5",
+    "name": "Gold Leaf - Planks Spring Purple Coin #5",
     "requires": "|Has Ground Pound| or |Jump Height 6|",
     "region": "Gold Leaf P - Planks",
     "category": [
@@ -14647,9 +14652,9 @@
     "sort-key": "row-10-968"
   },
   {
-    "name": "Gold Leaf Purple Coin Next to Vine Swing Spring",
+    "name": "Gold Leaf - Purple Coin Next to Vine Swing Spring",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14657,9 +14662,9 @@
     "sort-key": "row-10-969"
   },
   {
-    "name": "Gold Leaf Vine Swing Spring Purple Coin #1",
+    "name": "Gold Leaf - Vine Swing Spring Purple Coin #1",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14667,9 +14672,9 @@
     "sort-key": "row-10-970"
   },
   {
-    "name": "Gold Leaf Vine Swing Spring Purple Coin #2",
+    "name": "Gold Leaf - Vine Swing Spring Purple Coin #2",
     "requires": "",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14677,9 +14682,9 @@
     "sort-key": "row-10-971"
   },
   {
-    "name": "Gold Leaf Vine Swing Spring Purple Coin #3",
+    "name": "Gold Leaf - Vine Swing Spring Purple Coin #3",
     "requires": "|Has Ground Pound| or |Has Air Spin|",
-    "region": "Gold Leaf Galaxy (34)",
+    "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14687,9 +14692,9 @@
     "sort-key": "row-10-972"
   },
   {
-    "name": "Gold Leaf Vine Swing Purple Coin #1",
-    "requires": "({OptOne(|Ground Pound|)} OR ({OptOne(|Spin|)} AND {OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)}))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Vine Swing Purple Coin #1",
+    "requires": "|Has Ground Pound| or (|Jump Height 6| and |Medium Logic|)?",
+    "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14697,9 +14702,9 @@
     "sort-key": "row-10-973"
   },
   {
-    "name": "Gold Leaf Vine Swing Purple Coin #2",
-    "requires": "({OptOne(|Ground Pound|)} OR ({OptOne(|Spin|)} AND {OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)}))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Vine Swing Purple Coin #2",
+    "requires": "|Has Ground Pound| or (|Jump Height 6| and |Medium Logic|)",
+    "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14707,9 +14712,9 @@
     "sort-key": "row-10-974"
   },
   {
-    "name": "Gold Leaf Tower Base Purple Coin Stack Coin #1",
-    "requires": "({OptOne(|Ground Pound|)} OR ({OptOne(|Spin|)} AND {OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)}))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Base Purple Coin Stack Coin #1",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Bottom",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14717,9 +14722,9 @@
     "sort-key": "row-10-975"
   },
   {
-    "name": "Gold Leaf Tower Base Purple Coin Stack Coin #2",
-    "requires": "({OptOne(|Ground Pound|)} OR ({OptOne(|Spin|)} AND {OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)}))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Base Purple Coin Stack Coin #2",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Bottom",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14727,9 +14732,9 @@
     "sort-key": "row-10-976"
   },
   {
-    "name": "Gold Leaf Tower Base Purple Coin Stack Coin #3",
-    "requires": "(({OptOne(|Ground Pound|)} AND ({OptOne(|Backflip|)} OR {OptOne(|Sideflip|)} OR {OptOne(|Triple Jump|)} OR {OptOne(|Spin|)})) OR ({OptOne(|Spin|)} AND {OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)}))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Base Purple Coin Stack Coin #3",
+    "requires": "|Jump Height 3| or |Medium Logic| or |Has Wall Jump|",
+    "region": "Gold Leaf P - Tower Bottom",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14737,9 +14742,9 @@
     "sort-key": "row-10-977"
   },
   {
-    "name": "Gold Leaf Tower Base Purple Coin #1",
-    "requires": "({OptOne(|Ground Pound|)} OR ({OptOne(|Spin|)} AND {OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)}))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Base Purple Coin #1",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Bottom",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14747,9 +14752,9 @@
     "sort-key": "row-10-978"
   },
   {
-    "name": "Gold Leaf Tower Base Purple Coin #2",
-    "requires": "({OptOne(|Ground Pound|)} OR ({OptOne(|Spin|)} AND {OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)}))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Base Purple Coin #2",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Bottom",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14757,9 +14762,9 @@
     "sort-key": "row-10-979"
   },
   {
-    "name": "Gold Leaf Tower Base Purple Coin #3",
-    "requires": "({OptOne(|Ground Pound|)} OR ({OptOne(|Spin|)} AND {OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)}))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Base Purple Coin #3",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Bottom",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14767,9 +14772,9 @@
     "sort-key": "row-10-980"
   },
   {
-    "name": "Gold Leaf Tower Base Purple Coin #4",
-    "requires": "({OptOne(|Ground Pound|)} OR ({OptOne(|Spin|)} AND {OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)}))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Base Purple Coin #4",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Bottom",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14777,9 +14782,9 @@
     "sort-key": "row-10-981"
   },
   {
-    "name": "Gold Leaf Tower Base Purple Coin #5",
-    "requires": "({OptOne(|Ground Pound|)} OR ({OptOne(|Spin|)} AND {OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)}))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Base Purple Coin #5",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Bottom",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14787,9 +14792,9 @@
     "sort-key": "row-10-982"
   },
   {
-    "name": "Gold Leaf Tower Base Purple Coin #6",
-    "requires": "({OptOne(|Ground Pound|)} OR ({OptOne(|Spin|)} AND {OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)}))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Base Purple Coin #6",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Bottom",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14797,9 +14802,9 @@
     "sort-key": "row-10-983"
   },
   {
-    "name": "Gold Leaf Tower Base Purple Coin #7",
-    "requires": "({OptOne(|Ground Pound|)} OR ({OptOne(|Spin|)} AND {OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)}))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Base Purple Coin #7",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Bottom",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14807,9 +14812,9 @@
     "sort-key": "row-10-984"
   },
   {
-    "name": "Gold Leaf Tower Base Purple Coin #8",
-    "requires": "({OptOne(|Ground Pound|)} OR ({OptOne(|Spin|)} AND {OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)}))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Base Purple Coin #8",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Bottom",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14817,9 +14822,9 @@
     "sort-key": "row-10-985"
   },
   {
-    "name": "Gold Leaf Tower Base Step Purple Coin #1",
-    "requires": "(({OptOne(|Ground Pound|)} AND ({OptOne(|Backflip|)} OR {OptOne(|Sideflip|)} OR {OptOne(|Spin|)})) OR ({OptOne(|Spin|)} AND {OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)}))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Base Step Purple Coin #1",
+    "requires": "|Jump Height 2| or |Medium Logic|",
+    "region": "Gold Leaf P - Tower Bottom",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14827,9 +14832,9 @@
     "sort-key": "row-10-986"
   },
   {
-    "name": "Gold Leaf Tower Base Step Purple Coin #2",
-    "requires": "(({OptOne(|Ground Pound|)} AND ({OptOne(|Backflip|)} OR {OptOne(|Sideflip|)} OR {OptOne(|Spin|)})) OR ({OptOne(|Spin|)} AND {OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)}))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Base Step Purple Coin #2",
+    "requires": "|Jump Height 2| or |Medium Logic|",
+    "region": "Gold Leaf P - Tower Bottom",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14837,9 +14842,9 @@
     "sort-key": "row-10-987"
   },
   {
-    "name": "Gold Leaf Tower Base Step Purple Coin #3",
-    "requires": "(({OptOne(|Ground Pound|)} AND ({OptOne(|Backflip|)} OR {OptOne(|Sideflip|)} OR {OptOne(|Spin|)})) OR ({OptOne(|Spin|)} AND {OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)}))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Base Step Purple Coin #3",
+    "requires": "|Jump Height 2| or |Medium Logic|",
+    "region": "Gold Leaf P - Tower Bottom",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14847,9 +14852,9 @@
     "sort-key": "row-10-988"
   },
   {
-    "name": "Gold Leaf Tower Arrow Platform Purple Coin #1",
-    "requires": "(({OptOne(|Ground Pound|)} AND ({OptOne(|Backflip|)} OR {OptOne(|Sideflip|)} OR {OptOne(|Spin|)})) OR ({OptOne(|Spin|)} AND {OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)}))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Arrow Platform Purple Coin #1",
+    "requires": "|Jump Height 3| or (|Medium Logic| and |Jump Height 2|)",
+    "region": "Gold Leaf P - Tower Bottom",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14857,9 +14862,9 @@
     "sort-key": "row-10-989"
   },
   {
-    "name": "Gold Leaf Tower Arrow Platform Purple Coin #2",
-    "requires": "(({OptOne(|Ground Pound|)} AND ({OptOne(|Backflip|)} OR {OptOne(|Sideflip|)} OR {OptOne(|Spin|)})) OR ({OptOne(|Spin|)} AND {OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)}))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Arrow Platform Purple Coin #2",
+    "requires": "|Jump Height 3| or (|Medium Logic| and |Jump Height 2|",
+    "region": "Gold Leaf P - Tower Bottom",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14867,9 +14872,9 @@
     "sort-key": "row-10-990"
   },
   {
-    "name": "Gold Leaf Tower Arrow Platform Purple Coin #3",
-    "requires": "(({OptOne(|Ground Pound|)} AND ({OptOne(|Backflip|)} OR {OptOne(|Sideflip|)} OR {OptOne(|Spin|)})) OR ({OptOne(|Spin|)} AND {OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)}))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Arrow Platform Purple Coin #3",
+    "requires": "|Jump Height 3| or (|Medium Logic| and |Jump Height 2|",
+    "region": "Gold Leaf P - Tower Bottom",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14877,9 +14882,9 @@
     "sort-key": "row-10-991"
   },
   {
-    "name": "Gold Leaf Tower Sling Star Platform Purple Coin",
-    "requires": "({OptOne(|Spin|)} AND ({OptOne(|Ground Pound|)} OR ({OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)})))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Sling Star Platform Purple Coin",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Climb",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14887,9 +14892,9 @@
     "sort-key": "row-10-992"
   },
   {
-    "name": "Gold Leaf Tower Spring Platform Fence Purple Coin #1",
-    "requires": "({OptOne(|Spin|)} AND ({OptOne(|Ground Pound|)} OR ({OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)})))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Spring Platform Fence Purple Coin #1",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Climb",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14897,9 +14902,9 @@
     "sort-key": "row-10-993"
   },
   {
-    "name": "Gold Leaf Tower Spring Platform Fence Purple Coin #2",
-    "requires": "({OptOne(|Spin|)} AND ({OptOne(|Ground Pound|)} OR ({OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)})))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Spring Platform Fence Purple Coin #2",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Climb",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14907,9 +14912,9 @@
     "sort-key": "row-10-994"
   },
   {
-    "name": "Gold Leaf Tower Spring Platform Fence Purple Coin #3",
-    "requires": "({OptOne(|Spin|)} AND ({OptOne(|Ground Pound|)} OR ({OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)})))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Spring Platform Fence Purple Coin #3",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Climb",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14917,9 +14922,9 @@
     "sort-key": "row-10-995"
   },
   {
-    "name": "Gold Leaf Tower Spring Platform Fence Purple Coin #4",
-    "requires": "({OptOne(|Spin|)} AND ({OptOne(|Ground Pound|)} OR ({OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)})))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Spring Platform Fence Purple Coin #4",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Climb",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14927,9 +14932,9 @@
     "sort-key": "row-10-996"
   },
   {
-    "name": "Gold Leaf Tower Spring Platform Fence Purple Coin #5",
-    "requires": "({OptOne(|Spin|)} AND ({OptOne(|Ground Pound|)} OR ({OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)})))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Spring Platform Fence Purple Coin #5",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Climb",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14937,9 +14942,9 @@
     "sort-key": "row-10-997"
   },
   {
-    "name": "Gold Leaf Tower Spring Platform Fence Purple Coin #6",
-    "requires": "({OptOne(|Spin|)} AND ({OptOne(|Ground Pound|)} OR ({OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)})))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Spring Platform Fence Purple Coin #6",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Climb",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14947,9 +14952,9 @@
     "sort-key": "row-10-998"
   },
   {
-    "name": "Gold Leaf Tower Spring Platform Spring Purple Coin #1",
-    "requires": "({OptOne(|Spin|)} AND ({OptOne(|Ground Pound|)} OR ({OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)})))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Spring Platform Spring Purple Coin #1",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Climb",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14957,9 +14962,9 @@
     "sort-key": "row-10-999"
   },
   {
-    "name": "Gold Leaf Tower Spring Platform Spring Purple Coin #2",
-    "requires": "({OptOne(|Spin|)} AND ({OptOne(|Ground Pound|)} OR ({OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)})))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Spring Platform Spring Purple Coin #2",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Climb",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14967,9 +14972,9 @@
     "sort-key": "row-10-1000"
   },
   {
-    "name": "Gold Leaf Tower Spring Platform Spring Purple Coin #3",
-    "requires": "({OptOne(|Spin|)} AND ({OptOne(|Ground Pound|)} OR ({OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)})))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Spring Platform Spring Purple Coin #3",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Climb",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14977,9 +14982,9 @@
     "sort-key": "row-10-1001"
   },
   {
-    "name": "Gold Leaf Tower Spring Platform Spring Purple Coin #4",
-    "requires": "({OptOne(|Spin|)} AND ({OptOne(|Ground Pound|)} OR ({OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)})))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Spring Platform Spring Purple Coin #4",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Climb",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14987,9 +14992,9 @@
     "sort-key": "row-10-1002"
   },
   {
-    "name": "Gold Leaf Tower Vine Platform Purple Coin #1",
-    "requires": "({OptOne(|Spin|)} AND ({OptOne(|Ground Pound|)} OR ({OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)})))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Vine Platform Purple Coin #1",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Grass Ledge",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -14997,9 +15002,9 @@
     "sort-key": "row-10-1003"
   },
   {
-    "name": "Gold Leaf Tower Vine Platform Purple Coin #2",
-    "requires": "({OptOne(|Spin|)} AND ({OptOne(|Ground Pound|)} OR ({OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)})))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Vine Platform Purple Coin #2",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Grass Ledge",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -15007,9 +15012,9 @@
     "sort-key": "row-10-1004"
   },
   {
-    "name": "Gold Leaf Tower Vine Platform Purple Coin #3",
-    "requires": "({OptOne(|Spin|)} AND ({OptOne(|Ground Pound|)} OR ({OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)})))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Vine Platform Purple Coin #3",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Grass Ledge",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -15017,9 +15022,9 @@
     "sort-key": "row-10-1005"
   },
   {
-    "name": "Gold Leaf Tower Vine Platform Purple Coin #4",
-    "requires": "({OptOne(|Spin|)} AND ({OptOne(|Ground Pound|)} OR ({OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)})))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Vine Platform Purple Coin #4",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Grass Ledge",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -15027,9 +15032,9 @@
     "sort-key": "row-10-1006"
   },
   {
-    "name": "Gold Leaf Tower Vine Platform Purple Coin #5",
-    "requires": "({OptOne(|Spin|)} AND ({OptOne(|Ground Pound|)} OR ({OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)})))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Vine Platform Purple Coin #5",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Grass Ledge",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -15037,9 +15042,9 @@
     "sort-key": "row-10-1007"
   },
   {
-    "name": "Gold Leaf Tower Vine Platform Purple Coin #6",
-    "requires": "({OptOne(|Spin|)} AND ({OptOne(|Ground Pound|)} OR ({OptOne(|Triple Jump|)} AND {YamlEnabled(Advanced_Logic)})))",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Vine Platform Purple Coin #6",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Grass Ledge",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -15047,9 +15052,9 @@
     "sort-key": "row-10-1008"
   },
   {
-    "name": "Gold Leaf Tower Top Platform Purple Coin #1",
-    "requires": "({OptOne(|Spin|)} AND {OptOne(|Ground Pound|)})",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Top Platform Purple Coin #1",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Top",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -15057,9 +15062,9 @@
     "sort-key": "row-10-1009"
   },
   {
-    "name": "Gold Leaf Tower Top Platform Purple Coin #2",
-    "requires": "({OptOne(|Spin|)} AND {OptOne(|Ground Pound|)})",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Top Platform Purple Coin #2",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Top",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -15067,9 +15072,9 @@
     "sort-key": "row-10-1010"
   },
   {
-    "name": "Gold Leaf Tower Top Platform Purple Coin #3",
-    "requires": "({OptOne(|Spin|)} AND {OptOne(|Ground Pound|)})",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Top Platform Purple Coin #3",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Top",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -15077,9 +15082,9 @@
     "sort-key": "row-10-1011"
   },
   {
-    "name": "Gold Leaf Tower Top Platform Purple Coin #4",
-    "requires": "({OptOne(|Spin|)} AND {OptOne(|Ground Pound|)})",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Top Platform Purple Coin #4",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Top",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -15087,9 +15092,9 @@
     "sort-key": "row-10-1012"
   },
   {
-    "name": "Gold Leaf Tower Top Platform Purple Coin #5",
-    "requires": "({OptOne(|Spin|)} AND {OptOne(|Ground Pound|)})",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Top Platform Purple Coin #5",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Top",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -15097,9 +15102,9 @@
     "sort-key": "row-10-1013"
   },
   {
-    "name": "Gold Leaf Tower Top Platform Purple Coin #6",
-    "requires": "({OptOne(|Spin|)} AND {OptOne(|Ground Pound|)})",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Top Platform Purple Coin #6",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Top",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -15107,9 +15112,9 @@
     "sort-key": "row-10-1014"
   },
   {
-    "name": "Gold Leaf Tower Top Platform Purple Coin #7",
-    "requires": "({OptOne(|Spin|)} AND {OptOne(|Ground Pound|)})",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Top Platform Purple Coin #7",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Top",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -15117,9 +15122,9 @@
     "sort-key": "row-10-1015"
   },
   {
-    "name": "Gold Leaf Tower Top Platform Purple Coin #8",
-    "requires": "({OptOne(|Spin|)} AND {OptOne(|Ground Pound|)})",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Top Platform Purple Coin #8",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Top",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -15127,9 +15132,9 @@
     "sort-key": "row-10-1016"
   },
   {
-    "name": "Gold Leaf Tower Top Platform Purple Coin #9",
-    "requires": "({OptOne(|Spin|)} AND {OptOne(|Ground Pound|)})",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Top Platform Purple Coin #9",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Top",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -15137,9 +15142,9 @@
     "sort-key": "row-10-1017"
   },
   {
-    "name": "Gold Leaf Tower Top Platform Purple Coin #10",
-    "requires": "({OptOne(|Spin|)} AND {OptOne(|Ground Pound|)})",
-    "region": "Gold Leaf Galaxy (34)",
+    "name": "Gold Leaf - Tower Top Platform Purple Coin #10",
+    "requires": "",
+    "region": "Gold Leaf P - Tower Top",
     "category": [
       "Gold Leaf Purple Coins",
       "Purple Coin Locations"
@@ -20768,7 +20773,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin Second Closest to Tower #1",
-    "requires": "{OptOne(|Spin|)} OR {OptOne(|Long Jump|)} OR {OptOne(|Red Star|)}",
+    "requires": "|Has Red Star| or (|Medium Logic| and (|Can Air Spin| or |Can Long Jump|))",
     "region": "Gateway P - Start",
     "category": [
       "Gateway Purple Coins",
@@ -20778,7 +20783,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin Second Closest to Tower #2",
-    "requires": "{OptOne(|Spin|)} OR {OptOne(|Long Jump|)} OR {OptOne(|Red Star|)}",
+    "requires": "|Has Red Star| or (|Medium Logic| and (|Can Air Spin| or |Can Long Jump|))",
     "region": "Gateway P - Start",
     "category": [
       "Gateway Purple Coins",
@@ -20788,7 +20793,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin Third Closest to Tower #1",
-    "requires": "({OptOne(|Spin|)} AND {OptOne(|Long Jump|)}) OR {OptOne(|Red Star|)}",
+    "requires": "(|Can Long Spin| and |Medium Logic|) or |Has Red Star|",
     "region": "Gateway P - Start",
     "category": [
       "Gateway Purple Coins",
@@ -20798,7 +20803,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin Third Closest to Tower #2",
-    "requires": "({OptOne(|Spin|)} AND {OptOne(|Long Jump|)}) OR {OptOne(|Red Star|)}",
+    "requires": "(|Can Long Spin| and |Medium Logic|) or |Has Red Star|",
     "region": "Gateway P - Start",
     "category": [
       "Gateway Purple Coins",
@@ -20808,7 +20813,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin Fourth Closest Behind Tower",
-    "requires": "{OptOne(|Red Star|)} OR ({OptOne(|Long Jump|)} AND {YamlEnabled(Advanced_Logic)})",
+    "requires": "|Has Red Star| or (|Has Long Jump| and |Hard Logic|)",
     "region": "Gateway P - Start",
     "category": [
       "Gateway Purple Coins",
@@ -20818,7 +20823,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin #1",
-    "requires": "{OptOne(|Red Star|)}",
+    "requires": "",
     "region": "Gateway P - In Air",
     "category": [
       "Gateway Purple Coins",
@@ -20828,7 +20833,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin #2",
-    "requires": "{OptOne(|Red Star|)}",
+    "requires": "",
     "region": "Gateway P - In Air",
     "category": [
       "Gateway Purple Coins",
@@ -20838,7 +20843,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin #3",
-    "requires": "{OptOne(|Red Star|)}",
+    "requires": "",
     "region": "Gateway P - In Air",
     "category": [
       "Gateway Purple Coins",
@@ -20848,7 +20853,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin #4",
-    "requires": "{OptOne(|Red Star|)}",
+    "requires": "",
     "region": "Gateway P - In Air",
     "category": [
       "Gateway Purple Coins",
@@ -20858,7 +20863,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin #5",
-    "requires": "{OptOne(|Red Star|)}",
+    "requires": "",
     "region": "Gateway P - In Air",
     "category": [
       "Gateway Purple Coins",
@@ -20868,7 +20873,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin #6",
-    "requires": "{OptOne(|Red Star|)}",
+    "requires": "",
     "region": "Gateway P - In Air",
     "category": [
       "Gateway Purple Coins",
@@ -20878,7 +20883,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin #7",
-    "requires": "{OptOne(|Red Star|)}",
+    "requires": "",
     "region": "Gateway P - In Air",
     "category": [
       "Gateway Purple Coins",
@@ -20888,7 +20893,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin #8",
-    "requires": "{OptOne(|Red Star|)}",
+    "requires": "",
     "region": "Gateway P - In Air",
     "category": [
       "Gateway Purple Coins",
@@ -20898,7 +20903,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin #9",
-    "requires": "{OptOne(|Red Star|)}",
+    "requires": "",
     "region": "Gateway P - In Air",
     "category": [
       "Gateway Purple Coins",
@@ -20908,7 +20913,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin #10",
-    "requires": "{OptOne(|Red Star|)}",
+    "requires": "",
     "region": "Gateway P - In Air",
     "category": [
       "Gateway Purple Coins",
@@ -20918,7 +20923,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin #11",
-    "requires": "{OptOne(|Red Star|)}",
+    "requires": "",
     "region": "Gateway P - In Air",
     "category": [
       "Gateway Purple Coins",
@@ -20928,7 +20933,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin #12",
-    "requires": "{OptOne(|Red Star|)}",
+    "requires": "",
     "region": "Gateway P - In Air",
     "category": [
       "Gateway Purple Coins",
@@ -20938,7 +20943,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin #13",
-    "requires": "{OptOne(|Red Star|)}",
+    "requires": "",
     "region": "Gateway P - In Air",
     "category": [
       "Gateway Purple Coins",
@@ -20948,7 +20953,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin #14",
-    "requires": "{OptOne(|Red Star|)}",
+    "requires": "",
     "region": "Gateway P - In Air",
     "category": [
       "Gateway Purple Coins",
@@ -20958,7 +20963,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin #15",
-    "requires": "{OptOne(|Red Star|)}",
+    "requires": "",
     "region": "Gateway P - In Air",
     "category": [
       "Gateway Purple Coins",
@@ -20968,7 +20973,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin #16",
-    "requires": "{OptOne(|Red Star|)}",
+    "requires": "",
     "region": "Gateway P - In Air",
     "category": [
       "Gateway Purple Coins",
@@ -20978,7 +20983,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin #17",
-    "requires": "{OptOne(|Red Star|)}",
+    "requires": "",
     "region": "Gateway P - In Air",
     "category": [
       "Gateway Purple Coins",
@@ -20988,7 +20993,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin #18",
-    "requires": "{OptOne(|Red Star|)}",
+    "requires": "",
     "region": "Gateway P - In Air",
     "category": [
       "Gateway Purple Coins",
@@ -20998,7 +21003,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin #19",
-    "requires": "{OptOne(|Red Star|)}",
+    "requires": "",
     "region": "Gateway P - In Air",
     "category": [
       "Gateway Purple Coins",
@@ -21008,7 +21013,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin #20",
-    "requires": "{OptOne(|Red Star|)}",
+    "requires": "",
     "region": "Gateway P - In Air",
     "category": [
       "Gateway Purple Coins",
@@ -21018,7 +21023,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin #21",
-    "requires": "{OptOne(|Red Star|)}",
+    "requires": "",
     "region": "Gateway P - In Air",
     "category": [
       "Gateway Purple Coins",
@@ -21028,7 +21033,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin #22",
-    "requires": "{OptOne(|Red Star|)}",
+    "requires": "",
     "region": "Gateway P - In Air",
     "category": [
       "Gateway Purple Coins",
@@ -21038,7 +21043,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin #23",
-    "requires": "{OptOne(|Red Star|)}",
+    "requires": "",
     "region": "Gateway P - In Air",
     "category": [
       "Gateway Purple Coins",
