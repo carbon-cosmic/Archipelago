@@ -3581,8 +3581,8 @@
   },
   {
     "name": "The Sinking Lava Spire",
-    "requires": "{OptOne(|Spin|)} AND {OptOne(|Pull Stars|)} AND (({OptOne(|Ground Pound|)} AND {OptOne(|Wall Jump|)}) OR {YamlEnabled(Advanced_Logic)})",
-    "region": "Melty Molten ",
+    "requires": "|Has Ground Spin|",
+    "region": "Melty Molten 1 - Spire Top",
     "category": [
       "Garden",
       "Power Stars"
@@ -3590,9 +3590,9 @@
     "sort-key": "row-08-045"
   },
   {
-    "name": "Melty Molten 1 Secret Pull Star 1-Up",
-    "requires": "{OptOne(|Pull Stars|)} AND (({OptOne(|Wall Jump|)} AND {OptOne(|Ground Pound|)}) OR {OptOne(|Spin|)} OR ({OptOne(|Backflip|)} AND {YamlEnabled(Advanced_Logic)}))",
-    "region": "Melty Molten Galaxy (52)",
+    "name": "Melty Molten 1 - Secret Pull Star 1-Up",
+    "requires": "",
+    "region": "Melty Molten 1 - Pull Stars",
     "category": [
       "Garden",
       "1-Ups"
@@ -3600,19 +3600,19 @@
     "sort-key": "row-08-046"
   },
   {
-    "name": "Melty Molten 1 Spire Alcove Crystal 1-Up",
-    "requires": "{OptOne(|Spin|)} AND {OptOne(|Pull Stars|)}",
-    "region": "Melty Molten Galaxy (52)",
+    "name": "Melty Molten 1 - Pull Star Life Mushroom",
+    "requires": "",
+    "region": "Melty Molten 1 - Pull Stars",
     "category": [
       "Garden",
-      "1-Ups"
+      "Life Mushrooms"
     ],
     "sort-key": "row-08-047"
   },
   {
-    "name": "Melty Molten 1 Spire Outer Platform 1-Up",
-    "requires": "{OptOne(|Pull Stars|)} AND (({OptOne(|Wall Jump|)} AND {OptOne(|Ground Pound|)}) OR ({YamlEnabled(Advanced_Logic)} AND ({OptOne(|Spin|)} OR {OptOne(|Backflip|)})))",
-    "region": "Melty Molten Galaxy (52)",
+    "name": "Melty Molten 1 - Spire Alcove Crystal 1-Up",
+    "requires": "|Has Ground Spin|",
+    "region": "Melty Molten 1 - Spire Crystal",
     "category": [
       "Garden",
       "1-Ups"
@@ -3620,19 +3620,19 @@
     "sort-key": "row-08-048"
   },
   {
-    "name": "Melty Molten 1 Pull Star Life Mushroom",
-    "requires": "{OptOne(|Pull Stars|)} AND (({OptOne(|Wall Jump|)} AND {OptOne(|Ground Pound|)}) OR {OptOne(|Spin|)} OR ({OptOne(|Backflip|)} AND {YamlEnabled(Advanced_Logic)}))",
-    "region": "Melty Molten Galaxy (52)",
+    "name": "Melty Molten 1 - Spire Outer Platform 1-Up",
+    "requires": "",
+    "region": "Melty Molten 1 - Spire Top",
     "category": [
       "Garden",
-      "Life Mushrooms"
+      "1-Ups"
     ],
     "sort-key": "row-08-049"
   },
   {
     "name": "Though the Meteor Storm",
-    "requires": "({OptOne(|Spin|)} OR {OptOne(|Ground Pound|)}) AND {OptOne(|Star Ball|)}",
-    "region": "Melty Molten Galaxy (52)",
+    "requires": "",
+    "region": "Melty Molten 2 - Star Ball Section",
     "category": [
       "Garden",
       "Power Stars"
@@ -3640,9 +3640,9 @@
     "sort-key": "row-08-050"
   },
   {
-    "name": "Melty Molten 2 1-Up Under Thwomp",
+    "name": "Melty Molten 2 - 1-Up Under Thwomp",
     "requires": "",
-    "region": "Melty Molten Galaxy (52)",
+    "region": "Melty Molten 2 - Thwomp Planet",
     "category": [
       "Garden",
       "1-Ups"
@@ -3650,29 +3650,9 @@
     "sort-key": "row-08-051"
   },
   {
-    "name": "Melty Molten 2 Star Ball Stone Square 1-Up",
-    "requires": "({OptOne(|Spin|)} OR {OptOne(|Ground Pound|)}) AND {OptOne(|Star Ball|)}",
-    "region": "Melty Molten Galaxy (52)",
-    "category": [
-      "Garden",
-      "1-Ups"
-    ],
-    "sort-key": "row-08-052"
-  },
-  {
-    "name": "Melty Molten 2 Star Ball Lava Path 1-Up",
-    "requires": "({OptOne(|Spin|)} OR {OptOne(|Ground Pound|)}) AND {OptOne(|Star Ball|)}",
-    "region": "Melty Molten Galaxy (52)",
-    "category": [
-      "Garden",
-      "1-Ups"
-    ],
-    "sort-key": "row-08-053"
-  },
-  {
-    "name": "Melty Molten 2 Star Chip Area Life Mushroom",
-    "requires": "{OptOne(|Spin|)}",
-    "region": "Melty Molten Galaxy (52)",
+    "name": "Melty Molten 2 - Star Chips Life Mushroom",
+    "requires": "|Has Ground Spin|",
+    "region": "Melty Molten 2 - Star Chips",
     "category": [
       "Garden",
       "Life Mushrooms"
@@ -3680,9 +3660,29 @@
     "sort-key": "row-08-054"
   },
   {
+    "name": "Melty Molten 2 - Star Ball Stone Square 1-Up",
+    "requires": "",
+    "region": "Melty Molten 2 - Star Ball Section",
+    "category": [
+      "Garden",
+      "1-Ups"
+    ],
+    "sort-key": "row-08-053"
+  },
+  {
+    "name": "Melty Molten 2 - Star Ball Lava Path 1-Up",
+    "requires": "",
+    "region": "Melty Molten 2 - Star Ball Section",
+    "category": [
+      "Garden",
+      "1-Ups"
+    ],
+    "sort-key": "row-08-054"
+  },
+  {
     "name": "Fiery Dino Piranha",
-    "requires": "{OptOne(|Spin|)}",
-    "region": "Melty Molten Galaxy (52)",
+    "requires": "|Has Ground Spin|",
+    "region": "Melty Molten 3 - Boss Planet",
     "category": [
       "Garden",
       "Power Stars"
@@ -3690,9 +3690,9 @@
     "sort-key": "row-08-055"
   },
   {
-    "name": "Melty Molten 3 1-Up Above Brick Block At Start",
-    "requires": "{OptOne(|Spin|)} OR {OptOne(|Backflip|)} OR {OptOne(|Sideflip|)}",
-    "region": "Melty Molten Galaxy (52)",
+    "name": "Melty Molten 3 - 1-Up Above Brick Block",
+    "requires": "|Jump Height 3| or (|Jump Height 2| and |Hard Logic|)",
+    "region": "Melty Molten 3 - Volcano Planet",
     "category": [
       "Garden",
       "1-Ups"
@@ -3700,29 +3700,29 @@
     "sort-key": "row-08-056"
   },
   {
-    "name": "Melty Molten 3 Luma Shop",
-    "requires": "{OptOne(|Spin|)} OR {OptOne(|Wall Jump|)} OR {OptOne(|Backflip|)} OR {OptOne(|Sideflip|)} OR {YamlEnabled(Advanced_Logic)}",
-    "region": "Melty Molten Galaxy (52)",
+    "name": "Melty Molten 3 - Circling Platforms Life Mushroom",
+    "requires": "",
+    "region": "Melty Molten 3 - Rotating Platforms",
     "category": [
       "Garden",
-      "Luma Shops"
+      "Life Mushrooms"
     ],
     "sort-key": "row-08-057"
   },
   {
-    "name": "Melty Molten 3 Circling Platforms Life Mushroom",
-    "requires": "{OptOne(|Spin|)} OR {OptOne(|Wall Jump|)} OR {OptOne(|Backflip|)} OR {OptOne(|Sideflip|)} OR {YamlEnabled(Advanced_Logic)}",
-    "region": "Melty Molten Galaxy (52)",
+    "name": "Melty Molten 3 - Luma Shop",
+    "requires": "",
+    "region": "Melty Molten 3 - Lava Platforms",
     "category": [
       "Garden",
-      "Life Mushrooms"
+      "Luma Shops"
     ],
     "sort-key": "row-08-058"
   },
   {
     "name": "Lava Spire Daredevil Run",
-    "requires": "{OptOne(|Daredevil Comets|)} AND {OptOne(|Melty Molten Comet Medal|)} AND {OptOne(|Ground Pound|)} AND {OptOne(|Wall Jump|)} AND {OptOne(|Spin|)} AND {OptOne(|Pull Stars|)}",
-    "region": "Melty Molten Galaxy (52)",
+    "requires": "|Has Ground Spin|",
+    "region": "Melty Molten C - Spire Top",
     "category": [
       "Garden",
       "Power Stars"
@@ -3740,9 +3740,9 @@
   "sort-key": "row-08-060"
 },
   {
-    "name": "Melty Molten Purple Lava Pools Crystal 1-Up",
-    "requires": " |Grand Star (Purple Coins)| AND {OptOne(|Melty Molten Comet Medal|)}  AND {OptOne(|Spin|)}",
-    "region": "Melty Molten Galaxy (52)",
+    "name": "Melty Molten P - Lava Pools Crystal 1-Up",
+    "requires": "|Has Ground Spin|",
+    "region": "Melty Molten P - Lava Pools",
     "category": [
       "Garden",
       "1-Ups"
@@ -3750,9 +3750,9 @@
     "sort-key": "row-08-061"
   },
   {
-    "name": "Melty Molten Purple Lava Pools Crystal Life Mushroom",
-    "requires": "{OptOne(|Spin|)} AND  |Grand Star (Purple Coins)| AND {OptOne(|Melty Molten Comet Medal|)} ",
-    "region": "Melty Molten Galaxy (52)",
+    "name": "Melty Molten P - Lava Pools Crystal Life Mushroom",
+    "requires": "|Has Ground Spin|",
+    "region": "Melty Molten P - Lava Pools",
     "category": [
       "Garden",
       "Life Mushrooms"
@@ -3761,8 +3761,8 @@
   },
   {
     "name": "Burning Tide",
-    "requires": "({OptOne(|Wall Jump|)} AND {OptOne(|Ground Pound|)}) OR {OptOne(|Spin|)} OR ({OptOne(|Backflip|)} AND {YamlEnabled(Advanced_Logic)})",
-    "region": "Melty Molten Galaxy (52)",
+    "requires": "",
+    "region": "Melty Molten S - Lava Tide",
     "category": [
       "Garden",
       "Power Stars"
@@ -3771,8 +3771,8 @@
   },
   {
     "name": "Melty Molten Secret ? Block Life Mushroom",
-    "requires": "({OptOne(|Wall Jump|)} AND {OptOne(|Ground Pound|)} AND {OptOne(|Sideflip|)}) OR {OptOne(|Spin|)} OR ({OptOne(|Backflip|)} AND {YamlEnabled(Advanced_Logic)})",
-    "region": "Melty Molten Galaxy (52)",
+    "requires": "|Jump Height 2|",
+    "region": "Melty Molten S - Lava Tide",
     "category": [
       "Garden",
       "Life Mushrooms"
@@ -3781,8 +3781,8 @@
   },
   {
     "name": "Star Bunnies in the Snow",
-    "requires": "{OptOne(|Koopa Shell|)} AND {OptOne(|Fire Flower|)}",
-    "region": "Snow Cap Galaxy (52)",
+    "requires": "|Has Fire Flower|",
+    "region": "Snow Cap - Snowy Planet",
     "category": [
       "Garden",
       "Power Stars"

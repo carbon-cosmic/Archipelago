@@ -489,6 +489,10 @@
       "connects_to": [],
       "requires": "|Bee Crystals|"
     },
+    "Honeyhive C - Race Start": {
+      "connects_to": [],
+      "requires": "{can_access_comet(2, Honeyhive)}"
+    },
 
     "Honeyhive P - Start": {
       "connects_to": [
@@ -1803,7 +1807,7 @@
       "connects_to": [
         "Dusty Dune C - Boulders"
       ],
-      "requires": "{canAccessComet(0, Dusty Dune)}"
+      "requires": "{can_access_comet(0, Dusty Dune)}"
     },
     "Dusty Dune C - Boulders": {
       "connects_to": [
@@ -2955,7 +2959,275 @@
       "requires": ""
     },
     "Melty Molten Galaxy": {
-      "connects_to": []
+      "connects_to": [
+        "Melty Molten 1 - Volcano Planet",
+        "Melty Molten 2 - Volcano Planet",
+        "Melty Molten 3 - Volcano Planet",
+        "Melty Molten C - Volcano Planet",
+        "Melty Molten P - Lava Pools"
+      ]
+    },
+    "Melty Molten 1 - Volcano Planet": {
+      "connects_to": [
+        "Melty Molten 1 - Volcano Front Wall",
+        "Melty Molten 1 - Volcano Side Wall"
+      ],
+      "requires": ""
+    },
+    "Melty Molten 1 - Volcano Front Wall": {
+      "connects_to": [
+        "Melty Molten 1 - Volcano Wall Top"
+      ],
+      "requires": ""
+    },
+    "Melty Molten 1 - Volcano Side Wall": {
+      "connects_to": [
+        "Melty Molten 1 - Volcano Wall Top"
+      ],
+      "requires": "|Has Long Jump| or |Medium Logic|"
+    },
+    "Melty Molten 1 - Volcano Wall Top": {
+      "connects_to": [
+        "Melty Molten 1 - Volcano Mountaintop"
+      ],
+      "requires": "",
+      "entrance_requires": {
+        "Melty Molten 1 - Volcano Side Wall": "|Has Air Spin| or (|Has Backflip| and |Hard Logic|)",
+        "Melty Molten 1 - Volcano Front Wall": "|Has Ground Pound| and |Has Wall Jump|"
+      }
+    },
+    "Melty Molten 1 - Volcano Mountaintop": {
+      "connects_to": [
+        "Melty Molten 1 - Pull Stars Start"
+      ],
+      "requires": ""
+    },
+    "Melty Molten 1 - Pull Stars Start": {
+      "connects_to": [
+        "Melty Molten 1 - Pull Stars",
+        "Melty Molten S - Lava Tide"
+      ],
+      "requires": ""
+    },
+    "Melty Molten 1 - Pull Stars": {
+      "connects_to": [
+        "Melty Molten 1 - Sinking UFO"
+      ],
+      "requires": "|Has Pull Stars|"
+    },
+    "Melty Molten 1 - Sinking UFO": {
+      "connects_to": [
+        "Melty Molten 1 - Li'l Cinders"
+      ],
+      "requires": ""
+    },
+    "Melty Molten 1 - Li'l Cinders": {
+      "connects_to": [
+        "Melty Molten 1 - Spire Path"
+      ],
+      "requires": ""
+    },
+    "Melty Molten 1 - Spire Path": {
+      "connects_to": [
+        "Melty Molten 1 - Sinking Spire Base"
+      ],
+      "requires": ""
+    },
+    "Melty Molten 1 - Sinking Spire Base": {
+      "connects_to": [
+        "Melty Molten 1 - Spire Crystal",
+        "Melty Molten 1 - Spire Wall Jumps"
+      ],
+      "requires": ""
+    },
+    "Melty Molten 1 - Spire Wall Jumps": {
+      "connects_to": [
+        "Melty Molten 1 - Spire Top"
+      ],
+      "requires": "|Has Ground Pound| and |Has Wall Jump|"
+    },
+    "Melty Molten 1 - Spire Crystal": {
+      "connects_to": [
+        "Melty Molten 1 - Spire Top"
+      ],
+      "requires": "|Has Back or Sideflip| or (|Has Air Spin| and |Medium Logic|) or |Hard Logic|",
+      "exit_requires": {
+        "Melty Molten 1 - Spire Top": "|Hard Logic|"
+      }
+    },
+    "Melty Molten 1 - Spire Top": {
+      "connects_to": [],
+      "requires": ""
+    },
+    "Melty Molten 2 - Volcano Planet": {
+      "connects_to": [
+        "Melty Molten 2 - Thwomp Planet"
+      ],
+      "requires": ""
+    },
+    "Melty Molten 2 - Thwomp Planet": {
+      "connects_to": [
+        "Melty Molten 2 - Star Chips"
+      ],
+      "requires": ""
+    },
+    "Melty Molten 2 - Star Chips": {
+      "connects_to": [
+        "Melty Molten 2 - Bullet Bill Planet"
+      ],
+      "requires": ""
+    },
+    "Melty Molten 2 - Bullet Bill Planet": {
+      "connects_to": [
+        "Melty Molten 2 - Star Ball Start"
+      ],
+      "requires": "|Can Break Crates|"
+    },
+    "Melty Molten 2 - Star Ball Start": {
+      "connects_to": [
+        "Melty Molten 2 - Star Ball Section"
+      ],
+      "requires": ""
+    },
+    "Melty Molten 2 - Star Ball Section": {
+      "connects_to": [],
+      "requires": "|Has Star Ball|"
+    },
+    "Melty Molten 3 - Volcano Planet": {
+      "connects_to": [
+        "Melty Molten 3 - Volcano Front Wall",
+        "Melty Molten 3 - Volcano Side Wall"
+      ],
+      "requires": ""
+    },
+    "Melty Molten 3 - Volcano Front Wall": {
+      "connects_to": [
+        "Melty Molten 3 - Li'l Cinders"
+      ],
+      "requires": "|Has Long Jump| or |Medium Logic| or |Has Air Spin|"
+    },
+    "Melty Molten 3 - Volcano Side Wall": {
+      "connects_to": [
+        "Melty Molten 1 - Li'l Cinders "
+      ],
+      "requires": ""
+    },
+    "Melty Molten 3 - Li'l Cinders": {
+      "connects_to": [
+        "Melty Molten 3 - Rotating Platforms"
+      ],
+      "requires": "",
+      "entrance_requires": {
+        "Melty Molten 3 - Volcano Front Wall": "|Has Ground Pound| and |Has Wall Jump|",
+        "Melty Molten 3 - Volcan Side Wall": "|Jump Height 2| or |Has Wall Jump| or |Hard Logic|"
+      }
+    },
+    "Melty Molten 3 - Rotating Platforms": {
+      "connects_to": [
+        "Melty Molten 3 - Lava Platforms"
+      ],
+      "requires": ""
+    },
+    "Melty Molten 3 - Lava Platforms": {
+      "connects_to": [
+        "Melty Molten 3 - Boss Planet"
+      ],
+      "requires": ""
+    },
+    "Melty Molten 3 - Boss Planet": {
+      "connects_to": [],
+      "requires": ""
+    },
+    "Melty Molten S - Lava Tide": {
+      "connects_to": [],
+      "requires": "(|Has Ground Spin| and |Has Ground Pound|) or |Hard Logic|"
+    },
+    "Melty Molten C - Volcano Planet": {
+      "connects_to": [
+        "Melty Molten C - Volcano Front Wall",
+        "Melty Molten C - Volcano Side Wall"
+      ],
+      "requires": "{can_access_comet(1, Melty Molten)}"
+    },
+    "Melty Molten C - Volcano Front Wall": {
+      "connects_to": [
+        "Melty Molten C - Volcano Wall Top"
+      ],
+      "requires": ""
+    },
+    "Melty Molten C - Volcano Side Wall": {
+      "connects_to": [
+        "Melty Molten C - Volcano Wall Top"
+      ],
+      "requires": "|Has Long Jump|"
+    },
+    "Melty Molten C - Volcano Wall Top": {
+      "connects_to": [
+        "Melty Molten C - Volcano Mountaintop"
+      ],
+      "requires": "",
+      "entrance_requires": {
+        "Melty Molten C - Volcano Side Wall": "|Has Air Spin| or (|Has Backflip| and |Hard Logic|)",
+        "Melty Molten C - Volcano Front Wall": "|Has Ground Pound| and |Has Wall Jump|"
+      }
+    },
+    "Melty Molten C - Volcano Mountaintop": {
+      "connects_to": [
+        "Melty Molten C - Pull Stars Start"
+      ],
+      "requires": ""
+    },
+    "Melty Molten C - Pull Stars Start": {
+      "connects_to": [
+        "Melty Molten C - Pull Stars"
+      ],
+      "requires": ""
+    },
+    "Melty Molten C - Pull Stars": {
+      "connects_to": [
+        "Melty Molten C - Sinking UFO"
+      ],
+      "requires": "|Has Pull Stars|"
+    },
+    "Melty Molten C - Sinking UFO": {
+      "connects_to": [
+        "Melty Molten C - Li'l Cinders"
+      ],
+      "requires": ""
+    },
+    "Melty Molten C - Li'l Cinders": {
+      "connects_to": [
+        "Melty Molten C - Spire Path"
+      ],
+      "requires": ""
+    },
+    "Melty Molten C - Spire Path": {
+      "connects_to": [
+        "Melty Molten C - Sinking Spire Base"
+      ],
+      "requires": ""
+    },
+    "Melty Molten C - Sinking Spire Base": {
+      "connects_to": [
+        "Melty Molten C - Spire Wall Jumps"
+      ],
+      "requires": ""
+    },
+    "Melty Molten C - Spire Wall Jumps": {
+      "connects_to": [
+        "Melty Molten C - Spire Top"
+      ],
+      "requires": "|Has Ground Pound| and |Has Wall Jump|"
+    },
+    "Melty Molten C - Spire Top": {
+      "connects_to": [],
+      "requires": ""
+    },
+    "Melty Molten P - Lava Pools": {
+      "connects_to": [
+        "Melty Molten P - "
+      ],
+      "requires": "{can_access_comet(4, Melty Molten)}"
     },
     "Snow Cap Galaxy": {
       "connects_to": [
