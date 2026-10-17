@@ -71,7 +71,7 @@
   },
   {
   "name": "Gateway's Purple Coins",
-  "requires": "{OptOne(|Gateway Purple Coin:100|)} and |Has Red Star|",
+  "requires": "|Purples when I figure them out| and |Has Red Star|",
   "region": "Gateway 2 - In Air",
   "category": [
     "Gateway",
@@ -1391,7 +1391,7 @@
   },
   {
     "name": "Ghostly S - First ? Coin",
-    "requires": "{OptOne(|Spin|)}",
+    "requires": "",
     "region": "Ghostly S - Matter Splatter",
     "category": [
       "Kitchen",
@@ -1401,7 +1401,7 @@
   },
   {
     "name": "Ghostly S - Second ? Coin",
-    "requires": "{OptOne(|Spin|)}",
+    "requires": "",
     "region": "Ghostly S - Matter Splatter",
     "category": [
       "Kitchen",
@@ -3262,7 +3262,7 @@
   {
     "name": "Ghost Ship Daredevil Run",
     "requires": "|Has Koopa Shell| and (|Has Ground Spin| or |Medium Logic|)",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark C - Cavern",
     "category": [
       "Garden",
       "Power Stars"
@@ -3271,8 +3271,8 @@
   },
   {
   "name": "Plunder the Purple Coins",
-  "requires": " |Grand Star (Purple Coins)| AND {OptOne(|Deep Dark Comet Medal|)}  AND {OptOne(|Deep Dark Purple Coin:100|)} AND {OptOne(|Spin|)} AND {OptOne(|Wall Jump|)} AND {OptOne(|Long Jump|)}",
-  "region": "Deep Dark Galaxy (46)",
+  "requires": "|Purples when I figure them out| and |Can Wall Spin| and |Has Long Jump| and (|Jump Height 4| or |Medium Logic|)",
+  "region": "Deep Dark P - Cavern Beach",
   "category": [
     "Garden",
     "Power Stars"
@@ -3282,7 +3282,7 @@
   {
     "name": "Boo in a Box",
     "requires": "|Has Air Spin|",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark S - Boo Box",
     "category": [
       "Garden",
       "Power Stars"
@@ -17652,9 +17652,9 @@
     "sort-key": "row-10-1876"
   },
   {
-    "name": "Deep Dark Purple Coin on Crate Behind Start",
+    "name": "Deep Dark - Purple Coin on Crate Behind Start",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Beach",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17662,9 +17662,9 @@
     "sort-key": "row-10-1222"
   },
   {
-    "name": "Deep Dark Purple Coin on Surface Behind Start",
+    "name": "Deep Dark - Purple Coin on Surface Behind Start",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Behind Start",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17672,9 +17672,9 @@
     "sort-key": "row-10-1223"
   },
   {
-    "name": "Deep Dark Purple Coin Under Crate Behind Start #1",
-    "requires": "({OptOne(|Ground Pound|)} OR {YamlEnabled(Advanced_Logic)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Purple Coin Under Crate Behind Start #1",
+    "requires": "",
+    "region": "Deep Dark P - Behind Start",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17682,9 +17682,9 @@
     "sort-key": "row-10-1224"
   },
   {
-    "name": "Deep Dark Purple Coin Under Crate Behind Start #2",
-    "requires": "({OptOne(|Ground Pound|)} OR {YamlEnabled(Advanced_Logic)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Purple Coin Under Crate Behind Start #2",
+    "requires": "",
+    "region": "Deep Dark P - Behind Start",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17692,9 +17692,9 @@
     "sort-key": "row-10-1225"
   },
   {
-    "name": "Deep Dark Purple Coin Underwater Behind Start #1",
-    "requires": "({OptOne(|Ground Pound|)} OR {YamlEnabled(Advanced_Logic)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Purple Coin Underwater Behind Start #1",
+    "requires": "",
+    "region": "Deep Dark P - Behind Start",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17702,9 +17702,9 @@
     "sort-key": "row-10-1226"
   },
   {
-    "name": "Deep Dark Purple Coin Underwater Behind Start #2",
-    "requires": "({OptOne(|Ground Pound|)} OR {YamlEnabled(Advanced_Logic)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Purple Coin Underwater Behind Start #2",
+    "requires": "",
+    "region": "Deep Dark P - Behind Start",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17712,9 +17712,9 @@
     "sort-key": "row-10-1227"
   },
   {
-    "name": "Deep Dark Purple Coin Underwater Behind Start #3",
-    "requires": "({OptOne(|Ground Pound|)} OR {YamlEnabled(Advanced_Logic)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Purple Coin Underwater Behind Start #3",
+    "requires": "",
+    "region": "Deep Dark P - Behind Start",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17722,9 +17722,9 @@
     "sort-key": "row-10-1228"
   },
   {
-    "name": "Deep Dark Purple Coin Underwater Behind Start #4",
-    "requires": "({OptOne(|Ground Pound|)} OR {YamlEnabled(Advanced_Logic)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Purple Coin Underwater Behind Start #4",
+    "requires": "",
+    "region": "Deep Dark P - Behind Start",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17732,9 +17732,9 @@
     "sort-key": "row-10-1229"
   },
   {
-    "name": "Deep Dark Purple Coin Underwater Behind Start #5",
-    "requires": "({OptOne(|Ground Pound|)} OR {YamlEnabled(Advanced_Logic)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Purple Coin Underwater Behind Start #5",
+    "requires": "",
+    "region": "Deep Dark P - Behind Start",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17742,9 +17742,9 @@
     "sort-key": "row-10-1230"
   },
   {
-    "name": "Deep Dark Purple Coin Underwater Behind Start #6",
-    "requires": "({OptOne(|Ground Pound|)} OR {YamlEnabled(Advanced_Logic)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Purple Coin Underwater Behind Start #6",
+    "requires": "",
+    "region": "Deep Dark P - Behind Start",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17752,9 +17752,9 @@
     "sort-key": "row-10-1231"
   },
   {
-    "name": "Deep Dark Purple Coin Underwater Behind Start #7",
-    "requires": "({OptOne(|Ground Pound|)} OR {YamlEnabled(Advanced_Logic)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Purple Coin Underwater Behind Start #7",
+    "requires": "",
+    "region": "Deep Dark P - Behind Start",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17762,9 +17762,9 @@
     "sort-key": "row-10-1232"
   },
   {
-    "name": "Deep Dark Purple Coin Underwater Behind Start #8",
-    "requires": "({OptOne(|Ground Pound|)} OR {YamlEnabled(Advanced_Logic)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Purple Coin Underwater Behind Start #8",
+    "requires": "",
+    "region": "Deep Dark P - Behind Start",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17772,9 +17772,9 @@
     "sort-key": "row-10-1233"
   },
   {
-    "name": "Deep Dark Purple Coin Underwater Behind Start #9",
-    "requires": "({OptOne(|Ground Pound|)} OR {YamlEnabled(Advanced_Logic)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Purple Coin Underwater Behind Start #9",
+    "requires": "",
+    "region": "Deep Dark P - Behind Start",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17782,9 +17782,9 @@
     "sort-key": "row-10-1234"
   },
   {
-    "name": "Deep Dark Purple Coin Underwater Behind Start #10",
-    "requires": "({OptOne(|Ground Pound|)} OR {YamlEnabled(Advanced_Logic)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Purple Coin Underwater Behind Start #10",
+    "requires": "",
+    "region": "Deep Dark P - Behind Start",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17792,9 +17792,9 @@
     "sort-key": "row-10-1235"
   },
   {
-    "name": "Deep Dark Purple Coin By Captain Toad",
+    "name": "Deep Dark - Purple Coin By Captain Toad",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Beach",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17802,9 +17802,9 @@
     "sort-key": "row-10-1236"
   },
   {
-    "name": "Deep Dark Purple Coin in Air by Start",
-    "requires": "({OptOne(|Spin|)} OR {OptOne(|Backflip|)} OR {OptOne(|Sideflip|)} OR {OptOne(|Wall Jump|)} OR {OptOne(|Triple Jump|)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Purple Coin in Air by Start",
+    "requires": "|Jump Height 3| or |Has Wall Jump| or (|Jump Height 2| and |Medium Logic|)",
+    "region": "Deep Dark P - Cavern Beach",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17812,9 +17812,9 @@
     "sort-key": "row-10-1237"
   },
   {
-    "name": "Deep Dark Purple Coin on Far Corner of Beach",
+    "name": "Deep Dark - Purple Coin on Far Corner of Beach",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Beach",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17822,9 +17822,9 @@
     "sort-key": "row-10-1238"
   },
   {
-    "name": "Deep Dark Purple Coin On First Ledge #1",
+    "name": "Deep Dark - Purple Coin On First Ledge #1",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Beach",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17832,9 +17832,9 @@
     "sort-key": "row-10-1239"
   },
   {
-    "name": "Deep Dark Purple Coin On First Ledge #2",
+    "name": "Deep Dark - Purple Coin On First Ledge #2",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Beach",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17842,9 +17842,9 @@
     "sort-key": "row-10-1240"
   },
   {
-    "name": "Deep Dark Purple Coin on Second Ledge #1",
-    "requires": "({OptOne(|Backflip|)} OR {OptOne(|Sideflip|)} OR {OptOne(|Spin|)} OR {OptOne(|Triple Jump|)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Purple Coin on Second Ledge #1",
+    "requires": "",
+    "region": "Deep Dark P - Second Ledge",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17852,9 +17852,9 @@
     "sort-key": "row-10-1241"
   },
   {
-    "name": "Deep Dark Purple Coin on Second Ledge #2",
-    "requires": "({OptOne(|Backflip|)} OR {OptOne(|Sideflip|)} OR {OptOne(|Spin|)} OR {OptOne(|Triple Jump|)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Purple Coin on Second Ledge #2",
+    "requires": "",
+    "region": "Deep Dark P - Second Ledge",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17862,9 +17862,9 @@
     "sort-key": "row-10-1242"
   },
   {
-    "name": "Deep Dark Purple Coin on Second Ledge #3",
-    "requires": "({OptOne(|Backflip|)} OR {OptOne(|Sideflip|)} OR {OptOne(|Spin|)} OR {OptOne(|Triple Jump|)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Purple Coin on Second Ledge #3",
+    "requires": "",
+    "region": "Deep Dark P - Second Ledge",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17872,9 +17872,9 @@
     "sort-key": "row-10-1243"
   },
   {
-    "name": "Deep Dark Purple Coin on Left Third Ledge #1",
-    "requires": "({OptOne(|Backflip|)} OR {OptOne(|Sideflip|)} OR {OptOne(|Spin|)} OR {OptOne(|Triple Jump|)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Purple Coin on Left Highest Ledge #1",
+    "requires": "",
+    "region": "Deep Dark P - Third Ledges",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17882,9 +17882,9 @@
     "sort-key": "row-10-1244"
   },
   {
-    "name": "Deep Dark Purple Coin on Left Third Ledge #2",
-    "requires": "({OptOne(|Backflip|)} OR {OptOne(|Sideflip|)} OR {OptOne(|Spin|)} OR {OptOne(|Triple Jump|)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Purple Coin on Left Highest Ledge #2",
+    "requires": "",
+    "region": "Deep Dark P - Third Ledges",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17892,9 +17892,9 @@
     "sort-key": "row-10-1245"
   },
   {
-    "name": "Deep Dark Purple Coin Above Left Third Ledge",
-    "requires": "({OptOne(|Backflip|)} OR {OptOne(|Sideflip|)} OR ({OptOne(|Spin|)} AND ({OptOne(|Triple Jump|)} OR {OptOne(|Wall Jump|)})))",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Purple Coin Above Left Highest Ledge",
+    "requires": "|Narrow Jump 5| or (|Has Double Jump| and |Has Air Spin|) or (|Jump Height 2| and |Has Wall Jump|)",
+    "region": "Deep Dark P - ",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17902,9 +17902,9 @@
     "sort-key": "row-10-1246"
   },
   {
-    "name": "Deep Dark Purple Coin on Right Third Ledge #1",
-    "requires": "({OptOne(|Backflip|)} OR {OptOne(|Sideflip|)} OR {OptOne(|Spin|)} OR {OptOne(|Triple Jump|)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Purple Coin on Right Highest Ledge #1",
+    "requires": "",
+    "region": "Deep Dark P - Third Ledges",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17912,9 +17912,9 @@
     "sort-key": "row-10-1247"
   },
   {
-    "name": "Deep Dark Purple Coin on Right Third Ledge #2",
-    "requires": "({OptOne(|Backflip|)} OR {OptOne(|Sideflip|)} OR {OptOne(|Spin|)} OR {OptOne(|Triple Jump|)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Purple Coin on Right Highest Ledge #2",
+    "requires": "",
+    "region": "Deep Dark P - Third Ledges",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17922,9 +17922,9 @@
     "sort-key": "row-10-1248"
   },
   {
-    "name": "Deep Dark Purple Coin on Right Third Ledge #3",
-    "requires": "({OptOne(|Backflip|)} OR {OptOne(|Sideflip|)} OR {OptOne(|Spin|)} OR {OptOne(|Triple Jump|)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Purple Coin on Right Highest Ledge #3",
+    "requires": "",
+    "region": "Deep Dark P - Third Ledges",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17932,9 +17932,9 @@
     "sort-key": "row-10-1249"
   },
   {
-    "name": "Deep Dark Purple Coin Above Right Third Ledge",
-    "requires": "({OptOne(|Backflip|)} OR {OptOne(|Sideflip|)} OR {OptOne(|Spin|)} OR {OptOne(|Triple Jump|)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Purple Coin Above Right Third Ledge",
+    "requires": "|Jump Height 3|",
+    "region": "Deep Dark P - Third Ledges",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17942,9 +17942,9 @@
     "sort-key": "row-10-1250"
   },
   {
-    "name": "Deep Dark Purple Coin Above Second Ledge Grass",
-    "requires": "({OptOne(|Backflip|)} OR {OptOne(|Sideflip|)} OR {OptOne(|Spin|)} OR {OptOne(|Triple Jump|)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Purple Coin Above Second Ledge Grass",
+    "requires": "|Jump Height 4| or |Can Back or Sideflip| or |Has Long Jump| or (|Has Air Spin| and |Medium Logic|)",
+    "region": "Deep Dark P - Second Ledge",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17952,9 +17952,9 @@
     "sort-key": "row-10-1251"
   },
   {
-    "name": "Deep Dark Purple Coin on Surface Near Walls #1",
+    "name": "Deep Dark - Purple Coin on Surface Near Walls #1",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Around Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17962,9 +17962,9 @@
     "sort-key": "row-10-1252"
   },
   {
-    "name": "Deep Dark Purple Coin on Surface Near Walls #2",
+    "name": "Deep Dark - Purple Coin on Surface Near Walls #2",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Around Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17972,9 +17972,9 @@
     "sort-key": "row-10-1253"
   },
   {
-    "name": "Deep Dark Purple Coin on Surface Near Walls #3",
+    "name": "Deep Dark - Purple Coin on Surface Near Walls #3",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Around Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17982,9 +17982,9 @@
     "sort-key": "row-10-1254"
   },
   {
-    "name": "Deep Dark Purple Coin on Surface Near Walls #4",
+    "name": "Deep Dark - Purple Coin on Surface Near Walls #4",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Around Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17992,9 +17992,9 @@
     "sort-key": "row-10-1255"
   },
   {
-    "name": "Deep Dark Purple Coin on Surface Near Walls #5",
+    "name": "Deep Dark - Purple Coin on Surface Near Walls #5",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Around Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18002,9 +18002,9 @@
     "sort-key": "row-10-1256"
   },
   {
-    "name": "Deep Dark Purple Coin on Surface Near Walls #6",
+    "name": "Deep Dark - Purple Coin on Surface Near Walls #6",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Around Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18012,9 +18012,9 @@
     "sort-key": "row-10-1257"
   },
   {
-    "name": "Deep Dark Purple Coin on Surface Behind Ship #1",
+    "name": "Deep Dark - Purple Coin on Surface Behind Ship #1",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Around Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18022,9 +18022,9 @@
     "sort-key": "row-10-1258"
   },
   {
-    "name": "Deep Dark Purple Coin on Surface Behind Ship #2",
+    "name": "Deep Dark - Purple Coin on Surface Behind Ship #2",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Around Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18032,9 +18032,9 @@
     "sort-key": "row-10-1259"
   },
   {
-    "name": "Deep Dark Purple Coin on Surface Behind Ship #3",
+    "name": "Deep Dark - Purple Coin on Surface Behind Ship #3",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Around Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18042,9 +18042,9 @@
     "sort-key": "row-10-1260"
   },
   {
-    "name": "Deep Dark Purple Coin on Surface Behind Ship #4",
+    "name": "Deep Dark - Purple Coin on Surface Behind Ship #4",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Around Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18052,9 +18052,9 @@
     "sort-key": "row-10-1261"
   },
   {
-    "name": "Deep Dark Purple Coin on Surface Behind Ship #5",
+    "name": "Deep Dark - Purple Coin on Surface Behind Ship #5",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Around Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18062,9 +18062,9 @@
     "sort-key": "row-10-1262"
   },
   {
-    "name": "Deep Dark Purple Coin in Air Left of Ship #1",
-    "requires": "({OptOne(|Spin|)} OR {OptOne(|Wall Jump|)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Purple Coin in Air Left of Ship #1",
+    "requires": "|Has Air Spin| or |Has Wall Jump|",
+    "region": "Deep Dark P - ",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18072,9 +18072,9 @@
     "sort-key": "row-10-1263"
   },
   {
-    "name": "Deep Dark Purple Coin in Air Left of Ship #2",
-    "requires": "({OptOne(|Spin|)} OR {OptOne(|Wall Jump|)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Purple Coin in Air Left of Ship #2",
+    "requires": "|Has Air Spin| or |Has Wall Jump|",
+    "region": "Deep Dark P - ",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18082,9 +18082,9 @@
     "sort-key": "row-10-1264"
   },
   {
-    "name": "Deep Dark Purple Coin in Air Left of Ship #3",
-    "requires": "({OptOne(|Spin|)} OR {OptOne(|Wall Jump|)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Purple Coin in Air Left of Ship #3",
+    "requires": "|Has Air Spin| or |Has Wall Jump|",
+    "region": "Deep Dark P - ",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18092,9 +18092,9 @@
     "sort-key": "row-10-1265"
   },
   {
-    "name": "Deep Dark Purple Coin Underwater #1",
-    "requires": "({OptOne(|Ground Pound|)} OR {YamlEnabled(Advanced_Logic)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Underwater Purple Coin #1",
+    "requires": "",
+    "region": "Deep Dark P - Around Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18102,9 +18102,9 @@
     "sort-key": "row-10-1266"
   },
   {
-    "name": "Deep Dark Purple Coin Underwater #2",
-    "requires": "({OptOne(|Ground Pound|)} OR {YamlEnabled(Advanced_Logic)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Underwater Purple Coin #2",
+    "requires": "",
+    "region": "Deep Dark P - Around Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18112,9 +18112,9 @@
     "sort-key": "row-10-1267"
   },
   {
-    "name": "Deep Dark Purple Coin Underwater #3",
-    "requires": "({OptOne(|Ground Pound|)} OR {YamlEnabled(Advanced_Logic)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Underwater Purple Coin #3",
+    "requires": "",
+    "region": "Deep Dark P - Around Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18122,9 +18122,9 @@
     "sort-key": "row-10-1268"
   },
   {
-    "name": "Deep Dark Purple Coin Underwater #4",
-    "requires": "({OptOne(|Ground Pound|)} OR {YamlEnabled(Advanced_Logic)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Underwater Purple Coin #4",
+    "requires": "",
+    "region": "Deep Dark P - Around Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18132,9 +18132,9 @@
     "sort-key": "row-10-1269"
   },
   {
-    "name": "Deep Dark Purple Coin Underwater #5",
-    "requires": "({OptOne(|Ground Pound|)} OR {YamlEnabled(Advanced_Logic)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Underwater Purple Coin #5",
+    "requires": "",
+    "region": "Deep Dark P - Around Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18142,9 +18142,9 @@
     "sort-key": "row-10-1270"
   },
   {
-    "name": "Deep Dark Purple Coin Underwater #6",
-    "requires": "({OptOne(|Ground Pound|)} OR {YamlEnabled(Advanced_Logic)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Underwater Purple Coin #6",
+    "requires": "",
+    "region": "Deep Dark P - Around Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18152,9 +18152,9 @@
     "sort-key": "row-10-1271"
   },
   {
-    "name": "Deep Dark Purple Coin Underwater #7",
-    "requires": "({OptOne(|Ground Pound|)} OR {YamlEnabled(Advanced_Logic)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Underwater Purple Coin #7",
+    "requires": "",
+    "region": "Deep Dark P - Around Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18162,9 +18162,9 @@
     "sort-key": "row-10-1272"
   },
   {
-    "name": "Deep Dark Purple Coin Underwater #8",
-    "requires": "({OptOne(|Ground Pound|)} OR {YamlEnabled(Advanced_Logic)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Underwater Purple Coin #8",
+    "requires": "",
+    "region": "Deep Dark P - Around Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18172,9 +18172,9 @@
     "sort-key": "row-10-1273"
   },
   {
-    "name": "Deep Dark Purple Coin Underwater #9",
-    "requires": "({OptOne(|Ground Pound|)} OR {YamlEnabled(Advanced_Logic)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Underwater Purple Coin #9",
+    "requires": "",
+    "region": "Deep Dark P - Around Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18182,9 +18182,9 @@
     "sort-key": "row-10-1274"
   },
   {
-    "name": "Deep Dark Purple Coin Underwater #10",
-    "requires": "({OptOne(|Ground Pound|)} OR {YamlEnabled(Advanced_Logic)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Underwater Purple Coin #10",
+    "requires": "",
+    "region": "Deep Dark P - Around Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18192,9 +18192,9 @@
     "sort-key": "row-10-1275"
   },
   {
-    "name": "Deep Dark Purple Coin Underwater #11",
-    "requires": "({OptOne(|Ground Pound|)} OR {YamlEnabled(Advanced_Logic)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Underwater Purple Coin #11",
+    "requires": "",
+    "region": "Deep Dark P - Around Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18202,9 +18202,9 @@
     "sort-key": "row-10-1276"
   },
   {
-    "name": "Deep Dark Purple Coin Underwater #12",
-    "requires": "({OptOne(|Ground Pound|)} OR {YamlEnabled(Advanced_Logic)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Underwater Purple Coin #12",
+    "requires": "",
+    "region": "Deep Dark P - Around Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18212,9 +18212,9 @@
     "sort-key": "row-10-1277"
   },
   {
-    "name": "Deep Dark Ship Crate Stairs Purple Coin #1",
+    "name": "Deep Dark - Ship Crate Stairs Purple Coin #1",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Beach",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18222,9 +18222,9 @@
     "sort-key": "row-10-1278"
   },
   {
-    "name": "Deep Dark Ship Crate Stairs Purple Coin #2",
+    "name": "Deep Dark - Ship Crate Stairs Purple Coin #2",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Beach",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18232,9 +18232,9 @@
     "sort-key": "row-10-1279"
   },
   {
-    "name": "Deep Dark Ship Crate Stairs Purple Coin #3",
+    "name": "Deep Dark - Ship Crate Stairs Purple Coin #3",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Beach",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18242,9 +18242,9 @@
     "sort-key": "row-10-1280"
   },
   {
-    "name": "Deep Dark Ship Deck Purple Coin #1",
+    "name": "Deep Dark - Ship Deck Purple Coin #1",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18252,9 +18252,9 @@
     "sort-key": "row-10-1281"
   },
   {
-    "name": "Deep Dark Ship Deck Purple Coin #2",
+    "name": "Deep Dark - Ship Deck Purple Coin #2",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18262,9 +18262,9 @@
     "sort-key": "row-10-1282"
   },
   {
-    "name": "Deep Dark Ship Deck Purple Coin #3",
+    "name": "Deep Dark - Ship Deck Purple Coin #3",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18272,9 +18272,9 @@
     "sort-key": "row-10-1283"
   },
   {
-    "name": "Deep Dark Ship Deck Purple Coin #4",
+    "name": "Deep Dark - Ship Deck Purple Coin #4",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18282,9 +18282,9 @@
     "sort-key": "row-10-1284"
   },
   {
-    "name": "Deep Dark Ship Deck Purple Coin #5",
+    "name": "Deep Dark - Ship Deck Purple Coin #5",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18292,9 +18292,9 @@
     "sort-key": "row-10-1285"
   },
   {
-    "name": "Deep Dark Ship Deck Purple Coin #6",
+    "name": "Deep Dark - Ship Deck Purple Coin #6",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18302,9 +18302,9 @@
     "sort-key": "row-10-1286"
   },
   {
-    "name": "Deep Dark Ship Deck Purple Coin #7",
+    "name": "Deep Dark - Ship Deck Purple Coin #7",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18312,9 +18312,9 @@
     "sort-key": "row-10-1287"
   },
   {
-    "name": "Deep Dark Ship Deck Purple Coin #8",
+    "name": "Deep Dark - Ship Deck Purple Coin #8",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18322,9 +18322,9 @@
     "sort-key": "row-10-1288"
   },
   {
-    "name": "Deep Dark Ship Deck Purple Coin #9",
+    "name": "Deep Dark - Ship Deck Purple Coin #9",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18332,9 +18332,9 @@
     "sort-key": "row-10-1289"
   },
   {
-    "name": "Deep Dark Ship Deck Purple Coin #10",
+    "name": "Deep Dark - Ship Deck Purple Coin #10",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18342,9 +18342,9 @@
     "sort-key": "row-10-1290"
   },
   {
-    "name": "Deep Dark Ship Deck Purple Coin #11",
+    "name": "Deep Dark - Ship Deck Purple Coin #11",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18352,9 +18352,9 @@
     "sort-key": "row-10-1291"
   },
   {
-    "name": "Deep Dark Ship Deck Purple Coin #12",
+    "name": "Deep Dark - Ship Deck Purple Coin #12",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18362,9 +18362,9 @@
     "sort-key": "row-10-1292"
   },
   {
-    "name": "Deep Dark Ship Deck Purple Coin #13",
+    "name": "Deep Dark - Ship Deck Purple Coin #13",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18372,9 +18372,9 @@
     "sort-key": "row-10-1293"
   },
   {
-    "name": "Deep Dark Ship Deck Purple Coin #14",
+    "name": "Deep Dark - Ship Deck Purple Coin #14",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18382,9 +18382,9 @@
     "sort-key": "row-10-1294"
   },
   {
-    "name": "Deep Dark Ship Deck Purple Coin #15",
+    "name": "Deep Dark - Ship Deck Purple Coin #15",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18392,9 +18392,9 @@
     "sort-key": "row-10-1295"
   },
   {
-    "name": "Deep Dark Ship Deck Purple Coin #16",
+    "name": "Deep Dark - Ship Deck Purple Coin #16",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18402,9 +18402,9 @@
     "sort-key": "row-10-1296"
   },
   {
-    "name": "Deep Dark Ship Deck Purple Coin #17",
+    "name": "Deep Dark - Ship Deck Purple Coin #17",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18412,9 +18412,9 @@
     "sort-key": "row-10-1297"
   },
   {
-    "name": "Deep Dark Ship Deck Purple Coin #18",
+    "name": "Deep Dark - Ship Deck Purple Coin #18",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18422,9 +18422,9 @@
     "sort-key": "row-10-1298"
   },
   {
-    "name": "Deep Dark Ship Deck Purple Coin #19",
+    "name": "Deep Dark - Ship Deck Purple Coin #19",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18432,9 +18432,9 @@
     "sort-key": "row-10-1299"
   },
   {
-    "name": "Deep Dark Ship Deck Purple Coin #20",
+    "name": "Deep Dark - Ship Deck Purple Coin #20",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18442,9 +18442,9 @@
     "sort-key": "row-10-1300"
   },
   {
-    "name": "Deep Dark Purple Coin on Cannons",
+    "name": "Deep Dark - Purple Coin on Cannons",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18452,9 +18452,9 @@
     "sort-key": "row-10-1301"
   },
   {
-    "name": "Deep Dark Purple Coin in Air Behind Ship #1",
+    "name": "Deep Dark - Purple Coin in Air Behind Ship #1",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18462,9 +18462,9 @@
     "sort-key": "row-10-1302"
   },
   {
-    "name": "Deep Dark Purple Coin in Air Behind Ship #2",
+    "name": "Deep Dark - Purple Coin in Air Behind Ship #2",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18472,9 +18472,9 @@
     "sort-key": "row-10-1303"
   },
   {
-    "name": "Deep Dark Jump from Pole Purple Coin #1",
+    "name": "Deep Dark - Jump from Pole Purple Coin #1",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18482,9 +18482,9 @@
     "sort-key": "row-10-1304"
   },
   {
-    "name": "Deep Dark Jump from Pole Purple Coin #2",
+    "name": "Deep Dark - Jump from Pole Purple Coin #2",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18492,9 +18492,9 @@
     "sort-key": "row-10-1305"
   },
   {
-    "name": "Deep Dark Jump from Pole Purple Coin #3",
+    "name": "Deep Dark - Jump from Pole Purple Coin #3",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18502,9 +18502,9 @@
     "sort-key": "row-10-1306"
   },
   {
-    "name": "Deep Dark Jump from Pole Purple Coin #4",
+    "name": "Deep Dark - Jump from Pole Purple Coin #4",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18512,9 +18512,9 @@
     "sort-key": "row-10-1307"
   },
   {
-    "name": "Deep Dark Top Ship Platform Purple Coin #1",
+    "name": "Deep Dark - Top Ship Platform Purple Coin #1",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18522,9 +18522,9 @@
     "sort-key": "row-10-1308"
   },
   {
-    "name": "Deep Dark Top Ship Platform Purple Coin #2",
+    "name": "Deep Dark - Top Ship Platform Purple Coin #2",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18532,9 +18532,9 @@
     "sort-key": "row-10-1309"
   },
   {
-    "name": "Deep Dark Top Ship Platform Purple Coin #3",
+    "name": "Deep Dark - Top Ship Platform Purple Coin #3",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18542,9 +18542,9 @@
     "sort-key": "row-10-1310"
   },
   {
-    "name": "Deep Dark Top Ship Platform Purple Coin #4",
+    "name": "Deep Dark - Top Ship Platform Purple Coin #4",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18552,9 +18552,9 @@
     "sort-key": "row-10-1311"
   },
   {
-    "name": "Deep Dark Top Ship Platform Purple Coin #5",
+    "name": "Deep Dark - Top Ship Platform Purple Coin #5",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18562,9 +18562,9 @@
     "sort-key": "row-10-1312"
   },
   {
-    "name": "Deep Dark Top Ship Platform Purple Coin #6",
+    "name": "Deep Dark - Top Ship Platform Purple Coin #6",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18572,9 +18572,9 @@
     "sort-key": "row-10-1313"
   },
   {
-    "name": "Deep Dark Top Ship Platform Purple Coin #7",
+    "name": "Deep Dark - Top Ship Platform Purple Coin #7",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18582,9 +18582,9 @@
     "sort-key": "row-10-1314"
   },
   {
-    "name": "Deep Dark Top Ship Platform Purple Coin #8",
+    "name": "Deep Dark - Top Ship Platform Purple Coin #8",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18592,9 +18592,9 @@
     "sort-key": "row-10-1315"
   },
   {
-    "name": "Deep Dark Top Ship Platform Purple Coin #9",
+    "name": "Deep Dark - Top Ship Platform Purple Coin #9",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18602,9 +18602,9 @@
     "sort-key": "row-10-1316"
   },
   {
-    "name": "Deep Dark Top Ship Platform Purple Coin #10",
+    "name": "Deep Dark - Top Ship Platform Purple Coin #10",
     "requires": "",
-    "region": "Deep Dark Galaxy (46)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18612,9 +18612,9 @@
     "sort-key": "row-10-1317"
   },
   {
-    "name": "Deep Dark Purple Coin Above Top Ship Platform",
-    "requires": "({OptOne(|Triple Jump|)} OR ({OptOne(|Spin|)} AND ({OptOne(|Backflip|)} OR {OptOne(|Sideflip|)} OR {YamlEnabled(Advanced_Logic)})))",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Purple Coin Above Top Ship Platform",
+    "requires": "|Jump Height 4| or (|Has Air Spin| and |Medium Logic|)",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18622,9 +18622,9 @@
     "sort-key": "row-10-1318"
   },
   {
-    "name": "Deep Dark Purple Coin Far from Top Ship Platform",
-    "requires": "({OptOne(|Long Jump|)} AND {OptOne(|Spin|)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Purple Coin Far from Top Ship Platform",
+    "requires": "|Can Long Spin|",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18632,9 +18632,9 @@
     "sort-key": "row-10-1319"
   },
   {
-    "name": "Deep Dark Left Purple Coin Below Top Ship Platform",
-    "requires": "({OptOne(|Spin|)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Left Purple Coin Below Top Ship Platform",
+    "requires": "|Has Air Spin|",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18642,9 +18642,9 @@
     "sort-key": "row-10-1320"
   },
   {
-    "name": "Deep Dark Right Purple Coin Below Top Ship Platform",
-    "requires": "({OptOne(|Spin|)} AND {OptOne(|Wall Jump|)})",
-    "region": "Deep Dark Galaxy (46)",
+    "name": "Deep Dark - Right Purple Coin Below Top Ship Platform",
+    "requires": "|Can Wall Jump|",
+    "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -19083,8 +19083,8 @@
   },
   {
     "name": "Dreadnought - Purple Coin on Top of Thwomp #1",
-    "requires": "({OptOne(|Spin|)} OR {OptOne(|Backflip|)} OR {OptOne(|Sideflip|)})",
-    "region": "Dreadnought P - Cannons",
+    "requires": "",
+    "region": "Dreadnought P - On Thwomp",
     "category": [
       "Dreadnought Purple Coins",
       "Purple Coin Locations"
@@ -19093,8 +19093,8 @@
   },
   {
     "name": "Dreadnought - Purple Coin on Top of Thwomp #2",
-    "requires": "({OptOne(|Spin|)} OR {OptOne(|Backflip|)} OR {OptOne(|Sideflip|)})",
-    "region": "Dreadnought P - Cannons",
+    "requires": "",
+    "region": "Dreadnought P - On Thwomp",
     "category": [
       "Dreadnought Purple Coins",
       "Purple Coin Locations"
@@ -19103,8 +19103,8 @@
   },
   {
     "name": "Dreadnought - Purple Coin on Top of Thwomp #3",
-    "requires": "({OptOne(|Spin|)} OR {OptOne(|Backflip|)} OR {OptOne(|Sideflip|)})",
-    "region": "Dreadnought P - Cannons",
+    "requires": "",
+    "region": "Dreadnought P - On Thwomp",
     "category": [
       "Dreadnought Purple Coins",
       "Purple Coin Locations"

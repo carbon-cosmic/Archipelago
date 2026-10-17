@@ -2748,6 +2748,36 @@
       "connects_to": [],
       "requires": ""
     },
+    "Deep Dark P - Cavern Beach": {
+      "connects_to": [
+        "Deep Dark P - Cavern Ship",
+        "Deep Dark P - Around the Ship",
+        "Deep Dark P - Behind Start",
+        "Deep Dark P - Second Ledge"
+      ]
+    },
+    "Deep Dark P - Cavern Ship": {
+      "connects_to": [],
+      "requires": ""
+    },
+    "Deep Dark P - Around the Ship": {
+      "connects_to": [],
+      "requires": ""
+    },
+    "Deep Dark P - Behind Start": {
+      "connects_to": [],
+      "requires": ""
+    },
+    "Deep Dark P - Second Ledge": {
+      "connects_to": [
+        "Deep Dark P - Third Ledge"
+      ],
+      "requires": "|Jump Height 2|"
+    },
+    "Deep Dark P - Third Ledges": {
+      "connects_to": [],
+      "requires": "|Jump Height 2|"
+    },
     "Deep Dark S - Boo Box": {
       "connects_to": [],
       "requires": "|Has Koopa Shell|"
