@@ -490,10 +490,15 @@
       "requires": "|Bee Crystals|"
     },
     "Honeyhive C - Race Start": {
-      "connects_to": [],
+      "connects_to": [
+        "Honeyhive C - Honey Path"
+      ],
       "requires": "{can_access_comet(2, Honeyhive)}"
     },
-
+    "Honeyhive C - Honey Path": {
+      "connects_to": "",
+      "requires": "|Jump Height 3| or (|Has Long Jump| and |Medium Logic|)"
+    },
     "Honeyhive P - Start": {
       "connects_to": [
         "Honeyhive P - Pond Ledge",
@@ -3255,9 +3260,52 @@
     },
     "Melty Molten P - Lava Pools": {
       "connects_to": [
-        "Melty Molten P - "
+        "Melty Molten P - Sinking Platforms"
       ],
       "requires": "{can_access_comet(4, Melty Molten)}"
+    },
+    "Melty Molten P - Sinking Platforms": {
+      "connects_to": [
+        "Melty Molten P - Front Wall",
+        "Melty Molten P - Side Wall"
+      ],
+      "requires": ""
+    },
+    "Melty Molten P - Front Wall": {
+      "connects_to": [
+        "Melty Molten P - Wall Top"
+      ],
+      "requires": "|Has Ground Pound| and |Has Wall Jump|"
+    },
+    "Melty Molten P - Side Wall": {
+      "connects_to": [
+        "Melty Molten P - Wall Top"
+      ],
+      "requires": "",
+      "entrance_requires": {
+        "Melty Molten P - Sinking Platforms": "|Jump Height 3| or |Has Wall Jump| or |Hard Logic|",
+        "Melty Molten P - Wall Top": ""
+      },
+      "exit_requires": {
+        "Melty Molten P - Wall Top": "|Has Air Spin| or (|Has Backflip| and |Hard Logic|)"
+      }
+    },
+    "Melty Molten P - Wall Top": {
+      "connects_to": [
+        "Melty Molten P - Volcano Outisde",
+        "Melty Molten P - Side Wall"
+      ],
+      "requires": ""
+    },
+    "Melty Molten P - Volcano Outside": {
+      "connects_to": [
+        "Melty Molten P - Volcano Interior"
+      ],
+      "requires": ""
+    },
+    "Melty Molten P - Volcano Interior": {
+      "connects_to": [],
+      "requires": ""
     },
     "Snow Cap Galaxy": {
       "connects_to": [
