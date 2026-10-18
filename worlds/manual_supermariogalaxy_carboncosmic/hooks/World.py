@@ -95,12 +95,12 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
         star_hunt_count = world.options.star_hunt_star_count
     # Finds the greatest of the Star Count options, then sets that many stars to be progressive. The rest are set to useful. -7 for the Grand Stars
     progressive_star_count = max(
-        [world.options.galaxy_reactor_star_count, world.options.grand_finale_star_count, star_hunt_count]) - 7
+        [world.options.galaxy_reactor_star_count, world.options.grand_finale_star_count, star_hunt_count]) - 17
     if progressive_star_count >= 7:
         item_config.update({"Power Star": {"progression_skip_balancing": progressive_star_count,
-                                           "useful": 115 - progressive_star_count}})
+                                           "useful": 104 - progressive_star_count}})
     else:
-        item_config.update({"Power Star": {"progression_skip_balancing": 7, "useful": 108}})
+        item_config.update({"Power Star": {"progression_skip_balancing": 7, "useful": 97}})
 
     if world.options.purple_coinsanity:
         purple_coin_stars = ["Good Egg", "Honeyhive", "Space Junk", "Battlerock", "Beach Bowl", "Ghostly",
@@ -117,7 +117,7 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
         purple_coin_bundle_amount = world.options.purple_coin_bundles
         progression_purple_bundle_count = ceil(purple_coin_count / purple_coin_bundle_amount)
         useful_purple_count = 100 - purple_coin_count
-        useful_purple_bundle_count = floor(useful_purple_count / purple_coin_bundle_amount)
+        useful_purple_bundle_count = int((100 / purple_coin_bundle_amount) - progression_purple_bundle_count)
         for coin_type in purple_coin_stars:
             for bundle in bundle_amounts.keys():
                 item_config.update({str(coin_type + bundle_amounts[bundle]): 0})

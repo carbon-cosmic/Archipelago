@@ -2594,7 +2594,7 @@
     "requires": "|Has Ground Pound| or {hard_logic()}",
     "region": "Gold Leaf 1 - Wooden Planet",
     "category": [
-      "Engine",
+      "Engine Room",
       "Power Stars"
     ],
     "sort-key": "row-07-001"
@@ -2604,7 +2604,7 @@
     "requires": "",
     "region": "Gold Leaf 1 - Pond Ledge",
     "category": [
-      "Engine",
+      "Engine Room",
       "1-Ups"
     ],
     "sort-key": "row-07-002"
@@ -2614,7 +2614,7 @@
     "requires": "|Bee Crystals|",
     "region": "Gold Leaf 1 - Top Area",
     "category": [
-      "Engine",
+      "Engine Room",
       "1-Ups"
     ],
     "sort-key": "row-07-003"
@@ -2624,7 +2624,7 @@
     "requires": "",
     "region": "Gold Leaf - Cliff ? Coin",
     "category": [
-      "Engine",
+      "Engine Room",
       "? Coins"
     ],
     "sort-key": "row-07-004"
@@ -2634,7 +2634,7 @@
     "requires": "",
     "region": "Gold Leaf - Bonus Room",
     "category": [
-      "Engine",
+      "Engine Room",
       "? Coins"
     ],
     "sort-key": "row-07-005"
@@ -2644,7 +2644,7 @@
     "requires": "|Has Bee|",
     "region": "Gold Leaf 2 - Final Planet",
     "category": [
-      "Engine",
+      "Engine Room",
       "Power Stars"
     ],
     "sort-key": "row-07-006"
@@ -2654,7 +2654,7 @@
     "requires": "",
     "region": "Gold Leaf 2 - Big Tree Bubble",
     "category": [
-      "Engine",
+      "Engine Room",
       "? Coins"
     ],
     "sort-key": "row-07-007"
@@ -2664,7 +2664,7 @@
     "requires": "",
     "region": "Gold Leaf 2 - Big Tree Bubble",
     "category": [
-      "Engine",
+      "Engine Room",
       "1-Ups"
     ],
     "sort-key": "row-07-008"
@@ -2674,7 +2674,7 @@
     "requires": "|Has Ground Pound|",
     "region": "Gold Leaf 3 - Tower Top",
     "category": [
-      "Engine",
+      "Engine Room",
       "Power Stars"
     ],
     "sort-key": "row-07-009"
@@ -2684,7 +2684,7 @@
     "requires": "|Jump Height 3| or (|Gold Leaf 3 - Can Reach Pond Ledge| and |Bee Crystals|) or |Gold Leaf 3 - Left Ledge Bee Mushroom|",
     "region": "Gold Leaf 3 - Start",
     "category": [
-      "Engine",
+      "Engine Room",
       "? Coins"
     ],
     "sort-key": "row-07-010"
@@ -2694,7 +2694,7 @@
     "requires": "|Jump Height 3| or (|Gold Leaf 3 - Can Reach Pond Ledge| and |Bee Crystals|) or |Gold Leaf 3 - Left Ledge Bee Mushroom|",
     "region": "Gold Leaf 3 - Start",
     "category": [
-      "Engine",
+      "Engine Room",
       "1-Ups"
     ],
     "sort-key": "row-07-011"
@@ -2704,7 +2704,7 @@
     "requires": "",
     "region": "Gold Leaf 3 - Tower Climb",
     "category": [
-      "Engine",
+      "Engine Room",
       "? Coins"
     ],
     "sort-key": "row-07-012"
@@ -2714,7 +2714,7 @@
     "requires": "(|Has Long Jump| and ({medium_logic()} or |Jump Height 3|)) or {hard_logic()}",
     "region": "Gold Leaf C - Race",
     "category": [
-      "Engine",
+      "Engine Room",
       "Power Stars"
     ],
     "sort-key": "row-07-013"
@@ -2724,7 +2724,7 @@
     "requires": "",
     "region": "Gold Leaf C - Race",
     "category": [
-      "Engine",
+      "Engine Room",
       "1-Ups"
     ],
     "sort-key": "row-07-014"
@@ -2744,7 +2744,7 @@
     "requires": "",
     "region": "Gold Leaf 2 - Big Tree Bubble",
     "category": [
-      "Engine",
+      "Engine Room",
       "Power Stars"
     ],
     "sort-key": "row-07-016"
@@ -2754,7 +2754,7 @@
     "requires": "|Has Koopa Shell| or (|Has Ground Spin| and {medium_logic()})",
     "region": "Sea Slide 1 - Ocean Ring",
     "category": [
-      "Engine",
+      "Engine Room",
       "Power Stars"
     ],
     "sort-key": "row-07-017"
@@ -2764,7 +2764,7 @@
     "requires": "|Has Koopa Shell|",
     "region": "Sea Slide 1 - Ocean Ring",
     "category": [
-      "Engine",
+      "Engine Room",
       "1-Ups"
     ],
     "sort-key": "row-07-021"
@@ -2774,7 +2774,7 @@
     "requires": "(|Has Koopa Shell| and (|Has Ground Spin| or {medium_logic()})) or (|Has Ground Spin| and {hard_logic()})",
     "region": "Sea Slide 2 - Ocean Ring",
     "category": [
-      "Engine",
+      "Engine Room",
       "Power Stars"
     ],
     "sort-key": "row-07-018"
@@ -2784,7 +2784,7 @@
     "requires": "|Sea Slide 3 - Can Reach Starshroom Silver| and |Sea Slide 3 - Can Reach Center| and |Sea Slide 3 - Can Reach Tree Silver|",
     "region": "Sea Slide 3 - Ocean Ring",
     "category": [
-      "Engine",
+      "Engine Room",
       "Power Stars"
     ],
     "sort-key": "row-07-019"
@@ -2794,7 +2794,7 @@
     "requires": "|Has Pull Stars|",
     "region": "Sea Slide 3 - Red Starshroom",
     "category": [
-      "Engine",
+      "Engine Room",
       "1-Ups"
     ],
     "sort-key": "row-07-020"
@@ -2804,7 +2804,7 @@
     "requires": "|Has Ground Spin|",
     "region": "Sea Slide 3 - Center Planet",
     "category": [
-      "Engine",
+      "Engine Room",
       "1-Ups"
     ],
     "sort-key": "row-07-022"
@@ -2814,7 +2814,7 @@
     "requires": "",
     "region": "Sea Slide 3 - Center Planet",
     "category": [
-      "Engine",
+      "Engine Room",
       "? Coins"
     ],
     "sort-key": "row-07-023"
@@ -2824,7 +2824,7 @@
     "requires": "",
     "region": "Sea Slide 3 - Center Planet",
     "category": [
-      "Engine",
+      "Engine Room",
       "1-Ups"
     ],
     "sort-key": "row-07-024"
@@ -2834,17 +2834,17 @@
     "requires": "(|Has Koopa Shell| and (|Has Ground Spin| or {hard_logic()})) or (|Has Ground Spin| and {hard_logic()})",
     "region": "Sea Slide C - Ocean Ring",
     "category": [
-      "Engine",
+      "Engine Room",
       "Power Stars"
     ],
     "sort-key": "row-07-025"
   },
   {
-    "name": "Sea Slide Comet Under Palm Tree Island 1-Up",
+    "name": "Sea Slide C - Under Palm Tree Island 1-Up",
     "requires": "",
     "region": "Sea Slide C - Ocean Ring",
     "category": [
-      "Engine",
+      "Engine Room",
       "1-Ups"
     ],
     "sort-key": "row-07-026"
@@ -2864,7 +2864,7 @@
     "requires": "",
     "region": "Sea Slide S - Satellite",
     "category": [
-      "Engine",
+      "Engine Room",
       "Power Stars"
     ],
     "sort-key": "row-07-028"
@@ -2874,7 +2874,7 @@
     "requires": "|Has Ground Pound|",
     "region": "Toy Time 1 - Bowser Top",
     "category": [
-      "Engine",
+      "Engine Room",
       "Power Stars"
     ],
     "sort-key": "row-07-029"
@@ -2884,7 +2884,7 @@
     "requires": "|Has Wall Jump| or |Jump Height 5| or {hard_logic()}",
     "region": "Toy Time 1 - Factory",
     "category": [
-      "Engine",
+      "Engine Room",
       "1-Ups"
     ],
     "sort-key": "row-07-030"
@@ -2894,7 +2894,7 @@
     "requires": "",
     "region": "Toy Time 1 - Factory",
     "category": [
-      "Engine",
+      "Engine Room",
       "Life Mushrooms"
     ],
     "sort-key": "row-07-033"
@@ -2904,7 +2904,7 @@
     "requires": "",
     "region": "Toy Time 1 - Conveyors Base",
     "category": [
-      "Engine",
+      "Engine Room",
       "? Coins"
     ],
     "sort-key": "row-07-034"
@@ -2914,7 +2914,7 @@
     "requires": "(|Can Wall Spin| and {medium_logic()}) or |Has Spring|",
     "region": "Toy Time 1 - Bonus Room",
     "category": [
-      "Engine",
+      "Engine Room",
       "? Coins"
     ],
     "sort-key": "row-07-035"
@@ -2924,7 +2924,7 @@
     "requires": "|Has Spring| or (|Can Back or Sideflip| and {medium_logic()}) or |Jump Height 5| or |Can Wall Spin|",
     "region": "Toy Time 1 - Conveyors Middle",
     "category": [
-      "Engine",
+      "Engine Room",
       "1-Ups"
     ],
     "sort-key": "row-07-031"
@@ -2934,7 +2934,7 @@
     "requires": "",
     "region": "Toy Time 1 - Bowser Left Arm",
     "category": [
-      "Engine",
+      "Engine Room",
       "1-Ups"
     ],
     "sort-key": "row-07-032"
@@ -2944,7 +2944,7 @@
     "requires": "",
     "region": "Toy Time 2 - Mario",
     "category": [
-      "Engine",
+      "Engine Room",
       "Power Stars"
     ],
     "sort-key": "row-07-036"
@@ -2954,7 +2954,7 @@
     "requires": "",
     "region": "Toy Time 2 - Mario",
     "category": [
-      "Engine",
+      "Engine Room",
       "1-Ups"
     ],
     "sort-key": "row-07-037"
@@ -2964,7 +2964,7 @@
     "requires": "|Has Ground Pound|",
     "region": "Toy Time 3 - Boss",
     "category": [
-      "Engine",
+      "Engine Room",
       "Power Stars"
     ],
     "sort-key": "row-07-038"
@@ -2974,7 +2974,7 @@
     "requires": "",
     "region": "Toy Time 3 - Conveyor Belt",
     "category": [
-      "Engine",
+      "Engine Room",
       "? Coins"
     ],
     "sort-key": "row-07-039"
@@ -2984,7 +2984,7 @@
     "requires": "",
     "region": "Toy Time 3 - Rotating Cake",
     "category": [
-      "Engine",
+      "Engine Room",
       "1-Ups"
     ],
     "sort-key": "row-07-040"
@@ -2994,7 +2994,7 @@
     "requires": "",
     "region": "Toy Time 3 - Ice",
     "category": [
-      "Engine",
+      "Engine Room",
       "Life Mushrooms"
     ],
     "sort-key": "row-07-041"
@@ -3004,7 +3004,7 @@
     "requires": "",
     "region": "Toy Time 3 - Candle Cake",
     "category": [
-      "Engine",
+      "Engine Room",
       "? Coins"
     ],
     "sort-key": "row-07-042"
@@ -3014,7 +3014,7 @@
     "requires": "",
     "region": "Toy Time 3 - Candle Cake",
     "category": [
-      "Engine",
+      "Engine Room",
       "1-Ups"
     ],
     "sort-key": "row-07-043"
@@ -3024,7 +3024,7 @@
     "requires": "|Spring Crystals|",
     "region": "Toy Time 3 - Boss",
     "category": [
-      "Engine",
+      "Engine Room",
       "1-Ups"
     ],
     "sort-key": "row-07-041"
@@ -3034,7 +3034,7 @@
     "requires": "",
     "region": "Toy Time 3 - Boss",
     "category": [
-      "Engine",
+      "Engine Room",
       "Life Mushrooms"
     ],
     "sort-key": "row-07-043"
@@ -3044,7 +3044,7 @@
     "requires": "",
     "region": "Toy Time C - Flipswitch Chain",
     "category": [
-      "Engine",
+      "Engine Room",
       "Power Stars"
     ],
     "sort-key": "row-07-046"
@@ -3064,7 +3064,7 @@
     "requires": "",
     "region": "Toy Time P - Luigi",
     "category": [
-      "Engine",
+      "Engine Room",
       "1-Ups"
     ],
     "sort-key": "row-07-048"
@@ -3074,7 +3074,7 @@
     "requires": "",
     "region": "Toy Time S - Flipswitch Chain",
     "category": [
-      "Engine",
+      "Engine Room",
       "Power Stars"
     ],
     "sort-key": "row-07-049"
@@ -3084,7 +3084,7 @@
     "requires": "",
     "region": "Bonefin - Arena w. Shell",
     "category": [
-      "Engine",
+      "Engine Room",
       "Power Stars"
     ],
     "sort-key": "row-07-050"
@@ -3094,7 +3094,7 @@
     "requires": "",
     "region": "Bonefin - Arena w. Shell",
     "category": [
-      "Engine",
+      "Engine Room",
       "1-Ups"
     ],
     "sort-key": "row-07-051"
@@ -3104,7 +3104,7 @@
     "requires": "",
     "region": "Bonefin - Arena w. Shell",
     "category": [
-      "Engine",
+      "Engine Room",
       "Life Mushrooms"
     ],
     "sort-key": "row-07-052"
@@ -3114,7 +3114,7 @@
     "requires": "|Has Ground Spin|",
     "region": "Lava Reactor - King Kaliente",
     "category": [
-      "Engine",
+      "Engine Room",
       "Power Stars"
     ],
     "sort-key": "row-07-053"
@@ -3124,7 +3124,7 @@
     "requires": "",
     "region": "Lava Reactor - Start",
     "category": [
-      "Engine",
+      "Engine Room",
       "1-Ups"
     ],
     "sort-key": "row-07-054"
@@ -3134,7 +3134,7 @@
     "requires": "",
     "region": "Lava Reactor - Lava Rocks",
     "category": [
-      "Engine",
+      "Engine Room",
       "Life Mushrooms"
     ],
     "sort-key": "row-07-055"
@@ -3144,7 +3144,7 @@
     "requires": "",
     "region": "Sand Spiral - Moon",
     "category": [
-      "Engine",
+      "Engine Room",
       "Power Stars"
     ],
     "sort-key": "row-07-056"
@@ -3154,7 +3154,7 @@
     "requires": "",
     "region": "Sand Spiral - Sand River",
     "category": [
-      "Engine",
+      "Engine Room",
       "1-Ups"
     ],
     "sort-key": "row-07-057"
@@ -13621,7 +13621,7 @@
   },
   {
     "name": "Dusty Dune - Purple Coin in Air After Moving Platform #3",
-    "requires": "|",
+    "requires": "",
     "region": "Dusty Dune P - Back or Side Tornado Coins",
     "category": [
       "Dusty Dune Purple Coins",
@@ -15421,7 +15421,7 @@
   },
   {
     "name": "Sea Slide - Middle Purple Coin Under Start Banner",
-    "requires": "|Bee Crystals| or (||Jump Height 5| and |Has Air Spin| and {medium_logic()})",
+    "requires": "|Bee Crystals| or (|Jump Height 5| and |Has Air Spin| and {medium_logic()})",
     "region": "Sea Slide P - Ocean Ring",
     "category": [
       "Sea Purple Coins",

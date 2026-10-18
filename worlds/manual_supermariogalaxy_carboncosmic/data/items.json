@@ -128,7 +128,9 @@
     "name": "Grand Star (Purple Comets)",
     "count": 1,
     "category": [
-      "Total Stars"
+      "Total Stars",
+      "Grand Stars",
+      "Prankster Comets"
     ],
     "progression": true
   },
@@ -398,7 +400,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Gateway PC": 1
     }
   },
@@ -409,7 +411,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Gateway PC": 5
     }
   },
@@ -420,7 +422,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Gateway PC": 10
     }
   },
@@ -431,7 +433,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Gateway PC": 20
     }
   },
@@ -442,7 +444,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Gateway PC": 100
     }
   },
@@ -453,7 +455,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Good Egg PC": 1
     }
   },
@@ -464,7 +466,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Good Egg PC": 5
     }
   },
@@ -475,7 +477,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Good Egg PC": 10
     }
   },
@@ -486,7 +488,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Good Egg PC": 20
     }
   },
@@ -497,7 +499,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Good Egg PC": 100
     }
   },
@@ -508,7 +510,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Honeyhive PC": 1
     }
   },
@@ -519,7 +521,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Honeyhive PC": 5
     }
   },
@@ -530,7 +532,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Honeyhive PC": 10
     }
   },
@@ -541,7 +543,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Honeyhive PC": 20
     }
   },
@@ -552,7 +554,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Honeyhive PC": 100
     }
   },
@@ -563,7 +565,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Space Junk PC": 1
     }
   },
@@ -574,7 +576,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Space Junk PC": 5
     }
   },
@@ -585,7 +587,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Space Junk PC": 10
     }
   },
@@ -596,7 +598,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Space Junk PC": 20
     }
   },
@@ -607,7 +609,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Space Junk PC": 100
     }
   },
@@ -618,7 +620,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Battlerock PC": 1
     }
   },
@@ -629,7 +631,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Battlerock PC": 5
     }
   },
@@ -640,7 +642,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Battlerock PC": 10
     }
   },
@@ -651,7 +653,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Battlerock PC": 20
     }
   },
@@ -662,7 +664,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Battlerock PC": 100
     }
   },
@@ -673,7 +675,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Beach Bowl PC": 1
     }
   },
@@ -684,7 +686,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Beach Bowl PC": 5
     }
   },
@@ -695,7 +697,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Beach Bowl PC": 10
     }
   },
@@ -706,7 +708,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Beach Bowl PC": 20
     }
   },
@@ -717,7 +719,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Beach Bowl PC": 100
     }
   },
@@ -728,7 +730,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Ghostly PC": 1
     }
   },
@@ -739,7 +741,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Ghostly PC": 5
     }
   },
@@ -750,7 +752,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Ghostly PC": 10
     }
   },
@@ -761,7 +763,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Ghostly PC": 20
     }
   },
@@ -772,7 +774,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Ghostly PC": 100
     }
   },
@@ -783,7 +785,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Gusty Garden PC": 1
     }
   },
@@ -794,7 +796,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Gusty Garden PC": 5
     }
   },
@@ -805,7 +807,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Gusty Garden PC": 10
     }
   },
@@ -816,7 +818,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Gusty Garden PC": 20
     }
   },
@@ -827,7 +829,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Gusty Garden PC": 100
     }
   },
@@ -838,7 +840,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Freezeflame PC": 1
     }
   },
@@ -849,7 +851,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Freezeflame PC": 5
     }
   },
@@ -860,7 +862,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Freezeflame PC": 10
     }
   },
@@ -871,7 +873,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Freezeflame PC": 20
     }
   },
@@ -882,7 +884,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Freezeflame PC": 100
     }
   },
@@ -894,7 +896,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Dusty Dune PC": 1
     }
   },
@@ -905,7 +907,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Dusty Dune PC": 5
     }
   },
@@ -916,7 +918,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Dusty Dune PC": 10
     }
   },
@@ -927,7 +929,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Dusty Dune PC": 20
     }
   },
@@ -938,7 +940,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Dusty Dune PC": 100
     }
   },
@@ -949,7 +951,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Gold Leaf PC": 1
     }
   },
@@ -960,7 +962,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Gold Leaf PC": 5
     }
   },
@@ -971,7 +973,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Gold Leaf PC": 10
     }
   },
@@ -982,7 +984,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Gold Leaf PC": 20
     }
   },
@@ -993,7 +995,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Gold Leaf PC": 100
     }
   },
@@ -1004,7 +1006,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Sea Slide PC": 1
     }
   },
@@ -1015,7 +1017,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Sea Slide PC": 5
     }
   },
@@ -1026,7 +1028,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Sea Slide PC": 10
     }
   },
@@ -1037,7 +1039,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Sea Slide PC": 20
     }
   },
@@ -1048,7 +1050,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Sea Slide PC": 100
     }
   },
@@ -1059,7 +1061,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Toy Time PC": 1
     }
   },
@@ -1070,7 +1072,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Toy Time PC": 5
     }
   },
@@ -1081,7 +1083,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Toy Time PC": 10
     }
   },
@@ -1092,7 +1094,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Toy Time PC": 20
     }
   },
@@ -1103,7 +1105,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Toy Time PC": 100
     }
   },
@@ -1114,7 +1116,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Deep Dark PC": 1
     }
   },
@@ -1125,7 +1127,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Deep Dark PC": 5
     }
   },
@@ -1136,7 +1138,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Deep Dark PC": 10
     }
   },
@@ -1147,7 +1149,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Deep Dark PC": 20
     }
   },
@@ -1158,7 +1160,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Deep Dark PC": 100
     }
   },
@@ -1169,7 +1171,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Dreadnought PC": 1
     }
   },
@@ -1180,7 +1182,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Dreadnought PC": 5
     }
   },
@@ -1191,7 +1193,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Dreadnought PC": 10
     }
   },
@@ -1202,7 +1204,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Dreadnought PC": 20
     }
   },
@@ -1213,7 +1215,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Dreadnought PC": 100
     }
   },
@@ -1224,7 +1226,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Melty Molten PC": 1
     }
   },
@@ -1235,7 +1237,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Melty Molten PC": 5
     }
   },
@@ -1246,7 +1248,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Melty Molten PC": 10
     }
   },
@@ -1257,7 +1259,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Melty Molten PC": 20
     }
   },
@@ -1268,7 +1270,7 @@
       "Purple Coins"
     ],
     "progression_skip_balancing": true,
-    "values": {
+    "value": {
       "Melty Molten PC": 100
     }
   },
@@ -1278,8 +1280,57 @@
     "category": [
       "Purple Coins"
     ],
-    "progression_skip_balancing": true
+    "progression_skip_balancing": true,
+    "value": {
+      "Grand Finale PC": 1
+    }
   },
+  {
+    "name": "Grand Finale Purple Coin Bundle - 5",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Grand Finale PC": 5
+    }
+  },
+  {
+    "name": "Grand Finale Purple Coin Bundle - 10",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Grand Finale PC": 10
+    }
+  },
+  {
+    "name": "Grand Finale Purple Coin Bundle - 20",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Grand Finale PC": 20
+    }
+  },
+
+  {
+    "name": "Grand Finale Purple Coin Bundle - 100",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Grand Finale PC": 100
+    }
+  },
+
   {
     "name": "1-Up",
     "count": 1,
