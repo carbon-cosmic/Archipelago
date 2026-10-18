@@ -178,7 +178,8 @@
       ],
       "display_name": "Progressive Movement",
       "type": "Toggle",
-      "default": true
+      "default": true,
+      "group": "Item Options"
     },
     "mechanic_randomization": {
       "description": [
@@ -236,11 +237,15 @@
       "type": "Choice",
       "values": {
         "off": 0,
-        "category": 1,
-        "combined": 2
+        "combined": 1,
+        "category": 2
       },
       "default": "category",
       "group": "Comet Options"
+    },
+    "prankster_type_toggle": {
+      "type": "Toggle",
+      "hidden": true
     },
     "comet_medal_items": {
       "description": [
@@ -249,7 +254,7 @@
       "display_name": "Comet Medal Items",
       "type": "Toggle",
       "default": false,
-      "group": "Item Options"
+      "group": "Comet Options"
     }
   }
 }

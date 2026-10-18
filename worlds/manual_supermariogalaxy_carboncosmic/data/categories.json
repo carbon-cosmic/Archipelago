@@ -36,9 +36,6 @@
     "hidden": false
   },
   "Power Stars": {
-    "yaml_option": [
-      "power_star_locations"
-    ],
     "hidden": true
   },
   "Luigi": {
