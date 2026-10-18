@@ -51,6 +51,9 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
     """
     if world.options.comet_randomization.value == 2:
         world.options.prankster_type_toggle.value = True
+    if not world.options.purple_coinsanity:
+        world.options.purple_coin_count.value = 0
+        world.options.purple_coin_bundles.value = 10
     pass
 
 # Called before regions and locations are created. Not clear why you'd want this, but it's here. Victory location is included, but Victory event is not placed yet.

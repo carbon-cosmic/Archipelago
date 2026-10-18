@@ -270,7 +270,7 @@
     ],
     "requires": "",
     "exit_requires": {
-      "Honeyhive 1 - Pond Ledge": "|Can Slope Jump| or (|Has Ground Spin| and {hard_logic()})",
+      "Honeyhive 1 - Pond Ledge": "(|Has Air Spin| and {medium_logic()}) or (|Has Ground Spin| and {hard_logic()}) or |Has Bee|",
       "Honeyhive 1 - Behind the Waterfall": "|Can Wall Spin| or |Has Triple Jump| or |Has Bee| or |Narrow Jump 5| or |Can Long Spin| or {hard_logic()}",
       "Honeyhive 1 - Right Ledge": "|Has Wall Jump|"
     }
@@ -342,7 +342,7 @@
     ],
     "requires": "",
     "exit_requires": {
-      "Honeyhive 2 - Pond Ledge": "|Can Slope Jump| or (|Has Ground Spin| and {hard_logic()}) or |Has Ground Pound|",
+      "Honeyhive 2 - Pond Ledge": "(|Has Air Spin| and {medium_logic()}) or (|Has Ground Spin| and {hard_logic()}) or |Has Ground Pound|",
       "Honeyhive 2 - Right Ledge": "|Has Wall Jump|"
     }
   },
@@ -503,7 +503,7 @@
     ],
     "requires": "{can_access_comet(4, Honeyhive)}",
     "exit_requires": {
-      "Honeyhive P - Pond Ledge": "|Can Slope Jump| or (|Has Ground Spin| and {hard_logic()}) or |Has Ground Pound|",
+      "Honeyhive P - Pond Ledge": "(|Has Air Spin| and {medium_logic()}) or (|Has Ground Spin| and {hard_logic()}) or |Has Ground Pound|",
       "Honeyhive P - Right Ledge": "|Has Wall Jump|",
       "Honeyhive P - Back Path": ""
     }
@@ -579,7 +579,7 @@
     "exit_requires": {
       "Honeyhive P - Back Path": "|Can Wall Spin| or (|Has Air Spin| and |Jump Height 5|)",
       "Honeyhive P - Right Ledge": "",
-      "Honeyhive P - Back Path Slope": "|Can Slope Jump| or (|Has Ground Spin| and {hard_logic()})"
+      "Honeyhive P - Back Path Slope": "(|Has Air Spin| and {medium_logic()}) or (|Has Ground Spin| and {hard_logic()})"
     }
   },
   "Honeyhive P - Back Path": {
@@ -1614,7 +1614,7 @@
     "requires": "",
     "exit_requires": {
       "Freezeflame P - Second Secret Layer": "|Fire Crystals| and (|Has Ground Spin| or |Has Backflip| or {medium_logic()})",
-      "Freezeflame P - Arena": "|Has Backflip| and |Can Slope Jump| and {hard_logic()}"
+      "Freezeflame P - Arena": "|Has Backflip| and (|Has Air Spin| and {medium_logic()}) and {hard_logic()}"
     }
   },
   "Freezeflame P - Second Secret Layer": {
@@ -1655,7 +1655,7 @@
     "requires": "",
     "exit_requires": {
       "Freezeflame S - Second Secret Layer": "|Fire Crystals| and (|Has Ground Spin| or |Has Backflip| or {medium_logic()})",
-      "Freezeflame 1 - Baron Brr Layer": "|Has Backflip| and |Can Slope Jump| and {hard_logic()}"
+      "Freezeflame 1 - Baron Brr Layer": "|Has Backflip| and (|Has Air Spin| and {medium_logic()}) and {hard_logic()}"
     }
   },
   "Freezeflame S - Second Secret Layer": {
@@ -2146,7 +2146,7 @@
     ],
     "requires": "",
     "exit_requires": {
-      "Gold Leaf 3 - Pond Ledge": "|Can Slope Jump| or (|Has Ground Spin| and {hard_logic()}) or |Gold Leaf 3 - Left Ledge Bee Mushroom|",
+      "Gold Leaf 3 - Pond Ledge": "(|Has Air Spin| and {medium_logic()}) or (|Has Ground Spin| and {hard_logic()}) or |Gold Leaf 3 - Left Ledge Bee Mushroom|",
       "Gold Leaf 3 - Off the Cliff": "|Gold Leaf 3 - Left Ledge Bee Mushroom|"
     }
   },
@@ -2346,7 +2346,7 @@
   },
   "Toy Time 1 - Bonus Room": {
     "connects_to": [],
-    "requires": "((|Can Slope Jump| or ({hard_logic()} and |Has Ground Spin|)) and (|Jump Height 5| or |Can Wall Spin| or (|Can Back or Sideflip| and {medium_logic()}))) or |Has Spring|"
+    "requires": "(((|Has Air Spin| and {medium_logic()}) or ({hard_logic()} and |Has Ground Spin|)) and (|Jump Height 5| or |Can Wall Spin| or (|Can Back or Sideflip| and {medium_logic()}))) or |Has Spring|"
   },
   "Toy Time 1 - Conveyors Top": {
     "connects_to": [
@@ -2364,7 +2364,7 @@
     "connects_to": [
       "Toy Time 1 - Bowser Chest"
     ],
-    "requires": "|Has Ground Pound| and (|Spring Crystals| or |Can Slope Jump| or (|Jump Height 6| and {medium_logic()}))"
+    "requires": "|Has Ground Pound| and (|Spring Crystals| or (|Has Air Spin| and {medium_logic()}) or (|Jump Height 6| and {medium_logic()}))"
   },
   "Toy Time 1 - Bowser Chest": {
     "connects_to": [
@@ -2379,7 +2379,7 @@
     ],
     "requires": "",
     "entrance_requires": {
-      "Toy Time 1 - Bowser Chest": "{medium_logic()} and (|Has Air Spin| or (|Has Long Jump| and |Hard Logic))",
+      "Toy Time 1 - Bowser Chest": "{medium_logic()} and (|Has Air Spin| or (|Has Long Jump| and {hard_logic()}))",
       "Toy Time 1 - Bowser Snout": ""
     },
     "exit_requires": {

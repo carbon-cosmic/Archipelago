@@ -2041,7 +2041,7 @@
   },
   {
     "name": "Freezeflame 3 - Split Planet Fire 1-Up",
-    "requires": "|Can Wall Spin| or (|Jump Height 5| and |Has Air Spin)",
+    "requires": "|Can Wall Spin| or (|Jump Height 5| and |Has Air Spin|)",
     "region": "Freezeflame 3 - Split Planet Fire",
     "category": [
       "Bedroom",
@@ -2291,7 +2291,7 @@
   },
   {
     "name": "Dusty Dune 2 - Blue Side 1-Up",
-    "requires": "Dusty Dune 2 - Blue Side",
+    "requires": "",
     "region": "Dusty Dune 2 - Blue Side",
     "category": [
       "Bedroom",
@@ -2711,7 +2711,7 @@
   },
   {
     "name": "Cosmic Mario Forest Race",
-    "requires": "(|Has Long Jump| and ({medium_logic()} or|Jump Height 3|)) or {hard_logic()}",
+    "requires": "(|Has Long Jump| and ({medium_logic()} or |Jump Height 3|)) or {hard_logic()}",
     "region": "Gold Leaf C - Race",
     "category": [
       "Engine",
@@ -5601,7 +5601,7 @@
   },
   {
     "name": "Honeyhive - Starting Slope Purple Coin #2",
-    "requires": "|Has Ground Pound| or (|Has Backflip| and |Has Air Spin|) or |Can Slope Jump| or (|Has Ground Spin| and {hard_logic()})",
+    "requires": "|Has Ground Pound| or (|Has Backflip| and |Has Air Spin|) or (|Has Air Spin| and {medium_logic()}) or (|Has Ground Spin| and {hard_logic()})",
     "region": "Honeyhive P - Start",
     "category": [
       "Honeyhive Purple Coins",
@@ -5611,7 +5611,7 @@
   },
   {
     "name": "Honeyhive - Starting Slope Purple Coin #3",
-    "requires": "|Has Ground Pound| or |Can Slope Jump| or (|Has Ground Spin| and {hard_logic()})",
+    "requires": "|Has Ground Pound| or (|Has Air Spin| and {medium_logic()}) or (|Has Ground Spin| and {hard_logic()})",
     "region": "Honeyhive P - Start",
     "category": [
       "Honeyhive Purple Coins",

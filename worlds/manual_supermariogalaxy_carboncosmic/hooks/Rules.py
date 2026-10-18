@@ -18,13 +18,13 @@ def can_access_comet(world: World, type: int, galaxy: str):
         0: "Speedy",
         1: "Daredevil",
         2: "Cosmic",
-        3: "Fast-Foe",
+        3: "Fast Foe",
         4: "Purple"
     }
     if world.options.comet_medal_items == 0:
         return f"|Has {comet_list[type]} Comets|"
     else:
-        return f"{{|Has {comet_list[type]} Comets| and |{galaxy} Comet Medal|}}"
+        return f"|Has {comet_list[type]} Comets| and |{galaxy} Comet Medal|"
 def medium_logic():
     return "{YamlCompare(logic_difficulty >= 1)}"
 def hard_logic():
