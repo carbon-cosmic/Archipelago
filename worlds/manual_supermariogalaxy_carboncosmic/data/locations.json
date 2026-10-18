@@ -1,5 +1,35 @@
 [
   {
+    "name": "The Fate of the Universe - Objective",
+    "requires": "|Has Ground Spin|",
+    "region": "Galaxy Reactor - Final Bowser",
+    "category": [
+      "Bowser's Galaxy Reactor"
+    ],
+    "sort-key": "row-10-001",
+    "victory": true
+  },
+  {
+    "name": "The Star Festival - Objective",
+    "requires": "{needs_purple_coins(Grand Finale)} and (|Jump Height 5| or |Can Wall Spin|)",
+    "region": "Grand Finale - Festival",
+    "category": [
+      "Planet of Trials"
+    ],
+    "sort-key": "row-09-024",
+    "victory": true
+  },
+  {
+    "name": "The Comet Observatory Refueled - Objective",
+    "requires": "{OptionCount(@Power and Grand Stars, star_hunt_star_count)}",
+    "region": "Comet Observatory",
+    "category": [
+      "Rosalina's Observatory"
+    ],
+    "sort-key": "row-01-001",
+    "victory": true
+  },
+  {
     "name": "Comet Observatory - Garage Crate 1-Up",
     "requires": "|Can Break Crates|",
     "region": "Comet Observatory",
@@ -7,7 +37,7 @@
       "Rosalina's Observatory",
       "1-Ups"
     ],
-    "sort-key": "row-01-001"
+    "sort-key": "row-01-001a"
   },
   {
     "name": "Comet Observatory - Top Spire 1-Up",
@@ -71,7 +101,7 @@
   },
   {
   "name": "Gateway's Purple Coins",
-  "requires": "|Purples when I figure them out| and |Has Red Star|",
+  "requires": "{needs_purple_coins(Gateway)} and |Has Red Star|",
   "region": "Gateway 2 - In Air",
   "category": [
     "Gateway",
@@ -281,7 +311,7 @@
   },
   {
   "name": "Purple Coin Omelet",
-  "requires": "|Has Ground Spin| and |Purple Coin Amounts When I figure those out|",
+  "requires": "|Has Ground Spin| and {needs_purple_coins(Good Egg)}",
   "region": "Good Egg P - Pear Planet",
   "category": [
     "Terrace",
@@ -461,7 +491,7 @@
   },
   {
   "name": "The Honeyhive's Purple Coins",
-  "requires": "|Purples when I figure them out| and |Has Ground Pound| and (|Jump Height 2| or |Medium Logic|)",
+  "requires": "{needs_purple_coins(Honeyhive)} and |Has Ground Pound| and (|Jump Height 2| or |Medium Logic|)",
   "region": "Honeyhive P - Mountain Backside",
   "category": [
     "Terrace",
@@ -631,7 +661,7 @@
   },
   {
   "name": "Purple Coin Spacewalk",
-  "requires": "|Purple Coins here when i figure them out|",
+  "requires": "{needs_purple_coins(Space Junk)}",
   "region": "Space Junk P - Purple Coins",
   "category": [
     "Fountain",
@@ -861,7 +891,7 @@
   },
   {
     "name": "Purple Coins on the Battlerock",
-    "requires": "|Purple coins here when i figure them out| and |Narrow Jump 3|",
+    "requires": "{needs_purple_coins(Battlerock)} and |Narrow Jump 3|",
     "region": "Battlerock P - Cannons",
     "category": [
       "Fountain",
@@ -1151,7 +1181,7 @@
   },
   {
   "name": "Beachcombing for Purple Coins",
-  "requires": "|Purple coins when i figure them out| and |Spring Crystals|",
+  "requires": "{needs_purple_coins(Beach Bowl)} and |Spring Crystals|",
   "region": "Beach Bowl P - Ocean",
   "category": [
     "Kitchen",
@@ -1351,7 +1381,7 @@
   },
   {
     "name": "Purple Coins in the Bone Pen",
-    "requires": "|Purple coins when i figure them out|",
+    "requires": "{needs_purple_coins(Ghostly)}",
     "region": "Ghostly P - Bone Pen",
     "category": [
       "Kitchen",
@@ -1821,7 +1851,7 @@
   },
   {
   "name": "Purple Coins on the Puzzle Cube",
-  "requires": "|Purple coins when i figure them out|",
+  "requires": "{needs_purple_coins(Gusty Garden)}",
   "region": "Gusty Garden P - Puzzle Cube",
   "category": [
     "Bedroom",
@@ -2051,7 +2081,7 @@
   },
   {
   "name": "Purple Coins on the Summit",
-  "requires": "Figure this out sometime please",
+  "requires": "{needs_purple_coins(Freezeflame)}",
   "region": "Freezeflame P - ",
   "category": [
     "Bedroom",
@@ -2381,7 +2411,7 @@
   },
   {
   "name": "Purple Coins in the Desert",
-  "requires": "|Purple Coins once i figure them out| and |Has Ground Pound| and |Has Tornado Soaring| and ((|Has Air Spin| and |Can Back or Sideflip|) or (|Has Triple Jump| and (|Hard Logic| or |Can Wall Spin|)))",
+  "requires": "{needs_purple_coins(Dusty Dune)} and |Has Ground Pound| and |Has Tornado Soaring| and ((|Has Air Spin| and |Can Back or Sideflip|) or (|Has Triple Jump| and (|Hard Logic| or |Can Wall Spin|)))",
   "region": "Dusty Dune P - Blue Side",
   "category": [
     "Bedroom",
@@ -2701,7 +2731,7 @@
   },
   {
   "name": "Purple Coins in the Woods",
-  "requires": "{Purple Coins when i figure them out} ",
+  "requires": "{needs_purple_coins(Gold Leaf)}",
   "region": "Gold Leaf P - Tower Top",
   "category": [
     "Engine",
@@ -2821,7 +2851,7 @@
   },
   {
   "name": "Purple Coins by the Seaside",
-  "requires": "|Figure this out| and |Bee Crystals|",
+  "requires": "{needs_purple_coins(Sea Slide)} and |Bee Crystals|",
   "region": "Sea Slide P - Ocean Ring",
   "category": [
     "Engine",
@@ -3021,7 +3051,7 @@
   },
   {
   "name": "Luigi's Purple Coins",
-  "requires": "|Purples when I figure them out| and |Has Long Jump| and (|Has Air Spin| or |Hard Logic|)",
+  "requires": "{needs_purple_coins(Toy Time)} and |Has Long Jump| and (|Has Air Spin| or |Hard Logic|)",
   "region": "Toy Time P - Luigi",
   "category": [
     "Engine",
@@ -3271,7 +3301,7 @@
   },
   {
   "name": "Plunder the Purple Coins",
-  "requires": "|Purples when I figure them out| and |Can Wall Spin| and |Has Long Jump| and (|Jump Height 4| or |Medium Logic|)",
+  "requires": "{needs_purple_coins(Deep Dark)} and |Can Wall Spin| and |Has Long Jump| and (|Jump Height 4| or |Medium Logic|)",
   "region": "Deep Dark P - Cavern Beach",
   "category": [
     "Garden",
@@ -3461,7 +3491,7 @@
   },
  {
   "name": "Battlestation's Purple Coins",
-  "requires": "Purples when i figure them out",
+  "requires": "{needs_purple_coins(Dreadnought)}",
   "region": "Dreadnought P - End",
   "category": [
     "Garden",
@@ -3731,7 +3761,7 @@
   },
   {
   "name": "Red-Hot Purple Coins",
-  "requires": "|Purples when I figure them out| and (|Has Wall Jump| or |Has Air Spin| or |Has Sideflip| or |Medium Logic|) and (|Jump Height 3| or (|Has Double Jump| and |Hard Logic|))",
+  "requires": "{needs_purple_coins(Melty Molten)} and (|Has Wall Jump| or |Has Air Spin| or |Has Sideflip| or |Medium Logic|) and (|Jump Height 3| or (|Has Double Jump| and |Hard Logic|))",
   "region": "Melty Molten P - Wall Top",
   "category": [
     "Garden",
@@ -4040,38 +4070,6 @@
     "sort-key": "row-09-023"
   },
   {
-    "name": "The Star Festival - Objective",
-    "requires": "|Purples when i figure them out| and (|Jump Height 5| or |Can Wall Spin|)",
-    "region": "Grand Finale - Festival Starshroom",
-    "category": [
-      "Planet of Trials",
-      "Power Stars"
-    ],
-    "sort-key": "row-09-024",
-    "victory": true
-  },
-  {
-    "name": "The Fate of the Universe - Objective",
-    "requires": "|Has Ground Spin|",
-    "region": "Galaxy Reactor - Final Bowser",
-    "category": [
-      "Bowser's Galaxy Reactor",
-      "Power Stars"
-    ],
-    "sort-key": "row-10-001",
-    "victory": true
-  },
-  {
-    "name": "The Star Festival",
-    "requires": "|Purples when i figure them out| and (|Jump Height 5| or |Can Wall Spin|)",
-    "region": "Grand Finale - Festival",
-    "category": [
-      "Planet of Trials",
-      "Power Stars"
-    ],
-    "sort-key": "row-09-024"
-  },
-  {
     "name": "The Fate of the Universe",
     "requires": "|Has Ground Spin|",
     "region": "Galaxy Reactor - Final Bowser",
@@ -4160,6 +4158,16 @@
       "Life Mushrooms"
     ],
     "sort-key": "row-10-009"
+  },
+  {
+    "name": "The Star Festival",
+    "requires": "{needs_purple_coins(Grand Finale)} and (|Jump Height 5| or |Can Wall Spin|)",
+    "region": "Grand Finale - Festival",
+    "category": [
+      "Planet of Trials",
+      "Power Stars"
+    ],
+    "sort-key": "row-09-024"
   },
   {
     "name": "Good Egg - Pear Planet Purple Coin #1",
