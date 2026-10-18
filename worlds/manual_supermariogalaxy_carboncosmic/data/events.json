@@ -220,6 +220,10 @@
     "requires": "{OptionCount(@Power and Grand Stars, Grand_Finale_Star_Count)}"
   },
   {
+    "name": "Freezeflame P - Can Get Pillar Coin",
+    "copy_location": "Freezeflame - Purple Coin High Above Rock Pillar"
+  },
+  {
     "name": "Gold Leaf 1 - Stumps Pull Star Chip",
     "requires": "|Has Ground Pound| or |Jump Height 6| or (|Has Sideflip| and |Has Air Spin|) or |Bee Crystals|",
     "region": "Gold Leaf 1 - Start"

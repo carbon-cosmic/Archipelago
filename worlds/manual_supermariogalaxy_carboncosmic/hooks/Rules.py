@@ -25,3 +25,9 @@ def can_access_comet(world: World, type: int, galaxy: str):
         return f"|Has {comet_list[type]} Comets|"
     else:
         return f"{{|Has {comet_list[type]} Comets| and |{galaxy} Comet Medal|)}}"
+def medium_logic():
+    return "{YamlCompare(logic_difficulty >= 1)}"
+def hard_logic():
+    return "{YamlCompare(logic_difficulty == 2)}"
+def needs_purple_coins(world: World, galaxy:str):
+    return f"{{ItemValue({galaxy} PC:{world.options.purple_coin_count})}}"

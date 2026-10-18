@@ -2081,8 +2081,8 @@
   },
   {
   "name": "Purple Coins on the Summit",
-  "requires": "{needs_purple_coins(Freezeflame)}",
-  "region": "Freezeflame P - ",
+  "requires": "{needs_purple_coins(Freezeflame)} and |Freezeflame P - Can Get Pillar Coin|",
+  "region": "Freezeflame P - Mountain Leap",
   "category": [
     "Bedroom",
     "Power Stars"
@@ -12431,7 +12431,7 @@
   },
   {
     "name": "Freezeflame - Purple Coin High Above Rock Pillar",
-    "requires": "|Can Air Spin| or (|Has Long Jump| and |Hard Logic|) or (|Has Ice Flower| and |Jump Height 2|)",
+    "requires": "|Narrow Jump 5| and (|Can Air Spin| or (|Has Long Jump| and |Hard Logic|) or (|Has Ice Flower| and |Jump Height 2|))",
     "region": "Freezeflame P - Mountain Base",
     "category": [
       "Freezeflame Purple Coins",
@@ -12441,7 +12441,7 @@
   },
   {
     "name": "Freezeflame - Purple Coin on Rock Pillar",
-    "requires": "|Narrow Jump 5| and (|Can Air Spin| or (|Has Long Jump| and |Hard Logic|) or (|Has Ice Flower| and |Jump Height 2|))",
+    "requires": "|Can Air Spin| or (|Has Long Jump| and |Hard Logic|) or (|Has Ice Flower| and |Jump Height 2|)",
     "region": "Freezeflame P - Mountain Base",
     "category": [
       "Freezeflame Purple Coins",
