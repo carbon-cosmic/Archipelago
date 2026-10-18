@@ -136,7 +136,7 @@
     "requires": "{OptOne(|Screwdriver|)}"
   },
   {
-    "name": "Has Tornadoes",
+    "name": "Has Tornado Soaring",
     "requires": "{OptOne(|Tornado Soaring|)}"
   },
   {

@@ -2,7 +2,7 @@
   {
     "name": "The Fate of the Universe - Objective",
     "requires": "|Has Ground Spin|",
-    "region": "Galaxy Reactor - Final Bowser",
+    "region": "Galaxy Reactor - Bowser Steps",
     "category": [
       "Bowser's Galaxy Reactor"
     ],
@@ -102,7 +102,7 @@
   {
   "name": "Gateway's Purple Coins",
   "requires": "{needs_purple_coins(Gateway)} and |Has Red Star|",
-  "region": "Gateway 2 - In Air",
+  "region": "Gateway P - In Air",
   "category": [
     "Gateway",
     "Power Stars"
@@ -181,7 +181,7 @@
   },
   {
     "name": "Dino Piranha",
-    "requires": "|Can Ground Spin|",
+    "requires": "|Has Ground Spin|",
     "region": "Good Egg 1 - Boss Planet",
     "category": [
       "Terrace",
@@ -1371,7 +1371,7 @@
   },
   {
     "name": "Bouldergeist's Daredevil Run",
-    "requires": "|Has Spin|",
+    "requires": "|Has Ground Spin|",
     "region": "Ghostly C - Bouldergeist",
     "category": [
       "Kitchen",
@@ -1941,7 +1941,7 @@
   },
   {
     "name": "Freezeflame 1 - Secret Path Start 1-Up",
-    "requires": "((|Has Ice Flower| or |Has Wall Jump|) and |Jump Height 3|) or |Jump Height 5|",
+    "requires": "((|Has Ice| or |Has Wall Jump|) and |Jump Height 3|) or |Jump Height 5|",
     "region": "Freezeflame 1 - Second Layer",
     "category": [
       "Bedroom",
@@ -2011,7 +2011,7 @@
   },
   {
     "name": "Hot and Cold Collide",
-    "requires": "|Has Ice Flower| and (|Has Ground Spin| or {medium_logic()})",
+    "requires": "|Has Ice| and (|Has Ground Spin| or {medium_logic()})",
     "region": "Freezeflame 3 - Sky Path",
     "category": [
       "Bedroom",
@@ -3811,7 +3811,7 @@
   },
   {
     "name": "Star Bunnies in the Snow",
-    "requires": "|Has Fire Flower|",
+    "requires": "|Has Fire|",
     "region": "Snow Cap - Snowy Planet",
     "category": [
       "Garden",
@@ -12351,7 +12351,7 @@
   },
   {
     "name": "Freezeflame - Purple Coin Above Ice Flower",
-    "requires": "(|Has Ice Flower and (|Can Back or Sideflip| or (|Has Air Spin| and {hard_logic()}))) or (|Has Triple Jump| and {hard_logic()})",
+    "requires": "(|Has Ice| and (|Can Back or Sideflip| or (|Has Air Spin| and {hard_logic()}))) or (|Has Triple Jump| and {hard_logic()})",
     "region": "Freezeflame P - Mountain Base",
     "category": [
       "Freezeflame Purple Coins",
@@ -12431,7 +12431,7 @@
   },
   {
     "name": "Freezeflame - Purple Coin High Above Rock Pillar",
-    "requires": "|Narrow Jump 5| and (|Can Air Spin| or (|Has Long Jump| and {hard_logic()}) or (|Has Ice Flower| and |Jump Height 2|))",
+    "requires": "|Narrow Jump 5| and (|Has Air Spin| or (|Has Long Jump| and {hard_logic()}) or (|Has Ice| and |Jump Height 2|))",
     "region": "Freezeflame P - Mountain Base",
     "category": [
       "Freezeflame Purple Coins",
@@ -12441,7 +12441,7 @@
   },
   {
     "name": "Freezeflame - Purple Coin on Rock Pillar",
-    "requires": "|Can Air Spin| or (|Has Long Jump| and {hard_logic()}) or (|Has Ice Flower| and |Jump Height 2|)",
+    "requires": "|Has Air Spin| or (|Has Long Jump| and {hard_logic()}) or (|Has Ice| and |Jump Height 2|)",
     "region": "Freezeflame P - Mountain Base",
     "category": [
       "Freezeflame Purple Coins",
@@ -12461,7 +12461,7 @@
   },
   {
     "name": "Freezeflame - Purple Coin on Fountains Near Secret Path",
-    "requires": "|Jump Height 3| or |Has Ice Flower| or |Has Wall Jump|",
+    "requires": "|Jump Height 3| or |Has Ice| or |Has Wall Jump|",
     "region": "Freezeflame P - Second Level",
     "category": [
       "Freezeflame Purple Coins",
@@ -12541,7 +12541,7 @@
   },
   {
     "name": "Freezeflame - Purple Coin Over Second Level Upper Bomp",
-    "requires": "|Narrow Jump 3| or (|Can Double Jump| and {medium_logic()})",
+    "requires": "|Narrow Jump 3| or (|Has Double Jump| and {medium_logic()})",
     "region": "Freezeflame P - Second Level",
     "category": [
       "Freezeflame Purple Coins",
@@ -12991,7 +12991,7 @@
   },
   {
     "name": "Freezeflame - Purple Coin Behind First Secret Layer Snowman",
-    "requires": "|Has Fire Flower| or (|Has Backflip| and |Has Air Spin|) or |Has Long Spin|",
+    "requires": "|Has Fire| or (|Has Backflip| and |Has Air Spin|) or |Has Long Spin|",
     "region": "Freezeflame P - First Secret Layer",
     "category": [
       "Freezeflame Purple Coins",
@@ -13001,7 +13001,7 @@
   },
   {
     "name": "Freezeflame - Purple Coin by First Secret Layer Sling Star",
-    "requires": "|Has Fire Flower| or (|Has Backflip| and |Has Air Spin|) or (|Has Long Spin| and {medium_logic()})",
+    "requires": "|Has Fire| or (|Has Backflip| and |Has Air Spin|) or (|Has Long Spin| and {medium_logic()})",
     "region": "Freezeflame P - First Secret Layer",
     "category": [
       "Freezeflame Purple Coins",
@@ -18651,7 +18651,7 @@
   },
   {
     "name": "Deep Dark - Right Purple Coin Below Top Ship Platform",
-    "requires": "|Can Wall Jump|",
+    "requires": "|Has Wall Jump|",
     "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
@@ -20781,7 +20781,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin Second Closest to Tower #1",
-    "requires": "|Has Red Star| or ({medium_logic()} and (|Can Air Spin| or |Can Long Jump|))",
+    "requires": "|Has Red Star| or ({medium_logic()} and (|Has Air Spin| or |Has Long Jump|))",
     "region": "Gateway P - Start",
     "category": [
       "Gateway Purple Coins",
@@ -20791,7 +20791,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin Second Closest to Tower #2",
-    "requires": "|Has Red Star| or ({medium_logic()} and (|Can Air Spin| or |Can Long Jump|))",
+    "requires": "|Has Red Star| or ({medium_logic()} and (|Has Air Spin| or |Has Long Jump|))",
     "region": "Gateway P - Start",
     "category": [
       "Gateway Purple Coins",
