@@ -209,7 +209,7 @@
   },
   {
     "name": "Can Slope Jump",
-    "requires": "|Has Air Spin| and |Medium Logic|"
+    "requires": "|Has Air Spin| and {medium_logic()}"
   },
   {
     "name": "Can Enter Galaxy Reactor",

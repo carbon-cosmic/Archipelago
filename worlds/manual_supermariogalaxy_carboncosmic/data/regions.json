@@ -65,11 +65,11 @@
     },
     "Gateway P - Blue House Roof": {
       "connects_to": [],
-      "requires": "|Has Red Star| or (|Jump Height 3| and |Medium Logic|) or (|Has Long Jump| and |Medium Logic|)"
+      "requires": "|Has Red Star| or (|Jump Height 3| and {medium_logic()}) or (|Has Long Jump| and {medium_logic()})"
     },
     "Gateway P - Circle Stones": {
       "connects_to": [],
-      "requires": "(|Jump Height 3| and |Medium Logic|) or |Has Red Star|"
+      "requires": "(|Jump Height 3| and {medium_logic()}) or |Has Red Star|"
     },
     "Terrace": {
       "connects_to": [
@@ -273,8 +273,8 @@
       ],
       "requires": "",
       "exit_requires": {
-        "Honeyhive 1 - Pond Ledge": "|Can Slope Jump| or (|Has Ground Spin| and |Hard Logic|)",
-        "Honeyhive 1 - Behind the Waterfall": "|Can Wall Spin| or |Has Triple Jump| or |Has Bee| or |Narrow Jump 5| or |Can Long Spin| or |Hard Logic|",
+        "Honeyhive 1 - Pond Ledge": "|Can Slope Jump| or (|Has Ground Spin| and {hard_logic()})",
+        "Honeyhive 1 - Behind the Waterfall": "|Can Wall Spin| or |Has Triple Jump| or |Has Bee| or |Narrow Jump 5| or |Can Long Spin| or {hard_logic()}",
         "Honeyhive 1 - Right Ledge": "|Has Wall Jump|"
       }
     },
@@ -291,8 +291,8 @@
       ],
       "requires": "",
       "exit_requires": {
-        "Honeyhive 1 - Behind the Waterfall": "|Has Long Jump| or |Hard Logic| or |Has Air Spin|",
-        "Honeyhive 1 - Cliff Path": "|Can Wall Spin| and |Medium Logic|"
+        "Honeyhive 1 - Behind the Waterfall": "|Has Long Jump| or {hard_logic()} or |Has Air Spin|",
+        "Honeyhive 1 - Cliff Path": "|Can Wall Spin| and {medium_logic()}"
       }
     },
     "Honeyhive 1 - Cliff Path": {
@@ -302,8 +302,8 @@
       ],
       "requires": "",
       "exit_requires": {
-        "Honeyhive 1 - Top Pond": "|Can Wall Spin| and |Medium Logic|",
-        "Honeyhive 1 - Right Ledge": "|Has Bee| and |Hard Logic|"
+        "Honeyhive 1 - Top Pond": "|Can Wall Spin| and {medium_logic()}",
+        "Honeyhive 1 - Right Ledge": "|Has Bee| and {hard_logic()}"
       }
     },
     "Honeyhive 1 - Top Pond": {
@@ -345,7 +345,7 @@
       ],
       "requires": "",
       "exit_requires": {
-        "Honeyhive 2 - Pond Ledge": "|Can Slope Jump| or (|Has Ground Spin| and |Hard Logic|) or |Has Ground Pound|",
+        "Honeyhive 2 - Pond Ledge": "|Can Slope Jump| or (|Has Ground Spin| and {hard_logic()}) or |Has Ground Pound|",
         "Honeyhive 2 - Right Ledge": "|Has Wall Jump|"
       }
     },
@@ -362,7 +362,7 @@
       ],
       "requires": "",
       "exit_requires": {
-        "Honeyhive 2 - Cliff Path": "|Can Wall Spin| and |Medium Logic|",
+        "Honeyhive 2 - Cliff Path": "|Can Wall Spin| and {medium_logic()}",
         "Honeyhive 2 - Wall Jump Path": "|Has Ground Pound|"
       }
     },
@@ -372,7 +372,7 @@
       ],
       "requires": "",
       "exit_requires": {
-        "Honeyhive 2 - Top Pond": "|Can Wall Spin| and |Medium Logic|"
+        "Honeyhive 2 - Top Pond": "|Can Wall Spin| and {medium_logic()}"
       }
     },
     "Honeyhive 2 - Wall Jump Path": {
@@ -388,8 +388,8 @@
       ],
       "requires": "",
       "entrance_requires": {
-        "Honeyhive 2 - Cliff Path": "|Can Wall Spin| and |Medium Logic|",
-        "Honeyhive 2 - Wall Jump Path": "|Has Ground Pound| and (|Has Wall Jump| or (|Narrow Jump 5| and |Medium Logic|))"
+        "Honeyhive 2 - Cliff Path": "|Can Wall Spin| and {medium_logic()}",
+        "Honeyhive 2 - Wall Jump Path": "|Has Ground Pound| and (|Has Wall Jump| or (|Narrow Jump 5| and {medium_logic()}))"
       }
     },
     "Honeyhive 2 - Long Planets": {
@@ -410,7 +410,7 @@
       "requires": "",
       "entrance_requires": {
         "Honeyhive 2 - Tower": "|Has Ground Pound|",
-        "Honeyhive 2 - Long Planets": "|Hard Logic|"
+        "Honeyhive 2 - Long Planets": "{hard_logic()}"
       }
     },
 
@@ -426,7 +426,7 @@
         "Honeyhive 3 - Pond Ledge": "",
         "Honeyhive 3 - Behind the Waterfall": "|Can Wall Spin| or |Has Triple Jump| or |Narrow Jump 5| or |Can Long Spin|",
         "Honeyhive 3 - Right Ledge": "|Has Wall Jump|",
-        "Honeyhive 3 - Back Path": "|Has Air Spin| and |Hard Logic|"
+        "Honeyhive 3 - Back Path": "|Has Air Spin| and {hard_logic()}"
       }
     },
     "Honeyhive 3 - Right Ledge": {
@@ -442,8 +442,8 @@
       ],
       "requires": "",
       "exit_requires": {
-        "Honeyhive 3 - Behind the Waterfall": "|Has Long Jump| or |Hard Logic| or |Has Air Spin| or |Bee Crystals|",
-        "Honeyhive 3 - Cliff Path": "|Can Wall Spin| and |Medium Logic|"
+        "Honeyhive 3 - Behind the Waterfall": "|Has Long Jump| or {hard_logic()} or |Has Air Spin| or |Bee Crystals|",
+        "Honeyhive 3 - Cliff Path": "|Can Wall Spin| and {medium_logic()}"
       }
     },
     "Honeyhive 3 - Cliff Path": {
@@ -453,8 +453,8 @@
       ],
       "requires": "",
       "exit_requires": {
-        "Honeyhive 3 - Top Pond": "|Can Wall Spin| and |Medium Logic|",
-        "Honeyhive 3 - Right Ledge": "|Bee Crystals| and |Hard Logic|"
+        "Honeyhive 3 - Top Pond": "|Can Wall Spin| and {medium_logic()}",
+        "Honeyhive 3 - Right Ledge": "|Bee Crystals| and {hard_logic()}"
       }
     },
     "Honeyhive 3 - Top Pond": {
@@ -476,7 +476,7 @@
       "requires": "",
       "entrance_requires": {
         "Honeyhive 3 - Behind the Waterfall": "|Bee Crystals| or |Jump Height 5| or |Can Wall Spin|",
-        "Honeyhive 3 - Start": "|Has Air Spin| and |Hard Logic|"
+        "Honeyhive 3 - Start": "|Has Air Spin| and {hard_logic()}"
       }
     },
     "Honeyhive 3 - Arena Islands": {
@@ -497,7 +497,7 @@
     },
     "Honeyhive C - Honey Path": {
       "connects_to": "",
-      "requires": "|Jump Height 3| or (|Has Long Jump| and |Medium Logic|)"
+      "requires": "|Jump Height 3| or (|Has Long Jump| and {medium_logic()})"
     },
     "Honeyhive P - Start": {
       "connects_to": [
@@ -507,7 +507,7 @@
       ],
       "requires": "{can_access_comet(4, Honeyhive)}",
       "exit_requires": {
-        "Honeyhive P - Pond Ledge": "|Can Slope Jump| or (|Has Ground Spin| and |Hard Logic|) or |Has Ground Pound|",
+        "Honeyhive P - Pond Ledge": "|Can Slope Jump| or (|Has Ground Spin| and {hard_logic()}) or |Has Ground Pound|",
         "Honeyhive P - Right Ledge": "|Has Wall Jump|",
         "Honeyhive P - Back Path": ""
       }
@@ -524,7 +524,7 @@
       ],
       "requires": "",
       "exit_requires": {
-        "Honeyhive P - Cliff Path": "|Can Wall Spin| and |Medium Logic|",
+        "Honeyhive P - Cliff Path": "|Can Wall Spin| and {medium_logic()}",
         "Honeyhive P - Wall Jump Path": "|Has Ground Pound|"
       }
     },
@@ -534,7 +534,7 @@
       ],
       "requires": "",
       "exit_requires": {
-        "Honeyhive P - Top Pond": "|Can Wall Spin| and |Medium Logic|"
+        "Honeyhive P - Top Pond": "|Can Wall Spin| and {medium_logic()}"
       }
     },
     "Honeyhive P - Wall Jump Path": {
@@ -550,16 +550,16 @@
       ],
       "requires": "",
       "entrance_requires": {
-        "Honeyhive P - Cliff Path": "|Can Wall Spin| and |Medium Logic|",
-        "Honeyhive P - Wall Jump Path": "|Has Ground Pound| and (|Has Wall Jump| or (|Narrow Jump 5| and |Medium Logic|))",
-        "Honeyhive P - Pond Ledge": "|Jump Height 6| and |Medium Logic|"
+        "Honeyhive P - Cliff Path": "|Can Wall Spin| and {medium_logic()}",
+        "Honeyhive P - Wall Jump Path": "|Has Ground Pound| and (|Has Wall Jump| or (|Narrow Jump 5| and {medium_logic()}))",
+        "Honeyhive P - Pond Ledge": "|Jump Height 6| and {medium_logic()}"
       }
     },
     "Honeyhive P - Mountain Backside": {
       "connects_to": [
         "Honeyhive P - Behind the Waterfall"
       ],
-      "requires": "|Jump Height 3| or (|Jump Height 2| and |Medium Logic|) or (|Has Wall Jump| and |Has Long Jump|)"
+      "requires": "|Jump Height 3| or (|Jump Height 2| and {medium_logic()}) or (|Has Wall Jump| and |Has Long Jump|)"
     },
     "Honeyhive P - Behind the Waterfall": {
       "connects_to": [
@@ -582,7 +582,7 @@
       "exit_requires": {
         "Honeyhive P - Back Path": "|Can Wall Spin| or (|Has Air Spin| and |Jump Height 5|)",
         "Honeyhive P - Right Ledge": "",
-        "Honeyhive P - Back Path Slope": "|Can Slope Jump| or (|Has Ground Spin| and |Hard Logic|)"
+        "Honeyhive P - Back Path Slope": "|Can Slope Jump| or (|Has Ground Spin| and {hard_logic()})"
       }
     },
     "Honeyhive P - Back Path": {
@@ -698,7 +698,7 @@
       "connects_to": [
         "Space Junk - 2 Boss Airships"
       ],
-      "requires": "|Has Ground Spin| or (|Can Long Jump| and |Has Ground Pound| and |Hard Logic|)"
+      "requires": "|Has Ground Spin| or (|Can Long Jump| and |Has Ground Pound| and {hard_logic()})"
     },
     "Space Junk 2 - Boss Airships": {
       "connects_to": [],
@@ -753,7 +753,7 @@
     },
     "Space Junk S - Yoshi Planet": {
       "connects_to": [],
-      "requires": "|Can Ground Spin| or |Hard Logic|"
+      "requires": "|Can Ground Spin| or {hard_logic()}"
     },
     "Rolling Green Galaxy": {
       "connects_to": [
@@ -957,7 +957,7 @@
     },
     "Beach Bowl 1 - Top Area": {
       "connects_to": [],
-      "requires": "(|Has Ground Pound| and |Has Wall Jump|) or (|Jump Height 5| and |Has Air Spin| and |Medium Logic|)"
+      "requires": "(|Has Ground Pound| and |Has Wall Jump|) or (|Jump Height 5| and |Has Air Spin| and {medium_logic()})"
     },
     "Beach Bowl 2 - Ocean": {
       "connects_to": [
@@ -1017,17 +1017,17 @@
       "connects_to": [
         "Beach Bowl P - Top Area"
       ],
-      "requires": "|Spring Crystals| or (|Medium Logic| and (|Jump Height 6| or (|Has Air Spin| and |Has Backflip|)))"
+      "requires": "|Spring Crystals| or ({medium_logic()} and (|Jump Height 6| or (|Has Air Spin| and |Has Backflip|)))"
     },
     "Beach Bowl P - Top Area": {
       "connects_to": [
         "Beach Bowl P - Top Area Palm Tree"
       ],
-      "requires": "|Spring Crystals| or (|Jump Height 5| and |Has Air Spin| and |Medium Logic|)"
+      "requires": "|Spring Crystals| or (|Jump Height 5| and |Has Air Spin| and {medium_logic()})"
     },
     "Beach Bowl P - Top Area Palm Tree": {
       "connects_to": [],
-      "requires": "|Spring Crystals| or (|Medium Logic| and (|Has Triple Jump| or |Has Backflip|))"
+      "requires": "|Spring Crystals| or ({medium_logic()} and (|Has Triple Jump| or |Has Backflip|))"
     },
     "Beach Bowl S - Waterfalls": {
       "connects_to": [],
@@ -1092,7 +1092,7 @@
       "connects_to": [
         "Ghostly 1 - Luigi Room"
       ],
-      "requires": "|Has Pull Stars| or (|Has Long Spin| and |Hard Logic|)"
+      "requires": "|Has Pull Stars| or (|Has Long Spin| and {hard_logic()})"
     },
     "Ghostly 1 - Luigi Room": {
       "connects_to": [],
@@ -1137,7 +1137,7 @@
       "connects_to": [
         "Ghostly 3 - Bouncy Planet"
       ],
-      "requires": "|Has Sling Pods| and (|Jump Height 3| or |Has Wall Jump| or (|Hard Logic| and |Has Double Jump|))"
+      "requires": "|Has Sling Pods| and (|Jump Height 3| or |Has Wall Jump| or ({hard_logic()} and |Has Double Jump|))"
     },
     "Ghostly 3 - Bouncy Planet": {
       "connects_to": [
@@ -1196,13 +1196,13 @@
       "connects_to": [
         "Buoy Base - Second Tower Level"
       ],
-      "requires": "(|Has Back or Sideflip| and |Has Air Spin| and |Medium Logic|) or |Has Wall Jump|"
+      "requires": "(|Has Back or Sideflip| and |Has Air Spin| and {medium_logic()}) or |Has Wall Jump|"
     },
     "Buoy Base - Second Tower Level": {
       "connects_to": [
         "Buoy Base - Tower Top"
       ],
-      "requires": "|Has Screwdriver| or |Jump Height 4| or |Has Sideflip| or (|Has Air Spin| and |Medium Logic|)"
+      "requires": "|Has Screwdriver| or |Jump Height 4| or |Has Sideflip| or (|Has Air Spin| and {medium_logic()})"
     },
     "Buoy Base - Tower Top": {
       "connects_to": [
@@ -1447,11 +1447,11 @@
         "Freezeflame S - First Secret Layer",
         "Freezeflame - Mountain Base Collectables"
       ],
-      "requires": "|Has Ground Spin| or (|Has Long Jump| and |Hard Logic|)",
+      "requires": "|Has Ground Spin| or (|Has Long Jump| and {hard_logic()})",
       "exit_requires": {
         "Freezeflame 1 - Second Level": "|Has Ice|",
-        "Freezeflame 1 - Sling Star Ledge": "|Has Wall Jump| or |Has Long Spin| or (|Has Air Spin| and |Medium Logic|)",
-        "Freezeflame S - First Secret Layer": "|Has Ice| and (|Has Triple Jump| or (|Has Back or Sideflip| and |Has Air Spin| and |Medium Logic|))",
+        "Freezeflame 1 - Sling Star Ledge": "|Has Wall Jump| or |Has Long Spin| or (|Has Air Spin| and {medium_logic()})",
+        "Freezeflame S - First Secret Layer": "|Has Ice| and (|Has Triple Jump| or (|Has Back or Sideflip| and |Has Air Spin| and {medium_logic()}))",
         "Freezeflame - Mountain Base Collectables": ""
       }
     },
@@ -1473,7 +1473,7 @@
       "exit_requires": {
         "Freezeflame 1 - Sling Star Ledge": "",
         "Freezeflame 1 - Baron Brr Layer": "|Ice Crystals|",
-        "Freezeflame S - First Secret Layer": "|Can Wall Spin| and (|Jump Height 4| or |Hard Logic|)",
+        "Freezeflame S - First Secret Layer": "|Can Wall Spin| and (|Jump Height 4| or {hard_logic()})",
         "Freezeflame - Second Layer 1-Up": "|Has Air Spin|"
       }
     },
@@ -1518,7 +1518,7 @@
       "connects_to": [
         "Freezeflame 2 - Core End"
       ],
-      "requires": "|Has Fire| or (|Has Long Spin| and |Medium Logic|) or (|Has Air Spin| and |Hard Logic|)"
+      "requires": "|Has Fire| or (|Has Long Spin| and {medium_logic()}) or (|Has Air Spin| and {hard_logic()})"
     },
     "Freezeflame 2 - Core End": {
       "connects_to": [],
@@ -1560,8 +1560,8 @@
       "requires": "{can_access_comet(4, Freezeflame)}",
       "exit_requires": {
         "Freezeflame P - Second Level": "|Has Ice|",
-        "Freezeflame P - Sling Star Ledge": "|Has Wall Jump| or |Has Long Spin| or (|Has Air Spin| and |Medium Logic|)",
-        "Freezeflame P - First Secret Layer": "|Has Ice| and (|Has Triple Jump| or (|Has Back or Sideflip| and |Has Air Spin| and |Medium Logic|))",
+        "Freezeflame P - Sling Star Ledge": "|Has Wall Jump| or |Has Long Spin| or (|Has Air Spin| and {medium_logic()})",
+        "Freezeflame P - First Secret Layer": "|Has Ice| and (|Has Triple Jump| or (|Has Back or Sideflip| and |Has Air Spin| and {medium_logic()}))",
         "Freezeflame - Mountain Base Collectables": ""
       }
     },
@@ -1583,7 +1583,7 @@
       "exit_requires": {
         "Freezeflame P - Sling Star Ledge": "",
         "Freezeflame P - Arena": "|Ice Crystals|",
-        "Freezeflame P - First Secret Layer": "|Can Wall Spin| and (|Jump Height 4| or |Hard Logic|)",
+        "Freezeflame P - First Secret Layer": "|Can Wall Spin| and (|Jump Height 4| or {hard_logic()})",
         "Freezeflame - Second Layer 1-Up": "|Has Air Spin|"
       }
     },
@@ -1607,8 +1607,8 @@
       ],
       "requires": "",
       "exit_requires": {
-        "Freezeflame P - Second Secret Layer": "|Fire Crystals| and (|Has Ground Spin| or |Has Backflip| or |Medium Logic|)",
-        "Freezeflame P - Arena": "|Has Backflip| and |Can Slope Jump| and |Hard Logic|"
+        "Freezeflame P - Second Secret Layer": "|Fire Crystals| and (|Has Ground Spin| or |Has Backflip| or {medium_logic()})",
+        "Freezeflame P - Arena": "|Has Backflip| and |Can Slope Jump| and {hard_logic()}"
       }
     },
     "Freezeflame P - Second Secret Layer": {
@@ -1638,7 +1638,7 @@
       "requires": "|Has Long Jump|",
       "exit_requires": {
         "Freezeflame P - Mountain Base": "",
-        "Freezeflame P - Arena": "|Hard Logic| and |Has Long Jump|"
+        "Freezeflame P - Arena": "{hard_logic()} and |Has Long Jump|"
       }
     },
     "Freezeflame S - First Secret Layer": {
@@ -1648,8 +1648,8 @@
       ],
       "requires": "",
       "exit_requires": {
-        "Freezeflame S - Second Secret Layer": "|Fire Crystals| and (|Has Ground Spin| or |Has Backflip| or |Medium Logic|)",
-        "Freezeflame 1 - Baron Brr Layer": "|Has Backflip| and |Can Slope Jump| and |Hard Logic|"
+        "Freezeflame S - Second Secret Layer": "|Fire Crystals| and (|Has Ground Spin| or |Has Backflip| or {medium_logic()})",
+        "Freezeflame 1 - Baron Brr Layer": "|Has Backflip| and |Can Slope Jump| and {hard_logic()}"
       }
     },
     "Freezeflame S - Second Secret Layer": {
@@ -1705,7 +1705,7 @@
     },
     "Dusty Dune 1 - Secret 2D Thwomps Top": {
       "connects_to": [],
-      "requires": "|Can Wall Spin| or (|Jump Height 6| and |Hard Logic|)"
+      "requires": "|Can Wall Spin| or (|Jump Height 6| and {hard_logic()})"
     },
     "Dusty Dune 1 - 2D Section Main": {
       "connects_to": [
@@ -1886,15 +1886,15 @@
     },
     "Dusty Dune P - Tornado Mostly Coins": {
       "connects_to": [],
-      "requires": "|Has Tornado Soaring| or (|Jump Height 6| and |Hard Logic|)"
+      "requires": "|Has Tornado Soaring| or (|Jump Height 6| and {hard_logic()})"
     },
     "Dusty Dune P - Back or Side Tornado Coins": {
       "connects_to": [],
-      "requires": "|Has Tornado Soaring| or (|Can Back or Sideflip| and |Hard Logic| and |Has Air Spin|)"
+      "requires": "|Has Tornado Soaring| or (|Can Back or Sideflip| and {hard_logic()} and |Has Air Spin|)"
     },
     "Dusty Dune P - Coins on Thwomp": {
       "connects_to": [],
-      "requires": "|Narrow Jump 5| or |Can Wall Spin| or (|Has Tornado Soaring| and |Hard Logic|)"
+      "requires": "|Narrow Jump 5| or |Can Wall Spin| or (|Has Tornado Soaring| and {hard_logic()})"
     },
     "Dusty Dune P - Orange Side End": {
       "connects_to": [],
@@ -2031,7 +2031,7 @@
       "requires": "",
       "exit_requires": {
         "Gold Leaf 1 - Pond Ledge": "",
-        "Gold Leaf 1 - Left Ledge": "(|Jump Height 2| and |Medium Logic|) or |Jump Height 4| or |Bee Crystals| or |Has Wall Jump|",
+        "Gold Leaf 1 - Left Ledge": "(|Jump Height 2| and {medium_logic()}) or |Jump Height 4| or |Bee Crystals| or |Has Wall Jump|",
         "Gold Leaf 1 - Fountain Ledge": "",
         "Gold Leaf 1 - Off the Cliff": "|Bee Crystals|",
         "Gold Leaf 1 - Wooden Planet": "|Gold Leaf 1 - Crate Pull Star Chip| and |Gold Leaf 1 - Spring Pull Star Chip| and |Gold Leaf 1 - Piranha Plants Pull Star Chip| and |Gold Leaf 1 - Stumps Pull Star Chip| and |Has Pull Stars|"
@@ -2044,7 +2044,7 @@
       ],
       "requires": "",
       "exit_requires": {
-        "Gold Leaf 1 - Off the Cliff": "|Hard Logic|",
+        "Gold Leaf 1 - Off the Cliff": "{hard_logic()}",
         "Gold Leaf 1 - Top Area": "|Bee Crystals|"
       }
     },
@@ -2077,8 +2077,8 @@
       ],
       "requires": "",
       "exit_requires": {
-        "Gold Leaf 2 - Ledge Behind the Waterfall": "|Bee Crystals| or (|Can Wall Spin| and |Medium Logic|)",
-        "Gold Leaf 2 - Off the Cliff": "|Hard Logic| or |Bee Crystals|",
+        "Gold Leaf 2 - Ledge Behind the Waterfall": "|Bee Crystals| or (|Can Wall Spin| and {medium_logic()})",
+        "Gold Leaf 2 - Off the Cliff": "{hard_logic()} or |Bee Crystals|",
         "Gold Leaf 2 - Big Tree Bubble": "|Has Bubble|"
       }
     },
@@ -2128,7 +2128,7 @@
       ],
       "requires": "",
       "exit_requires": {
-        "Gold Leaf 3 - Pond Ledge": "|Can Slope Jump| or (|Has Ground Spin| and |Hard Logic|) or |Gold Leaf 3 - Left Ledge Bee Mushroom|",
+        "Gold Leaf 3 - Pond Ledge": "|Can Slope Jump| or (|Has Ground Spin| and {hard_logic()}) or |Gold Leaf 3 - Left Ledge Bee Mushroom|",
         "Gold Leaf 3 - Off the Cliff": "|Gold Leaf 3 - Left Ledge Bee Mushroom|"
       }
     },
@@ -2241,7 +2241,7 @@
     },
     "Sea Slide 3 - Center Planet": {
       "connects_to": [],
-      "requires": "|Has Screwdriver| and (|Has Koopa Shell| or |Medium Logic| or |Bee Crystals|)"
+      "requires": "|Has Screwdriver| and (|Has Koopa Shell| or {medium_logic()} or |Bee Crystals|)"
     },
     "Sea Slide 3 - Big Tree and Clouds": {
       "connects_to": [],
@@ -2267,19 +2267,19 @@
     },
     "Sea Slide P - Palm Trees": {
       "connects_to": [],
-      "requires": "|Bee Crystals| or (|Medium Logic| and (|Narrow Jump 5| or (|Can Back or Sideflip| and |Has Wall Jump|) or |Can Wall Spin|))"
+      "requires": "|Bee Crystals| or ({medium_logic()} and (|Narrow Jump 5| or (|Can Back or Sideflip| and |Has Wall Jump|) or |Can Wall Spin|))"
     },
     "Sea Slide P - Red Starshroom": {
       "connects_to": [],
-      "requires": "|Bee Crystals| or (|Hard Logic| and |Jump Height 5| and |Can Wall Spin|)"
+      "requires": "|Bee Crystals| or ({hard_logic()} and |Jump Height 5| and |Can Wall Spin|)"
     },
     "Sea Slide P - Tower Palm Tree": {
       "connects_to": [],
-      "requires": "|Bee Crystals| or (|Can Wall Spin| and |Has Long Jump| and |Hard Logic|)"
+      "requires": "|Bee Crystals| or (|Can Wall Spin| and |Has Long Jump| and {hard_logic()})"
     },
     "Sea Slide P - Egg": {
       "connects_to": [],
-      "requires": "|Bee Crystals| OR (|Narrow Jump 5| and |Hard Logic|))"
+      "requires": "|Bee Crystals| OR (|Narrow Jump 5| and {hard_logic()}))"
     },
     "Sea Slide S - Satellite": {
       "connects_to": [],
@@ -2318,17 +2318,17 @@
         "Toy Time 1 - Conveyors Top",
         "Toy Time 1 - Bonus Room"
       ],
-      "requires": "|Has Spring| or (|Can Wall Spin| and |Medium Logic|) or (|Jump Height 6| and |Hard Logic|)"
+      "requires": "|Has Spring| or (|Can Wall Spin| and {medium_logic()}) or (|Jump Height 6| and {hard_logic()})"
     },
     "Toy Time 1 - Bonus Room": {
       "connects_to": [],
-      "requires": "((|Can Slope Jump| or (|Hard Logic| and |Has Ground Spin|)) and (|Jump Height 5| or |Can Wall Spin| or (|Can Back or Sideflip| and |Medium Logic|))) or |Has Spring|"
+      "requires": "((|Can Slope Jump| or ({hard_logic()} and |Has Ground Spin|)) and (|Jump Height 5| or |Can Wall Spin| or (|Can Back or Sideflip| and {medium_logic()}))) or |Has Spring|"
     },
     "Toy Time 1 - Conveyors Top": {
       "connects_to": [
         "Toy Time 1 - Bottle"
       ],
-      "requires": "|Has Spring| or (|Can Wall Spin| and |Medium Logic|)"
+      "requires": "|Has Spring| or (|Can Wall Spin| and {medium_logic()})"
     },
     "Toy Time 1 - Bottle": {
       "connects_to": [
@@ -2340,14 +2340,14 @@
       "connects_to": [
         "Toy Time 1 - Bowser Chest"
       ],
-      "requires": "|Has Ground Pound| and (|Spring Crystals| or |Can Slope Jump| or (|Jump Height 6| and |Medium Logic|))"
+      "requires": "|Has Ground Pound| and (|Spring Crystals| or |Can Slope Jump| or (|Jump Height 6| and {medium_logic()}))"
     },
     "Toy Time 1 - Bowser Chest": {
       "connects_to": [
         "Toy Time 1 - Bowser Left Arm",
         "Toy Time 1 - Bowser Right Arm"
       ],
-      "requires": "|Has Wall Jump| or (|Jump Height 5| and |Medium Logic|)"
+      "requires": "|Has Wall Jump| or (|Jump Height 5| and {medium_logic()})"
     },
     "Toy Time 1 - Bowser Left Arm": {
       "connects_to": [
@@ -2355,11 +2355,11 @@
       ],
       "requires": "",
       "entrance_requires": {
-        "Toy Time 1 - Bowser Chest": "|Medium Logic| and (|Has Air Spin| or (|Has Long Jump| and |Hard Logic))",
+        "Toy Time 1 - Bowser Chest": "{medium_logic()} and (|Has Air Spin| or (|Has Long Jump| and |Hard Logic))",
         "Toy Time 1 - Bowser Snout": ""
       },
       "exit_requires": {
-        "Toy Time 1 - Bowser Snout": "|Can Wall Spin| and |Hard Logic| and |Can Back or Sideflip|"
+        "Toy Time 1 - Bowser Snout": "|Can Wall Spin| and {hard_logic()} and |Can Back or Sideflip|"
       }
     },
     "Toy Time 1 - Bowser Right Arm": {
@@ -2376,7 +2376,7 @@
     },
     "Toy Time 1 - Bowser Top": {
       "connects_to": [],
-      "requires": "|Spring Crystals| or (|Medium Logic| and |Jump Height 4| and |Can Wall Spin) or (|Can Wall Spin| and |Hard Logic|)"
+      "requires": "|Spring Crystals| or ({medium_logic()} and |Jump Height 4| and |Can Wall Spin) or (|Can Wall Spin| and {hard_logic()})"
     },
     "Toy Time 2 - Train": {
       "connects_to": [
@@ -2393,7 +2393,7 @@
     },
     "Toy Time 2 - Mario": {
       "connects_to": [],
-      "requires": "|Has Ground Spin| and (|Has Ground Pound| or |Has Air Spin| or |Hard Logic|) and (|Has Screwdriver| or (|Hard Logic| and |Jump Height 6|))"
+      "requires": "|Has Ground Spin| and (|Has Ground Pound| or |Has Air Spin| or {hard_logic()}) and (|Has Screwdriver| or ({hard_logic()} and |Jump Height 6|))"
     },
     "Toy Time 3 - Train": {
       "connects_to": [
@@ -2455,15 +2455,15 @@
     },
     "Toy Time P - Off the Side": {
       "connects_to": [],
-      "requires": "|Has Air Spin| or |Hard Logic|"
+      "requires": "|Has Air Spin| or {hard_logic()}"
     },
     "Toy Time P - Long Jump Mostly Coins": {
       "connects_to": [],
-      "requires": "|Has Air Spin| or |Has Long Jump| or |Hard Logic|"
+      "requires": "|Has Air Spin| or |Has Long Jump| or {hard_logic()}"
     },
     "Toy Time P - Long Jump Coins": {
       "connects_to": [],
-      "requires": "|Has Long Jump| or |Hard Logic|"
+      "requires": "|Has Long Jump| or {hard_logic()}"
     },
     "Toy Time S - Flipswitch Chain": {
       "connects_to": [],
@@ -2600,11 +2600,11 @@
       ],
       "requires": "",
       "exit_requires": {
-        "Deep Dark - Starshroom 1-Up": "|Can Wall Spin| or |Has Triple Jump| or (|Medium Logic| and |Has Air Spin|)",
+        "Deep Dark - Starshroom 1-Up": "|Can Wall Spin| or |Has Triple Jump| or ({medium_logic()} and |Has Air Spin|)",
         "Deep Dark 1 - Octoguy Planet": "|Has Cannon Permit|",
         "Deep Dark 1 - Gateway Planet": "|Has Cannon Permit|",
-        "Deep Dark - Bonus Room": "|Has Cannon Permit| and |Medium Logic|",
-        "Deep Dark 1 - Underground Lake": "|Has Cannon Permit| and |Medium Logic|"
+        "Deep Dark - Bonus Room": "|Has Cannon Permit| and {medium_logic()}",
+        "Deep Dark 1 - Underground Lake": "|Has Cannon Permit| and {medium_logic()}"
       }
     },
     "Deep Dark 1 - Gateway Planet": {
@@ -2704,7 +2704,7 @@
       ],
       "requires": "",
       "entrance_requires": {
-        "Deep Dark 2 - Underground Lake": "|Can Wall Spin| and |Hard Logic|",
+        "Deep Dark 2 - Underground Lake": "|Can Wall Spin| and {hard_logic()}",
         "Deep Dark 2 - Lake w. Ice Flower": "|Has Ice Flower|",
         "Deep Dark 2 - Lake Cliffs Upper": ""
       },
@@ -2724,7 +2724,7 @@
       "connects_to": [
         "Deep Dark 2 - Watermelon Planet"
       ],
-      "requires": "|Jump Height 3| or |Has Wall Jump| or |Hard Logic|"
+      "requires": "|Jump Height 3| or |Has Wall Jump| or {hard_logic()}"
     },
     "Deep Dark 2 - Watermelon Planet": {
       "connects_to": [],
@@ -2836,7 +2836,7 @@
       "connects_to": [
         "Dreadnought 1 - Falling Rotators"
       ],
-      "requires": "|Has Ground Pound| or |Medium Logic|"
+      "requires": "|Has Ground Pound| or {medium_logic()}"
     },
     "Dreadnought 1 - Falling Rotators": {
       "connects_to": [
@@ -3019,7 +3019,7 @@
       "connects_to": [
         "Melty Molten 1 - Volcano Wall Top"
       ],
-      "requires": "|Has Long Jump| or |Medium Logic|"
+      "requires": "|Has Long Jump| or {medium_logic()}"
     },
     "Melty Molten 1 - Volcano Wall Top": {
       "connects_to": [
@@ -3027,7 +3027,7 @@
       ],
       "requires": "",
       "entrance_requires": {
-        "Melty Molten 1 - Volcano Side Wall": "|Has Air Spin| or (|Has Backflip| and |Hard Logic|)",
+        "Melty Molten 1 - Volcano Side Wall": "|Has Air Spin| or (|Has Backflip| and {hard_logic()})",
         "Melty Molten 1 - Volcano Front Wall": "|Has Ground Pound| and |Has Wall Jump|"
       }
     },
@@ -3085,9 +3085,9 @@
       "connects_to": [
         "Melty Molten 1 - Spire Top"
       ],
-      "requires": "|Has Back or Sideflip| or (|Has Air Spin| and |Medium Logic|) or |Hard Logic|",
+      "requires": "|Has Back or Sideflip| or (|Has Air Spin| and {medium_logic()}) or {hard_logic()}",
       "exit_requires": {
-        "Melty Molten 1 - Spire Top": "|Hard Logic|"
+        "Melty Molten 1 - Spire Top": "{hard_logic()}"
       }
     },
     "Melty Molten 1 - Spire Top": {
@@ -3139,7 +3139,7 @@
       "connects_to": [
         "Melty Molten 3 - Li'l Cinders"
       ],
-      "requires": "|Has Long Jump| or |Medium Logic| or |Has Air Spin|"
+      "requires": "|Has Long Jump| or {medium_logic()} or |Has Air Spin|"
     },
     "Melty Molten 3 - Volcano Side Wall": {
       "connects_to": [
@@ -3154,7 +3154,7 @@
       "requires": "",
       "entrance_requires": {
         "Melty Molten 3 - Volcano Front Wall": "|Has Ground Pound| and |Has Wall Jump|",
-        "Melty Molten 3 - Volcan Side Wall": "|Jump Height 2| or |Has Wall Jump| or |Hard Logic|"
+        "Melty Molten 3 - Volcan Side Wall": "|Jump Height 2| or |Has Wall Jump| or {hard_logic()}"
       }
     },
     "Melty Molten 3 - Rotating Platforms": {
@@ -3175,7 +3175,7 @@
     },
     "Melty Molten S - Lava Tide": {
       "connects_to": [],
-      "requires": "(|Has Ground Spin| and |Has Ground Pound|) or |Hard Logic|"
+      "requires": "(|Has Ground Spin| and |Has Ground Pound|) or {hard_logic()}"
     },
     "Melty Molten C - Volcano Planet": {
       "connects_to": [
@@ -3202,7 +3202,7 @@
       ],
       "requires": "",
       "entrance_requires": {
-        "Melty Molten C - Volcano Side Wall": "|Has Air Spin| or (|Has Backflip| and |Hard Logic|)",
+        "Melty Molten C - Volcano Side Wall": "|Has Air Spin| or (|Has Backflip| and {hard_logic()})",
         "Melty Molten C - Volcano Front Wall": "|Has Ground Pound| and |Has Wall Jump|"
       }
     },
@@ -3283,11 +3283,11 @@
       ],
       "requires": "",
       "entrance_requires": {
-        "Melty Molten P - Sinking Platforms": "|Jump Height 3| or |Has Wall Jump| or |Hard Logic|",
+        "Melty Molten P - Sinking Platforms": "|Jump Height 3| or |Has Wall Jump| or {hard_logic()}",
         "Melty Molten P - Wall Top": ""
       },
       "exit_requires": {
-        "Melty Molten P - Wall Top": "|Has Air Spin| or (|Has Backflip| and |Hard Logic|)"
+        "Melty Molten P - Wall Top": "|Has Air Spin| or (|Has Backflip| and {hard_logic()})"
       }
     },
     "Melty Molten P - Wall Top": {

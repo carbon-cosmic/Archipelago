@@ -481,7 +481,7 @@
   },
   {
     "name": "Honeyhive Cosmic Mario Race",
-    "requires": "|Has Long Jump| or |Medium Logic|",
+    "requires": "|Has Long Jump| or {medium_logic()}",
     "region": "Honeyhive C - Honey Path",
     "category": [
       "Terrace",
@@ -491,7 +491,7 @@
   },
   {
   "name": "The Honeyhive's Purple Coins",
-  "requires": "{needs_purple_coins(Honeyhive)} and |Has Ground Pound| and (|Jump Height 2| or |Medium Logic|)",
+  "requires": "{needs_purple_coins(Honeyhive)} and |Has Ground Pound| and (|Jump Height 2| or {medium_logic()})",
   "region": "Honeyhive P - Mountain Backside",
   "category": [
     "Terrace",
@@ -611,7 +611,7 @@
   },
   {
     "name": "Space Junk 2 - Space Rock 1-Up",
-    "requires": "(|Has Ground Spin| or (|Has Long Jump| and |Hard Logic|)) and (|Has Air Spin| or (|Has Long Jump| and (|Jump Height 3| or |Hard Logic|)))",
+    "requires": "(|Has Ground Spin| or (|Has Long Jump| and {hard_logic()})) and (|Has Air Spin| or (|Has Long Jump| and (|Jump Height 3| or {hard_logic()})))",
     "region": "Space Junk 2 - Bridge Airship",
     "category": [
       "Fountain",
@@ -1061,7 +1061,7 @@
   },
   {
     "name": "Beach Bowl - Waterfall Pool Bonus Room ? Coin",
-    "requires": "|Has Wall Jump| or ((|Has Triple Jump| or |Has Air Spin|) and (|Has Sideflip| or (|Has Backflip| and (|Hard Logic| or |Has Air Spin|))))",
+    "requires": "|Has Wall Jump| or ((|Has Triple Jump| or |Has Air Spin|) and (|Has Sideflip| or (|Has Backflip| and ({hard_logic()} or |Has Air Spin|))))",
     "region": "Beach Bowl - Ocean",
     "category": [
       "Kitchen",
@@ -1071,7 +1071,7 @@
   },
   {
     "name": "Beach Bowl - Stump 1-Up",
-    "requires": "|Has Backflip| or (|Has Triple Jump| and |Medium Logic|) or |Has Air Spin|",
+    "requires": "|Has Backflip| or (|Has Triple Jump| and {medium_logic()}) or |Has Air Spin|",
     "region": "Beach Bowl - Ocean",
     "category": [
       "Kitchen",
@@ -1081,7 +1081,7 @@
   },
   {
     "name": "Beach Bowl 1 - Top Area Notes ? Coin",
-    "requires": "|Jump Height 3| or |Medium Logic|",
+    "requires": "|Jump Height 3| or {medium_logic()}",
     "region": "Beach Bowl - Top Pond Ledge",
     "category": [
       "Kitchen",
@@ -1091,7 +1091,7 @@
   },
   {
     "name": "Beach Bowl 1 - Notes 1-Up",
-    "requires": "(|Jump Height 3| or |Medium Logic|) and (|Has Ground Pound| or (|Has Backflip| and |Has Air Spin| and |Medium Logic|) or (|Jump Height 6| and |Hard Logic|))",
+    "requires": "(|Jump Height 3| or {medium_logic()}) and (|Has Ground Pound| or (|Has Backflip| and |Has Air Spin| and {medium_logic()}) or (|Jump Height 6| and {hard_logic()}))",
     "region": "Beach Bowl Top Pond Ledge",
     "category": [
       "Kitchen",
@@ -1101,7 +1101,7 @@
   },
   {
     "name": "Passing the Swim Test",
-    "requires": "|Has Koopa Shell| and (|Has Ground Spin| or |Medium Logic|)",
+    "requires": "|Has Koopa Shell| and (|Has Ground Spin| or {medium_logic()})",
     "region": "Beach Bowl 2 - Underwater",
     "category": [
       "Kitchen",
@@ -1501,7 +1501,7 @@
   },
   {
     "name": "Airship Armada - Luma Shop",
-    "requires": "|Has Ground Spin| or |Hard Logic|",
+    "requires": "|Has Ground Spin| or {hard_logic()}",
     "region": "Airship Armada - Luma Airship",
     "category": [
       "Kitchen",
@@ -1521,7 +1521,7 @@
   },
   {
     "name": "Airship Armada - Boss Airship Caged 1-Up",
-    "requires": "|Has Koopa Shell| and (|Hard Logic| or |Has Sideflip| or |Has Triple Jump|)",
+    "requires": "|Has Koopa Shell| and ({hard_logic()} or |Has Sideflip| or |Has Triple Jump|)",
     "region": "Airship Armada - Boss Airship",
     "category": [
       "Kitchen",
@@ -2011,7 +2011,7 @@
   },
   {
     "name": "Hot and Cold Collide",
-    "requires": "|Has Ice Flower| and (|Has Ground Spin| or |Medium Logic|)",
+    "requires": "|Has Ice Flower| and (|Has Ground Spin| or {medium_logic()})",
     "region": "Freezeflame 3 - Sky Path",
     "category": [
       "Bedroom",
@@ -2061,7 +2061,7 @@
   },
   {
     "name": "Frosty Cosmic Mario Race",
-    "requires": "|Has Ground Spin| or |Hard Logic|",
+    "requires": "|Has Ground Spin| or {hard_logic()}",
     "region": "Freezeflame C - Sky Path",
     "category": [
       "Bedroom",
@@ -2311,7 +2311,7 @@
   },
   {
     "name": "Dusty Dune 2 - 1-Up On Top Of Thwomp",
-    "requires": "|Can Wall Spin| or |Narrow Jump 5| or (|Hard Logic| and |Has Tornado Soaring|)",
+    "requires": "|Can Wall Spin| or |Narrow Jump 5| or ({hard_logic()} and |Has Tornado Soaring|)",
     "region": "Dusty Dune 2 - Orange Side",
     "category": [
       "Bedroom",
@@ -2411,7 +2411,7 @@
   },
   {
   "name": "Purple Coins in the Desert",
-  "requires": "{needs_purple_coins(Dusty Dune)} and |Has Ground Pound| and |Has Tornado Soaring| and ((|Has Air Spin| and |Can Back or Sideflip|) or (|Has Triple Jump| and (|Hard Logic| or |Can Wall Spin|)))",
+  "requires": "{needs_purple_coins(Dusty Dune)} and |Has Ground Pound| and |Has Tornado Soaring| and ((|Has Air Spin| and |Can Back or Sideflip|) or (|Has Triple Jump| and ({hard_logic()} or |Can Wall Spin|)))",
   "region": "Dusty Dune P - Blue Side",
   "category": [
     "Bedroom",
@@ -2591,7 +2591,7 @@
   },
   {
     "name": "Star Bunnies on the Hunt",
-    "requires": "|Has Ground Pound| or |Hard Logic|",
+    "requires": "|Has Ground Pound| or {hard_logic()}",
     "region": "Gold Leaf 1 - Wooden Planet",
     "category": [
       "Engine",
@@ -2711,7 +2711,7 @@
   },
   {
     "name": "Cosmic Mario Forest Race",
-    "requires": "(|Has Long Jump| and (|Medium Logic| or|Jump Height 3|)) or |Hard Logic|",
+    "requires": "(|Has Long Jump| and ({medium_logic()} or|Jump Height 3|)) or {hard_logic()}",
     "region": "Gold Leaf C - Race",
     "category": [
       "Engine",
@@ -2771,7 +2771,7 @@
   },
   {
     "name": "Faster Than a Speeding Penguin",
-    "requires": "(|Has Koopa Shell| and (|Has Ground Spin| or |Medium Logic|)) or (|Has Ground Spin| and |Hard Logic|)",
+    "requires": "(|Has Koopa Shell| and (|Has Ground Spin| or {medium_logic()})) or (|Has Ground Spin| and {hard_logic()})",
     "region": "Sea Slide 2 - Ocean Ring",
     "category": [
       "Engine",
@@ -2831,7 +2831,7 @@
   },
   {
     "name": "Underwater Cosmic Mario Race",
-    "requires": "(|Has Koopa Shell| and (|Has Ground Spin| or |Hard Logic|)) or (|Has Ground Spin| and |Hard Logic|)",
+    "requires": "(|Has Koopa Shell| and (|Has Ground Spin| or {hard_logic()})) or (|Has Ground Spin| and {hard_logic()})",
     "region": "Sea Slide C - Ocean Ring",
     "category": [
       "Engine",
@@ -2881,7 +2881,7 @@
   },
   {
     "name": "Toy Time 1 - Wall Jump 1-Up",
-    "requires": "|Has Wall Jump| or |Jump Height 5| or |Hard Logic|",
+    "requires": "|Has Wall Jump| or |Jump Height 5| or {hard_logic()}",
     "region": "Toy Time 1 - Factory",
     "category": [
       "Engine",
@@ -2911,7 +2911,7 @@
   },
   {
     "name": "Toy Time 1 - Bonus Room ? Coin",
-    "requires": "(|Can Wall Spin| and |Medium Logic|) or |Has Spring|",
+    "requires": "(|Can Wall Spin| and {medium_logic()}) or |Has Spring|",
     "region": "Toy Time 1 - Bonus Room",
     "category": [
       "Engine",
@@ -2921,7 +2921,7 @@
   },
   {
     "name": "Toy Time 1 - Next to Secret Train 1-Up",
-    "requires": "|Has Spring| or (|Can Back or Sideflip| and |Medium Logic|) or |Jump Height 5| or |Can Wall Spin|",
+    "requires": "|Has Spring| or (|Can Back or Sideflip| and {medium_logic()}) or |Jump Height 5| or |Can Wall Spin|",
     "region": "Toy Time 1 - Conveyors Middle",
     "category": [
       "Engine",
@@ -3051,7 +3051,7 @@
   },
   {
   "name": "Luigi's Purple Coins",
-  "requires": "{needs_purple_coins(Toy Time)} and |Has Long Jump| and (|Has Air Spin| or |Hard Logic|)",
+  "requires": "{needs_purple_coins(Toy Time)} and |Has Long Jump| and (|Has Air Spin| or {hard_logic()})",
   "region": "Toy Time P - Luigi",
   "category": [
     "Engine",
@@ -3261,7 +3261,7 @@
   },
   {
     "name": "Deep Dark 2 - Pipe Near Pointed Rocks Notes 1-Up",
-    "requires": "|Has Wall Jump| or (|Hard Logic| and |Has Air Spin|)",
+    "requires": "|Has Wall Jump| or ({hard_logic()} and |Has Air Spin|)",
     "region": "Deep Dark - Bonus Room",
     "category": [
       "Garden",
@@ -3271,7 +3271,7 @@
   },
   {
     "name": "Deep Dark 2 - Pointed Rocks Pipe Top ? Coin",
-    "requires": "|Has Wall Jump| or (|Hard Logic| and |Has Air Spin|)",
+    "requires": "|Has Wall Jump| or ({hard_logic()} and |Has Air Spin|)",
     "region": "Deep Dark - Bonus Room",
     "category": [
       "Garden",
@@ -3281,7 +3281,7 @@
   },
   {
     "name": "Guppy and the Underground Lake",
-    "requires": "|Has Koopa Shell| or |Has Ground Spin| or |Medium Logic|",
+    "requires": "|Has Koopa Shell| or |Has Ground Spin| or {medium_logic()}",
     "region": "Deep Dark 3 - Underground Lake",
     "category": [
       "Garden",
@@ -3291,7 +3291,7 @@
   },
   {
     "name": "Ghost Ship Daredevil Run",
-    "requires": "|Has Koopa Shell| and (|Has Ground Spin| or |Medium Logic|)",
+    "requires": "|Has Koopa Shell| and (|Has Ground Spin| or {medium_logic()})",
     "region": "Deep Dark C - Cavern",
     "category": [
       "Garden",
@@ -3301,7 +3301,7 @@
   },
   {
   "name": "Plunder the Purple Coins",
-  "requires": "{needs_purple_coins(Deep Dark)} and |Can Wall Spin| and |Has Long Jump| and (|Jump Height 4| or |Medium Logic|)",
+  "requires": "{needs_purple_coins(Deep Dark)} and |Can Wall Spin| and |Has Long Jump| and (|Jump Height 4| or {medium_logic()})",
   "region": "Deep Dark P - Cavern Beach",
   "category": [
     "Garden",
@@ -3411,7 +3411,7 @@
   },
   {
     "name": "Dreadnought 3 - Pillar 1-Up",
-    "requires": "|Has Air Spin| or (|Has Sideflip| and |Medium Logic|) or (|Has Backflip| and |Hard Logic|) or |Has Triple Jump|",
+    "requires": "|Has Air Spin| or (|Has Sideflip| and {medium_logic()}) or (|Has Backflip| and {hard_logic()}) or |Has Triple Jump|",
     "region": "Dreadnought 3 - Pillars Plnaet",
     "category": [
       "Garden",
@@ -3541,7 +3541,7 @@
   },
   {
     "name": "Matter Splatter Left Start Pillar 1-Up",
-    "requires": "|Has Wall Jump| or |Narrow Jump 5| or (|Has Triple Jump| and |Medium Logic|)",
+    "requires": "|Has Wall Jump| or |Narrow Jump 5| or (|Has Triple Jump| and {medium_logic()})",
     "region": "Matter Splatter - Start",
     "category": [
       "Garden",
@@ -3721,7 +3721,7 @@
   },
   {
     "name": "Melty Molten 3 - 1-Up Above Brick Block",
-    "requires": "|Jump Height 3| or (|Jump Height 2| and |Hard Logic|)",
+    "requires": "|Jump Height 3| or (|Jump Height 2| and {hard_logic()})",
     "region": "Melty Molten 3 - Volcano Planet",
     "category": [
       "Garden",
@@ -3761,7 +3761,7 @@
   },
   {
   "name": "Red-Hot Purple Coins",
-  "requires": "{needs_purple_coins(Melty Molten)} and (|Has Wall Jump| or |Has Air Spin| or |Has Sideflip| or |Medium Logic|) and (|Jump Height 3| or (|Has Double Jump| and |Hard Logic|))",
+  "requires": "{needs_purple_coins(Melty Molten)} and (|Has Wall Jump| or |Has Air Spin| or |Has Sideflip| or {medium_logic()}) and (|Jump Height 3| or (|Has Double Jump| and {hard_logic()}))",
   "region": "Melty Molten P - Wall Top",
   "category": [
     "Garden",
@@ -5281,7 +5281,7 @@
   },
   {
     "name": "Honeyhive - Purple Coin in Air at Starting Area",
-    "requires": "|Jump Height 2| or |Medium Logic|",
+    "requires": "|Jump Height 2| or {medium_logic()}",
     "region": "Honeyhive P - Start",
     "category": [
       "Honeyhive Purple Coins",
@@ -5601,7 +5601,7 @@
   },
   {
     "name": "Honeyhive - Starting Slope Purple Coin #2",
-    "requires": "|Has Ground Pound| or (|Has Backflip| and |Has Air Spin|) or |Can Slope Jump| or (|Has Ground Spin| and |Hard Logic|)",
+    "requires": "|Has Ground Pound| or (|Has Backflip| and |Has Air Spin|) or |Can Slope Jump| or (|Has Ground Spin| and {hard_logic()})",
     "region": "Honeyhive P - Start",
     "category": [
       "Honeyhive Purple Coins",
@@ -5611,7 +5611,7 @@
   },
   {
     "name": "Honeyhive - Starting Slope Purple Coin #3",
-    "requires": "|Has Ground Pound| or |Can Slope Jump| or (|Has Ground Spin| and |Hard Logic|)",
+    "requires": "|Has Ground Pound| or |Can Slope Jump| or (|Has Ground Spin| and {hard_logic()})",
     "region": "Honeyhive P - ",
     "category": [
       "Honeyhive Purple Coins",
@@ -5621,7 +5621,7 @@
   },
   {
     "name": "Honeyhive - Purple Coin on Block Over Spring",
-    "requires": "|Has Ground Pound| or |Narrow Jump 5| or ((|Jump Height 6| or |Can Long Spin|) and |Medium Logic|)",
+    "requires": "|Has Ground Pound| or |Narrow Jump 5| or ((|Jump Height 6| or |Can Long Spin|) and {medium_logic()})",
     "region": "Honeyhive P - Pond Ledge",
     "category": [
       "Honeyhive Purple Coins",
@@ -6031,7 +6031,7 @@
   },
   {
     "name": "Honeyhive - Top Pond Wall Jump Boards Purple Coin #1",
-    "requires": "|Has Wall Jump| or (|Jump Height 3| and |Medium Logic|) or (|Jump Height 5| and |Has Air Spin|)",
+    "requires": "|Has Wall Jump| or (|Jump Height 3| and {medium_logic()}) or (|Jump Height 5| and |Has Air Spin|)",
     "region": "Honeyhive P - Top Pond",
     "category": [
       "Honeyhive Purple Coins",
@@ -6041,7 +6041,7 @@
   },
   {
     "name": "Honeyhive - Top Pond Wall Jump Boards Purple Coin #2",
-    "requires": "|Has Wall Jump| or (|Jump Height 3| and |Medium Logic|) or (|Jump Height 5| and |Has Air Spin|)",
+    "requires": "|Has Wall Jump| or (|Jump Height 3| and {medium_logic()}) or (|Jump Height 5| and |Has Air Spin|)",
     "region": "Honeyhive P - Top Pond",
     "category": [
       "Honeyhive Purple Coins",
@@ -8571,7 +8571,7 @@
   },
   {
     "name": "Beach Bowl - Purple Coin Under Waterfall",
-    "requires": "|Spring Crystals| or ((|Jump Height 6| or (|Has Sideflip| and |Has Air Spin|)) and |Medium Logic|)",
+    "requires": "|Spring Crystals| or ((|Jump Height 6| or (|Has Sideflip| and |Has Air Spin|)) and {medium_logic()})",
     "region": "Beach Bowl P - ",
     "category": [
       "Beach Bowl Purple Coins",
@@ -8971,7 +8971,7 @@
   },
   {
     "name": "Beach Bowl - Far Palm Tree Purple Coin",
-    "requires": "(|Spring Crystals| or (|Jump Height 5| and |Has Air Spin|) or (|Has Triple Jump| and |Medium Logic|)",
+    "requires": "(|Spring Crystals| or (|Jump Height 5| and |Has Air Spin|) or (|Has Triple Jump| and {medium_logic()})",
     "region": "Beach Bowl P - Ocean",
     "category": [
       "Beach Bowl Purple Coins",
@@ -12351,7 +12351,7 @@
   },
   {
     "name": "Freezeflame - Purple Coin Above Ice Flower",
-    "requires": "(|Has Ice Flower and (|Can Back or Sideflip| or (|Has Air Spin| and |Hard Logic|))) or (|Has Triple Jump| and |Hard Logic|)",
+    "requires": "(|Has Ice Flower and (|Can Back or Sideflip| or (|Has Air Spin| and {hard_logic()}))) or (|Has Triple Jump| and {hard_logic()})",
     "region": "Freezeflame P - Mountain Base",
     "category": [
       "Freezeflame Purple Coins",
@@ -12431,7 +12431,7 @@
   },
   {
     "name": "Freezeflame - Purple Coin High Above Rock Pillar",
-    "requires": "|Narrow Jump 5| and (|Can Air Spin| or (|Has Long Jump| and |Hard Logic|) or (|Has Ice Flower| and |Jump Height 2|))",
+    "requires": "|Narrow Jump 5| and (|Can Air Spin| or (|Has Long Jump| and {hard_logic()}) or (|Has Ice Flower| and |Jump Height 2|))",
     "region": "Freezeflame P - Mountain Base",
     "category": [
       "Freezeflame Purple Coins",
@@ -12441,7 +12441,7 @@
   },
   {
     "name": "Freezeflame - Purple Coin on Rock Pillar",
-    "requires": "|Can Air Spin| or (|Has Long Jump| and |Hard Logic|) or (|Has Ice Flower| and |Jump Height 2|)",
+    "requires": "|Can Air Spin| or (|Has Long Jump| and {hard_logic()}) or (|Has Ice Flower| and |Jump Height 2|)",
     "region": "Freezeflame P - Mountain Base",
     "category": [
       "Freezeflame Purple Coins",
@@ -12541,7 +12541,7 @@
   },
   {
     "name": "Freezeflame - Purple Coin Over Second Level Upper Bomp",
-    "requires": "|Narrow Jump 3| or (|Can Double Jump| and |Medium Logic|)",
+    "requires": "|Narrow Jump 3| or (|Can Double Jump| and {medium_logic()})",
     "region": "Freezeflame P - Second Level",
     "category": [
       "Freezeflame Purple Coins",
@@ -12561,7 +12561,7 @@
   },
   {
     "name": "Freezeflame -  Middle Left Purple Coin Over Seesaw",
-    "requires": "|Jump Height 2| or |Medium Logic|",
+    "requires": "|Jump Height 2| or {medium_logic()}",
     "region": "Freezeflame P - Second Level",
     "category": [
       "Freezeflame Purple Coins",
@@ -12581,7 +12581,7 @@
   },
   {
     "name": "Freezeflame - Middle Right Purple Coin Over Seesaw",
-    "requires": "|Jump Height 2| or |Medium Logic|",
+    "requires": "|Jump Height 2| or {medium_logic()}",
     "region": "Freezeflame P - Second Level",
     "category": [
       "Freezeflame Purple Coins",
@@ -13001,7 +13001,7 @@
   },
   {
     "name": "Freezeflame - Purple Coin by First Secret Layer Sling Star",
-    "requires": "|Has Fire Flower| or (|Has Backflip| and |Has Air Spin|) or (|Has Long Spin| and |Medium Logic|)",
+    "requires": "|Has Fire Flower| or (|Has Backflip| and |Has Air Spin|) or (|Has Long Spin| and {medium_logic()})",
     "region": "Freezeflame P - First Secret Layer",
     "category": [
       "Freezeflame Purple Coins",
@@ -14701,7 +14701,7 @@
   },
   {
     "name": "Gold Leaf - Vine Swing Purple Coin #1",
-    "requires": "|Has Ground Pound| or (|Jump Height 6| and |Medium Logic|)?",
+    "requires": "|Has Ground Pound| or (|Jump Height 6| and {medium_logic()})?",
     "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
@@ -14711,7 +14711,7 @@
   },
   {
     "name": "Gold Leaf - Vine Swing Purple Coin #2",
-    "requires": "|Has Ground Pound| or (|Jump Height 6| and |Medium Logic|)",
+    "requires": "|Has Ground Pound| or (|Jump Height 6| and {medium_logic()})",
     "region": "Gold Leaf P - Planks",
     "category": [
       "Gold Leaf Purple Coins",
@@ -14741,7 +14741,7 @@
   },
   {
     "name": "Gold Leaf - Tower Base Purple Coin Stack Coin #3",
-    "requires": "|Jump Height 3| or |Medium Logic| or |Has Wall Jump|",
+    "requires": "|Jump Height 3| or {medium_logic()} or |Has Wall Jump|",
     "region": "Gold Leaf P - Tower Bottom",
     "category": [
       "Gold Leaf Purple Coins",
@@ -14831,7 +14831,7 @@
   },
   {
     "name": "Gold Leaf - Tower Base Step Purple Coin #1",
-    "requires": "|Jump Height 2| or |Medium Logic|",
+    "requires": "|Jump Height 2| or {medium_logic()}",
     "region": "Gold Leaf P - Tower Bottom",
     "category": [
       "Gold Leaf Purple Coins",
@@ -14841,7 +14841,7 @@
   },
   {
     "name": "Gold Leaf - Tower Base Step Purple Coin #2",
-    "requires": "|Jump Height 2| or |Medium Logic|",
+    "requires": "|Jump Height 2| or {medium_logic()}",
     "region": "Gold Leaf P - Tower Bottom",
     "category": [
       "Gold Leaf Purple Coins",
@@ -14851,7 +14851,7 @@
   },
   {
     "name": "Gold Leaf - Tower Base Step Purple Coin #3",
-    "requires": "|Jump Height 2| or |Medium Logic|",
+    "requires": "|Jump Height 2| or {medium_logic()}",
     "region": "Gold Leaf P - Tower Bottom",
     "category": [
       "Gold Leaf Purple Coins",
@@ -14861,7 +14861,7 @@
   },
   {
     "name": "Gold Leaf - Tower Arrow Platform Purple Coin #1",
-    "requires": "|Jump Height 3| or (|Medium Logic| and |Jump Height 2|)",
+    "requires": "|Jump Height 3| or ({medium_logic()} and |Jump Height 2|)",
     "region": "Gold Leaf P - Tower Bottom",
     "category": [
       "Gold Leaf Purple Coins",
@@ -14871,7 +14871,7 @@
   },
   {
     "name": "Gold Leaf - Tower Arrow Platform Purple Coin #2",
-    "requires": "|Jump Height 3| or (|Medium Logic| and |Jump Height 2|",
+    "requires": "|Jump Height 3| or ({medium_logic()} and |Jump Height 2|",
     "region": "Gold Leaf P - Tower Bottom",
     "category": [
       "Gold Leaf Purple Coins",
@@ -14881,7 +14881,7 @@
   },
   {
     "name": "Gold Leaf - Tower Arrow Platform Purple Coin #3",
-    "requires": "|Jump Height 3| or (|Medium Logic| and |Jump Height 2|",
+    "requires": "|Jump Height 3| or ({medium_logic()} and |Jump Height 2|",
     "region": "Gold Leaf P - Tower Bottom",
     "category": [
       "Gold Leaf Purple Coins",
@@ -15411,7 +15411,7 @@
   },
   {
     "name": "Sea Slide - Outer Purple Coin Under Start Banner",
-    "requires": "|Bee Crystals| or (|Jump Height 5| and |Medium Logic|) or (|Can Back or Sideflip| and |Hard Logic|)",
+    "requires": "|Bee Crystals| or (|Jump Height 5| and {medium_logic()}) or (|Can Back or Sideflip| and {hard_logic()})",
     "region": "Sea Slide P - Ocean Ring",
     "category": [
       "Sea Purple Coins",
@@ -15421,7 +15421,7 @@
   },
   {
     "name": "Sea Slide - Middle Purple Coin Under Start Banner",
-    "requires": "|Bee Crystals| or (||Jump Height 5| and |Has Air Spin| and |Medium Logic|)",
+    "requires": "|Bee Crystals| or (||Jump Height 5| and |Has Air Spin| and {medium_logic()})",
     "region": "Sea Slide P - Ocean Ring",
     "category": [
       "Sea Purple Coins",
@@ -15431,7 +15431,7 @@
   },
   {
     "name": "Sea Slide - Inner Purple Coin Under Start Banner",
-    "requires": "|Bee Crytals| or (|Has Backflip| and |Has Air Spin| and |Hard Logic|)",
+    "requires": "|Bee Crytals| or (|Has Backflip| and |Has Air Spin| and {hard_logic()})",
     "region": "Sea Slide P - Ocean Ring",
     "category": [
       "Sea Purple Coins",
@@ -15581,7 +15581,7 @@
   },
   {
     "name": "Sea Slide - Purple Coin in Air Behind Tower",
-    "requires": "|Bee Crystals| or (|Can Wall Spin| and |Medium Logic| and |Can Back or Sideflip|)",
+    "requires": "|Bee Crystals| or (|Can Wall Spin| and {medium_logic()} and |Can Back or Sideflip|)",
     "region": "Sea Slide P - ",
     "category": [
       "Sea Purple Coins",
@@ -17811,7 +17811,7 @@
   },
   {
     "name": "Deep Dark - Purple Coin in Air by Start",
-    "requires": "|Jump Height 3| or |Has Wall Jump| or (|Jump Height 2| and |Medium Logic|)",
+    "requires": "|Jump Height 3| or |Has Wall Jump| or (|Jump Height 2| and {medium_logic()})",
     "region": "Deep Dark P - Cavern Beach",
     "category": [
       "Deep Dark Purple Coins",
@@ -17951,7 +17951,7 @@
   },
   {
     "name": "Deep Dark - Purple Coin Above Second Ledge Grass",
-    "requires": "|Jump Height 4| or |Can Back or Sideflip| or |Has Long Jump| or (|Has Air Spin| and |Medium Logic|)",
+    "requires": "|Jump Height 4| or |Can Back or Sideflip| or |Has Long Jump| or (|Has Air Spin| and {medium_logic()})",
     "region": "Deep Dark P - Second Ledge",
     "category": [
       "Deep Dark Purple Coins",
@@ -18621,7 +18621,7 @@
   },
   {
     "name": "Deep Dark - Purple Coin Above Top Ship Platform",
-    "requires": "|Jump Height 4| or (|Has Air Spin| and |Medium Logic|)",
+    "requires": "|Jump Height 4| or (|Has Air Spin| and {medium_logic()})",
     "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
@@ -19941,7 +19941,7 @@
   },
   {
     "name": "Melty Molten - Purple Coin Over Start Lava Pool",
-    "requires": "|Medium Logic| or |Has Long Jump|",
+    "requires": "{medium_logic()} or |Has Long Jump|",
     "region": "Melty Molten P - Lava Pools",
     "category": [
       "Melty Purple Coins",
@@ -19951,7 +19951,7 @@
   },
   {
     "name": "Melty Molten - Left Purple Coin Among Lava Geysers #1",
-    "requires": "|Medium Logic| or |Has Long Jump|",
+    "requires": "{medium_logic()} or |Has Long Jump|",
     "region": "Melty Molten P - Lava Pools",
     "category": [
       "Melty Purple Coins",
@@ -19961,7 +19961,7 @@
   },
   {
     "name": "Melty Molten - Left Purple Coin Among Lava Geysers #2",
-    "requires": "|Medium Logic| or |Has Long Jump|",
+    "requires": "{medium_logic()} or |Has Long Jump|",
     "region": "Melty Molten P - Lava Pools",
     "category": [
       "Melty Purple Coins",
@@ -20181,7 +20181,7 @@
   },
   {
     "name": "Melty Molten - Purple Coin Above Green Sinking Platform",
-    "requires": "|Jump Height 3| or (|Has Double Jump| and |Hard Logic|)",
+    "requires": "|Jump Height 3| or (|Has Double Jump| and {hard_logic()})",
     "region": "Melty Molten P - ",
     "category": [
       "Melty Purple Coins",
@@ -20251,7 +20251,7 @@
   },
   {
     "name": "Melty Molten - Purple Coin Above Steam Vents",
-    "requires": "|Has Wall Jump| or |Has Air Spin| or |Has Sideflip| or |Medium Logic|",
+    "requires": "|Has Wall Jump| or |Has Air Spin| or |Has Sideflip| or {medium_logic()}",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
       "Melty Purple Coins",
@@ -20421,7 +20421,7 @@
   },
   {
     "name": "Melty Molten - Steam Vent Wall Lower Purple Coin",
-    "requires": "|Jump Height 2| or |Has Wall Jump| or |Hard Logic|",
+    "requires": "|Jump Height 2| or |Has Wall Jump| or {hard_logic()}",
     "region": "Melty Molten P -Sinking Platforms",
     "category": [
       "Melty Purple Coins",
@@ -20781,7 +20781,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin Second Closest to Tower #1",
-    "requires": "|Has Red Star| or (|Medium Logic| and (|Can Air Spin| or |Can Long Jump|))",
+    "requires": "|Has Red Star| or ({medium_logic()} and (|Can Air Spin| or |Can Long Jump|))",
     "region": "Gateway P - Start",
     "category": [
       "Gateway Purple Coins",
@@ -20791,7 +20791,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin Second Closest to Tower #2",
-    "requires": "|Has Red Star| or (|Medium Logic| and (|Can Air Spin| or |Can Long Jump|))",
+    "requires": "|Has Red Star| or ({medium_logic()} and (|Can Air Spin| or |Can Long Jump|))",
     "region": "Gateway P - Start",
     "category": [
       "Gateway Purple Coins",
@@ -20801,7 +20801,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin Third Closest to Tower #1",
-    "requires": "(|Can Long Spin| and |Medium Logic|) or |Has Red Star|",
+    "requires": "(|Can Long Spin| and {medium_logic()}) or |Has Red Star|",
     "region": "Gateway P - Start",
     "category": [
       "Gateway Purple Coins",
@@ -20811,7 +20811,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin Third Closest to Tower #2",
-    "requires": "(|Can Long Spin| and |Medium Logic|) or |Has Red Star|",
+    "requires": "(|Can Long Spin| and {medium_logic()}) or |Has Red Star|",
     "region": "Gateway P - Start",
     "category": [
       "Gateway Purple Coins",
@@ -20821,7 +20821,7 @@
   },
   {
     "name": "Gateway - Bubbled Purple Coin Fourth Closest Behind Tower",
-    "requires": "|Has Red Star| or (|Has Long Jump| and |Hard Logic|)",
+    "requires": "|Has Red Star| or (|Has Long Jump| and {hard_logic()})",
     "region": "Gateway P - Start",
     "category": [
       "Gateway Purple Coins",
