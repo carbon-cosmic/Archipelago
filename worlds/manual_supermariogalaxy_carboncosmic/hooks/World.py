@@ -14,7 +14,7 @@ from ..Data import game_table, item_table, location_table, region_table
 
 # These helper methods allow you to determine if an option has been set, or what its value is, for any player in the multiworld
 from ..Helpers import is_option_enabled, get_option_value, format_state_prog_items_key, ProgItemsCat, remove_specific_item
-
+from math import ceil, floor
 # calling logging.info("message") anywhere below in this file will output the message to both console and log file
 import logging
 
@@ -35,13 +35,22 @@ import logging
 # Use this function to change the valid filler items to be created to replace item links or starting items.
 # Default value is the `filler_item_name` from game.json
 def hook_get_filler_item_name(world: World, multiworld: MultiWorld, player: int) -> str | bool:
-    return False
+    # let's just use anything that's a possible filler in the pool as a possible filler item name
+    possible_filler_names = [
+        i['name'] for i in world.item_name_to_item.values()
+        if i.get('category', None) == ["Filler"]
+    ]
+
+    # pick one of the fillers at random and send it back
+    return world.random.choice(possible_filler_names)
 
 def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> None:
     """
     This is the earliest hook called during generation, before anything else is done.
     Use it to check or modify incompatible options, or to set up variables for later use.
     """
+    if world.options.comet_randomization.value == 2:
+        world.options.prankster_type_toggle.value = True
     pass
 
 # Called before regions and locations are created. Not clear why you'd want this, but it's here. Victory location is included, but Victory event is not placed yet.
@@ -51,8 +60,16 @@ def before_create_regions(world: World, multiworld: MultiWorld, player: int):
 # Called after regions and locations are created, in case you want to see or modify that information. Victory location is included.
 def after_create_regions(world: World, multiworld: MultiWorld, player: int):
     # Use this hook to remove locations from the world
-    locationNamesToRemove: list[str] = [] # List of location names
-
+    locationNamesToRemove: list[str] = []  # List of location names
+    # Removing the duplicated goal location
+    goal_number = world.options.goal
+    goal_location_names = {
+        0: "The Fate of the Universe",
+        1: "The Star Festival",
+        2: "The Comet Observatory Refueled"
+    }
+    if goal_number != 2:
+        locationNamesToRemove.append(goal_location_names[goal_number])
     # Add your code here to calculate which locations to remove
 
     for region in multiworld.regions:
@@ -70,6 +87,62 @@ def after_create_regions(world: World, multiworld: MultiWorld, player: int):
 #       will create 5 items that are the "useful trap" class
 # {"Item Name": {ItemClassification.useful: 5}} <- You can also use the classification directly
 def before_create_items_all(item_config: dict[str, int|dict], world: World, multiworld: MultiWorld, player: int) -> dict[str, int|dict]:
+    star_hunt_count = 0
+    if world.options.goal == 2:
+        star_hunt_count = world.options.star_hunt_star_count
+    # Finds the greatest of the Star Count options, then sets that many stars to be progressive. The rest are set to useful. -7 for the Grand Stars
+    progressive_star_count = max(
+        [world.options.galaxy_generator_star_count, world.options.grandmaster_star_count, star_hunt_count]) - 7
+    if progressive_star_count >= 7:
+        item_config.update({"Power Star": {"progression_skip_balancing": progressive_star_count,
+                                           "useful": 115 - progressive_star_count}})
+    else:
+        item_config.update({"Power Star": {"progression_skip_balancing": 7, "useful": 108}})
+
+    if world.options.purple_coinsanity:
+        purple_coin_stars = ["Good Egg", "Honeyhive", "Space Junk", "Battlerock", "Beach Bowl", "Ghostly",
+                             "Gusty Garden", "Freezeflame", "Dusty Dune", "Gold Leaf", "Sea Slide", "Toy Time",
+                             "Deep Dark", "Dreadnought", "Melty Molten"]
+        bundle_amounts = {
+            1: " Purple Coin",
+            5: " Purple Coin Bundle - 5",
+            10: " Purple Coin Bundle - 10",
+            20: " Purple Coin Bundle - 20",
+            100: " Purple Coin Bundle - 100"
+        }
+        purple_coin_count = world.options.purple_coin_count
+        purple_coin_bundle_amount = world.options.purple_coin_bundles
+        progression_purple_bundle_count = ceil(purple_coin_count / purple_coin_bundle_amount)
+        useful_purple_count = 100 - purple_coin_count
+        useful_purple_bundle_count = floor(useful_purple_count / purple_coin_bundle_amount)
+        for coin_type in purple_coin_stars:
+            for bundle in bundle_amounts.keys():
+                item_config.update({str(coin_type + bundle_amounts[bundle]): 0})
+            if coin_type == "Gusty Garden" or coin_type == "Toy Time" or coin_type == "Ghostly":
+                if purple_coin_bundle_amount == 20:
+                    item_config.update({f"{coin_type} Purple Coin Bundle - 10": {
+                        "useful": 1
+                    }})
+                elif purple_coin_bundle_amount == 100:
+                    item_config.update({f"{coin_type} Purple Coin Bundle - 10": {
+                        "useful": 1
+                    }})
+                    item_config.update({f"{coin_type} Purple Coin Bundle - 20": {
+                        "useful": 2
+                    }})
+                coin_type = coin_type + bundle_amounts[purple_coin_bundle_amount]
+                item_config.update({coin_type: {
+                    "progression_skip_balancing": progression_purple_bundle_count,
+                    "useful": floor((useful_purple_count + 50) / purple_coin_bundle_amount)
+                }})
+            else:
+                coin_type = coin_type + bundle_amounts[purple_coin_bundle_amount]
+                item_config.update({coin_type: {
+                    "progression_skip_balancing": progression_purple_bundle_count,
+                    "useful": useful_purple_bundle_count
+                    }})
+
+
     return item_config
 
 # The item pool before starting items are processed, in case you want to see the raw item pool at that stage
@@ -109,6 +182,33 @@ def before_create_items_filler(item_pool: list, world: World, multiworld: MultiW
     #
     # Because multiple copies of an item can exist, you need to add an item name
     # to the list multiple times if you want to remove multiple copies of it.
+    movement_items_to_remove = []
+    movement_randomization_value = world.options.movement_randomization.value
+    progressive_movement_value = world.options.progressive_movement.value
+    if movement_randomization_value == 0:
+        movement_items_to_remove = ["Backflip", "Sideflip", "Long Jump", "Wall Jump", "Ground Pound", "Spin",
+                                    "Progressive Spin", "Progressive Spin", "Triple Jump", "Progressive Triple Jump",
+                                    "Progressive Triple Jump"]
+    elif movement_randomization_value == 1:
+        movement_items_to_remove = ["Spin", "Progressive Spin"]
+        if not progressive_movement_value:
+            movement_items_to_remove.append("Progressive Spin")
+    if not progressive_movement_value and movement_randomization_value != 0:
+        movement_items_to_remove.append("Progressive Triple Jump")
+        movement_items_to_remove.append("Progressive Triple Jump")
+        if movement_randomization_value == 2:
+            movement_items_to_remove.append("Progressive Spin")
+            movement_items_to_remove.append("Progressive Spin")
+    elif progressive_movement_value == True and movement_randomization_value != 0:
+        movement_items_to_remove.append("Triple Jump")
+        if movement_randomization_value == 2:
+            movement_items_to_remove.append("Spin")
+
+    for item in movement_items_to_remove:
+        itemNamesToRemove.append(item)
+
+    if world.options.comet_randomization.value != 1:
+        itemNamesToRemove.append("All Prankster Comets")
 
     for itemName in itemNamesToRemove:
         item = next(i for i in item_pool if i.name == itemName)

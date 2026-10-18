@@ -3414,7 +3414,7 @@
       "connects_to": [
         "Galaxy Reactor - Spotlights"
       ],
-      "requires": "{OptionCount(@Total Stars, Galaxy_Generator_Star_Count)}"
+      "requires": "{OptionCount(@Total Stars, galaxy_reactor_star_count)}"
     },
     "Galaxy Reactor - Spotlights": {
       "connects_to": [
@@ -3478,7 +3478,7 @@
       "connects_to": [
         "Grand Finale - Festival"
       ],
-      "requires": "{OptionCount(@Total Stars, Grand_Finale_Star_Count)}"
+      "requires": "{OptionCount(@Total Stars, grand_finale_star_count)}"
     },
     "Grand Finale - Festival": {
       "connects_to": [],

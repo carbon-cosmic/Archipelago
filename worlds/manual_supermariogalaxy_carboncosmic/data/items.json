@@ -1454,5 +1454,12 @@
       "Prankster Types"
     ],
     "progression": true
+  },
+  {
+    "name": "All Prankster Comets",
+    "count": 1,
+    "category": [
+      "Prankster Comets"
+    ]
   }
 ]
