@@ -38,7 +38,7 @@
     "connects_to": [
       "Gateway 1 - Goomba Planets"
     ],
-    "requires": "Can Ground Spin"
+    "requires": "|Has Ground Spin|"
   },
   "Gateway 1 - Goomba Planets": {
     "connects_to": [
@@ -74,11 +74,11 @@
     "connects_to": [
       "Good Egg Galaxy",
       "Honeyhive Galaxy",
-      "Loopdeloop Galaxy",
+      "Loopdeeloop Galaxy",
       "Switcheroo Galaxy",
       "Bowser Jr.'s Robot Reactor"
     ],
-    "requires": "|Grand Star: Terrace Access|"
+    "requires": "|Grand Star (Terrace Access)|"
   },
   "Good Egg Galaxy": {
     "connects_to": [
@@ -201,9 +201,7 @@
     "connects_to": [
       "Good Egg C - Boulder Planet"
     ],
-    "requires": [
-      "{can_access_comet(0, Good Egg)}"
-    ]
+    "requires": "{can_access_comet(0, Good Egg)}"
   },
   "Good Egg C - Boulder Planet": {
     "connects_to": [
@@ -240,12 +238,12 @@
   },
   "Good Egg P - Pear Planet": {
     "connects_to": [
-      "Good Egg P - Red Planet",
+      "Good Egg P - Boulder Planet",
       "Good Egg P - Egg Planet"
     ],
     "requires": "{can_access_comet(4, Good Egg)}"
   },
-  "Good Egg P - Red Planet": {
+  "Good Egg P - Boulder Planet": {
     "connects_to": [
       "Good Egg P - Egg Planet"
     ],
@@ -260,7 +258,7 @@
       "Honeyhive 1 - Start",
       "Honeyhive 2 - Start",
       "Honeyhive 3 - Start",
-      "Honeyhive C - Start",
+      "Honeyhive C - Race Start",
       "Honeyhive P - Start"
     ]
   },
@@ -574,7 +572,8 @@
   "Honeyhive P - Back Path Start": {
     "connects_to": [
       "Honeyhive P - Back Path",
-      "Honeyhive P - Right Ledge"
+      "Honeyhive P - Right Ledge",
+      "Honeyhive P - Back Path Slope"
     ],
     "requires": "",
     "exit_requires": {
@@ -588,6 +587,10 @@
       "Honeyhive - Back Path 1-Up",
       "Honeyhive P - Back Path Start"
     ],
+    "requires": ""
+  },
+  "Honeyhive - Right Ledge Bonus Room": {
+    "connects_to": [],
     "requires": ""
   },
   "Honeyhive - Back Path 1-Up": {
@@ -694,7 +697,7 @@
   },
   "Space Junk 2 - Magikoopa Airship": {
     "connects_to": [
-      "Space Junk - 2 Boss Airships"
+      "Space Junk 2 - Boss Airships"
     ],
     "requires": "|Has Ground Spin| or (|Has Long Jump| and |Has Ground Pound| and {hard_logic()})"
   },
@@ -1031,6 +1034,10 @@
     "connects_to": [],
     "requires": "|Has Koopa Shell|"
   },
+  "Beach Bowl - Waterfall Bonus Room": {
+    "connects_to": [],
+    "requires": ""
+  },
   "Bubble Breeze Galaxy": {
     "connects_to": [
       "Bubble Breeze - Start"
@@ -1044,7 +1051,7 @@
   },
   "Bubble Breeze - Start Swamp": {
     "connects_to": [
-      "Bubble Breeze End Swamp"
+      "Bubble Breeze - End Swamp"
     ],
     "requires": "|Has Bubble|"
   },
@@ -1090,7 +1097,7 @@
     "connects_to": [
       "Ghostly 1 - Luigi Room"
     ],
-    "requires": "|Has Pull Stars| or (|Has Long Spin| and {hard_logic()})"
+    "requires": "|Has Pull Stars| or (|Can Long Spin| and {hard_logic()})"
   },
   "Ghostly 1 - Luigi Room": {
     "connects_to": [],
@@ -1194,7 +1201,7 @@
     "connects_to": [
       "Buoy Base - Second Tower Level"
     ],
-    "requires": "(|Has Back or Sideflip| and |Has Air Spin| and {medium_logic()}) or |Has Wall Jump|"
+    "requires": "(|Can Back or Sideflip| and |Has Air Spin| and {medium_logic()}) or |Has Wall Jump|"
   },
   "Buoy Base - Second Tower Level": {
     "connects_to": [
@@ -1282,9 +1289,7 @@
       "Honeyclimb Galaxy",
       "Bowser's Dark Matter Plant"
     ],
-    "requires": [
-      "|Grand Star (Bedroom Access)|"
-    ]
+    "requires": "|Grand Star (Bedroom Access)|"
   },
   "Gusty Garden Galaxy": {
     "connects_to": [
@@ -1303,7 +1308,7 @@
   },
   "Gusty Garden 1 - Second Planet": {
     "connects_to": [
-      "Gusty Garden 1 - Bean Start"
+      "Gusty Garden 1 - Beans Start"
     ],
     "requires": "|Can Use Floaty Fluff|"
   },
@@ -1422,6 +1427,10 @@
     ],
     "requires": "{can_access_comet(4, Gusty Garden)}"
   },
+  "Gusty Garden - Puzzle Cube 1-Up": {
+    "connects_to": "",
+    "requires": ""
+  },
   "Freezeflame Galaxy": {
     "connects_to": [
       "Freezeflame 1 - Ice Ring",
@@ -1447,8 +1456,8 @@
     "requires": "|Has Ground Spin| or (|Has Long Jump| and {hard_logic()})",
     "exit_requires": {
       "Freezeflame 1 - Second Level": "|Has Ice|",
-      "Freezeflame 1 - Sling Star Ledge": "|Has Wall Jump| or |Has Long Spin| or (|Has Air Spin| and {medium_logic()})",
-      "Freezeflame S - First Secret Layer": "|Has Ice| and (|Has Triple Jump| or (|Has Back or Sideflip| and |Has Air Spin| and {medium_logic()}))",
+      "Freezeflame 1 - Sling Star Ledge": "|Has Wall Jump| or |Can Long Spin| or (|Has Air Spin| and {medium_logic()})",
+      "Freezeflame S - First Secret Layer": "|Has Ice| and (|Has Triple Jump| or (|Can Back or Sideflip| and |Has Air Spin| and {medium_logic()}))",
       "Freezeflame - Mountain Base Collectables": ""
     }
   },
@@ -1515,7 +1524,7 @@
     "connects_to": [
       "Freezeflame 2 - Core End"
     ],
-    "requires": "|Has Fire| or (|Has Long Spin| and {medium_logic()}) or (|Has Air Spin| and {hard_logic()})"
+    "requires": "|Has Fire| or (|Can Long Spin| and {medium_logic()}) or (|Has Air Spin| and {hard_logic()})"
   },
   "Freezeflame 2 - Core End": {
     "connects_to": [],
@@ -1557,8 +1566,8 @@
     "requires": "{can_access_comet(4, Freezeflame)}",
     "exit_requires": {
       "Freezeflame P - Second Level": "|Has Ice|",
-      "Freezeflame P - Sling Star Ledge": "|Has Wall Jump| or |Has Long Spin| or (|Has Air Spin| and {medium_logic()})",
-      "Freezeflame P - First Secret Layer": "|Has Ice| and (|Has Triple Jump| or (|Has Back or Sideflip| and |Has Air Spin| and {medium_logic()}))",
+      "Freezeflame P - Sling Star Ledge": "|Has Wall Jump| or |Can Long Spin| or (|Has Air Spin| and {medium_logic()})",
+      "Freezeflame P - First Secret Layer": "|Has Ice| and (|Has Triple Jump| or (|Can Back or Sideflip| and |Has Air Spin| and {medium_logic()}))",
       "Freezeflame - Mountain Base Collectables": ""
     }
   },
@@ -1909,6 +1918,10 @@
     "connects_to": [],
     "requires": "|Has Air Spin|"
   },
+  "Dusty Dune - Orange Side 1-Up": {
+    "connects_to": [],
+    "requires": ""
+  },
   "Honeyclimb Galaxy": {
     "connects_to": [
       "Honeyclimb - Start"
@@ -1944,31 +1957,31 @@
   },
   "Dark Matter Plant - Start": {
     "connects_to": [
-      "Dark Matter Planet - Pole"
+      "Dark Matter Plant - Pole"
     ],
     "requires": ""
   },
   "Dark Matter Plant - Pole": {
     "connects_to": [
-      "Dark Matter Planet - Red Platforms"
+      "Dark Matter Plant - Red Platforms"
     ],
     "requires": ""
   },
   "Dark Matter Plant - Red Platforms": {
     "connects_to": [
-      "Dark Matter Planet - 2D Gravity Wheel"
+      "Dark Matter Plant - 2D Gravity Wheel"
     ],
     "requires": ""
   },
   "Dark Matter Plant - 2D Gravity Wheel": {
     "connects_to": [
-      "Dark Matter Planet - Bowser Steps"
+      "Dark Matter Plant - Bowser Steps"
     ],
     "requires": ""
   },
   "Dark Matter Plant - Bowser Steps": {
     "connects_to": [
-      "Dark Matter Planet - Bowser"
+      "Dark Matter Plant - Bowser"
     ],
     "requires": ""
   },
@@ -2013,7 +2026,7 @@
       "Gold Leaf 1 - Start",
       "Gold Leaf 2 - Start",
       "Gold Leaf 3 - Start",
-      "Gold Leaf C - Start",
+      "Gold Leaf C - Race",
       "Gold Leaf P - Start"
     ]
   },
@@ -2033,6 +2046,14 @@
       "Gold Leaf 1 - Off the Cliff": "|Bee Crystals|",
       "Gold Leaf 1 - Wooden Planet": "|Gold Leaf 1 - Crate Pull Star Chip| and |Gold Leaf 1 - Spring Pull Star Chip| and |Gold Leaf 1 - Piranha Plants Pull Star Chip| and |Gold Leaf 1 - Stumps Pull Star Chip| and |Has Pull Stars|"
     }
+  },
+  "Gold Leaf 1 - Left Ledge": {
+    "connects_to": [],
+    "requires": ""
+  },
+  "Gold Leaf 1 - Fountain Ledge": {
+    "connects_to": [],
+    "requires": ""
   },
   "Gold Leaf 1 - Pond Ledge": {
     "connects_to": [
@@ -2143,6 +2164,12 @@
     ],
     "requires": ""
   },
+  "Gold Leaf 3 - Top Area": {
+    "connects_to": [
+      "Gold Leaf - Bonus Room"
+    ],
+    "requires": ""
+  },
   "Gold Leaf 3 - Bottom Platforms": {
     "connects_to": [
       "Gold Leaf 3 - Tower Climb"
@@ -2246,7 +2273,7 @@
   },
   "Sea Slide C - Ocean Ring": {
     "connects_to": [],
-    "requires": "{can_access_comets(2, Sea Slide)}"
+    "requires": "{can_access_comet(2, Sea Slide)}"
   },
   "Sea Slide P - Ocean Ring": {
     "connects_to": [
@@ -2276,7 +2303,7 @@
   },
   "Sea Slide P - Egg": {
     "connects_to": [],
-    "requires": "|Bee Crystals| OR (|Narrow Jump 5| and {hard_logic()}))"
+    "requires": "|Bee Crystals| OR (|Narrow Jump 5| and {hard_logic()})"
   },
   "Sea Slide S - Satellite": {
     "connects_to": [],
@@ -2367,13 +2394,14 @@
   },
   "Toy Time 1 - Bowser Snout": {
     "connects_to": [
-      "Toy Time 1 - Bowser Top"
+      "Toy Time 1 - Bowser Top",
+      "Toy Time 1 - Bowser Left Arm"
     ],
     "requires": ""
   },
   "Toy Time 1 - Bowser Top": {
     "connects_to": [],
-    "requires": "|Spring Crystals| or ({medium_logic()} and |Jump Height 4| and |Can Wall Spin) or (|Can Wall Spin| and {hard_logic()})"
+    "requires": "|Spring Crystals| or ({medium_logic()} and |Jump Height 4| and |Can Wall Spin|) or (|Can Wall Spin| and {hard_logic()})"
   },
   "Toy Time 2 - Train": {
     "connects_to": [
@@ -2573,9 +2601,7 @@
       "Matter Splatter Galaxy",
       "Melty Molten Galaxy"
     ],
-    "requires": [
-      "|Grand Star (Garden Access)|"
-    ]
+    "requires": "|Grand Star (Garden Access)|"
   },
   "Deep Dark Galaxy": {
     "connects_to": [
@@ -2592,7 +2618,7 @@
       "Deep Dark - Starshroom 1-Up",
       "Deep Dark 1 - Octoguy Planet",
       "Deep Dark 1 - Gateway Planet",
-      "Deep Dark 1 - Lake Cliffs",
+      "Deep Dark - Bonus Room",
       "Deep Dark 1 - Underground Lake"
     ],
     "requires": "",
@@ -2772,7 +2798,7 @@
   },
   "Deep Dark P - Second Ledge": {
     "connects_to": [
-      "Deep Dark P - Third Ledge"
+      "Deep Dark P - Third Ledges"
     ],
     "requires": "|Jump Height 2|"
   },
@@ -2865,7 +2891,7 @@
   },
   "Dreadnought 2 - Cannons": {
     "connects_to": [],
-    "requires": "|Has Spin|"
+    "requires": "|Has Ground Spin|"
   },
   "Dreadnought 3 - UFO": {
     "connects_to": [
@@ -2894,7 +2920,7 @@
   },
   "Dreadnought 3 - Laser Platform": {
     "connects_to": [
-      "Dreadnought 3 - Tomaniac UFO"
+      "Dreadnought 3 - Topmaniac UFO"
     ],
     "requires": "|Has Pull Stars|"
   },
@@ -2928,7 +2954,7 @@
   },
   "Dreadnought C - Laser Platform": {
     "connects_to": [
-      "Dreadnought C - Tomaniac UFO"
+      "Dreadnought C - Topmaniac UFO"
     ],
     "requires": "|Has Pull Stars|"
   },
@@ -3082,7 +3108,7 @@
     "connects_to": [
       "Melty Molten 1 - Spire Top"
     ],
-    "requires": "|Has Back or Sideflip| or (|Has Air Spin| and {medium_logic()}) or {hard_logic()}",
+    "requires": "|Can Back or Sideflip| or (|Has Air Spin| and {medium_logic()}) or {hard_logic()}",
     "exit_requires": {
       "Melty Molten 1 - Spire Top": "{hard_logic()}"
     }
@@ -3140,7 +3166,7 @@
   },
   "Melty Molten 3 - Volcano Side Wall": {
     "connects_to": [
-      "Melty Molten 1 - Li'l Cinders "
+      "Melty Molten 3 - Li'l Cinders"
     ],
     "requires": ""
   },
@@ -3151,7 +3177,7 @@
     "requires": "",
     "entrance_requires": {
       "Melty Molten 3 - Volcano Front Wall": "|Has Ground Pound| and |Has Wall Jump|",
-      "Melty Molten 3 - Volcan Side Wall": "|Jump Height 2| or |Has Wall Jump| or {hard_logic()}"
+      "Melty Molten 3 - Volcano Side Wall": "|Jump Height 2| or |Has Wall Jump| or {hard_logic()}"
     }
   },
   "Melty Molten 3 - Rotating Platforms": {
@@ -3289,7 +3315,7 @@
   },
   "Melty Molten P - Wall Top": {
     "connects_to": [
-      "Melty Molten P - Volcano Outisde",
+      "Melty Molten P - Volcano Outside",
       "Melty Molten P - Side Wall"
     ],
     "requires": ""
@@ -3336,31 +3362,31 @@
     "requires": ""
   },
   "Rolling Gizmo - Start": {
-    "connects-to": [
+    "connects_to": [
       "Rolling Gizmo - Coin Circle"
     ],
     "requires": ""
   },
   "Rolling Gizmo - Coin Circle": {
-    "connects-to": [
+    "connects_to": [
       "Rolling Gizmo - Ramps"
     ],
     "requires": "|Has Star Ball|"
   },
   "Rolling Gizmo - Ramps": {
-    "connects-to": [
+    "connects_to": [
       "Rolling Gizmo - Gears"
     ],
     "requires": ""
   },
   "Rolling Gizmo - Gears": {
-    "connects-to": [
+    "connects_to": [
       "Rolling Gizmo - Final"
     ],
     "requires": ""
   },
   "Rolling Gizmo - Final": {
-    "connects-to": [],
+    "connects_to": [],
     "requires": ""
   },
   "Loopdeeswoop Galaxy": {

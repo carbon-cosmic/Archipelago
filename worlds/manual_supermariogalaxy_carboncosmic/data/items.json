@@ -238,6 +238,14 @@
     "progression": true
   },
   {
+    "count": 2,
+    "name": "Progressive Spin",
+    "category": [
+      "Moves"
+    ],
+    "progression": true
+  },
+  {
     "count": 1,
     "name": "Pull Stars",
     "category": [
@@ -272,6 +280,14 @@
   {
     "count": 1,
     "name": "Triple Jump",
+    "category": [
+      "Moves"
+    ],
+    "progression": true
+  },
+  {
+    "count": 2,
+    "name": "Progressive Triple Jump",
     "category": [
       "Moves"
     ],
@@ -1448,7 +1464,7 @@
   },
   {
     "count": 1,
-    "name": "Fast-Foe Comets",
+    "name": "Fast Foe Comets",
     "category": [
       "Prankster Comets",
       "Prankster Types"

@@ -532,7 +532,7 @@
   {
     "name": "Painting the Planet Yellow",
     "requires": "",
-    "region": "Flipswitch - Flipswitches",
+    "region": "Switcheroo - Flipswitches",
     "category": [
       "Terrace",
       "Power Stars"
@@ -712,7 +712,7 @@
   {
     "name": "Rolling Green - Isolated 1-Up",
     "requires": "",
-    "region": "Rolling Green Galaxy - Main Planet",
+    "region": "Rolling Green - Main Planet",
     "category": [
       "Fountain",
       "1-Ups"
@@ -1060,9 +1060,9 @@
     "sort-key": "row-05-001"
   },
   {
-    "name": "Beach Bowl - Waterfall Pool Bonus Room ? Coin",
+    "name": "Beach Bowl - Waterfall Bonus Room ? Coin",
     "requires": "|Has Wall Jump| or ((|Has Triple Jump| or |Has Air Spin|) and (|Has Sideflip| or (|Has Backflip| and ({hard_logic()} or |Has Air Spin|))))",
-    "region": "Beach Bowl - Ocean",
+    "region": "Beach Bowl - Waterfall Bonus Room",
     "category": [
       "Kitchen",
       "? Coins"
@@ -1072,7 +1072,7 @@
   {
     "name": "Beach Bowl - Stump 1-Up",
     "requires": "|Has Backflip| or (|Has Triple Jump| and {medium_logic()}) or |Has Air Spin|",
-    "region": "Beach Bowl - Ocean",
+    "region": "Beach Bowl 1 - Ocean",
     "category": [
       "Kitchen",
       "1-Ups"
@@ -1082,7 +1082,7 @@
   {
     "name": "Beach Bowl 1 - Top Area Notes ? Coin",
     "requires": "|Jump Height 3| or {medium_logic()}",
-    "region": "Beach Bowl - Top Pond Ledge",
+    "region": "Beach Bowl 1 - Top Pond Ledge",
     "category": [
       "Kitchen",
       "? Coins"
@@ -1092,7 +1092,7 @@
   {
     "name": "Beach Bowl 1 - Notes 1-Up",
     "requires": "(|Jump Height 3| or {medium_logic()}) and (|Has Ground Pound| or (|Has Backflip| and |Has Air Spin| and {medium_logic()}) or (|Jump Height 6| and {hard_logic()}))",
-    "region": "Beach Bowl Top Pond Ledge",
+    "region": "Beach Bowl 1 - Top Pond Ledge",
     "category": [
       "Kitchen",
       "1-Ups"
@@ -1362,7 +1362,7 @@
   {
     "name": "Ghostly 3 - Luma Shop",
     "requires": "",
-    "region": "Ghostly - Bouldergeist",
+    "region": "Ghostly 3 - Bouldergeist",
     "category": [
       "Kitchen",
       "Luma Shops"
@@ -1472,7 +1472,7 @@
   {
     "name": "The Secret of Buoy Base",
     "requires": "",
-    "region": "Buoy Base S - Underside",
+    "region": "Buoy Base G - Underside",
     "category": [
       "Kitchen",
       "Power Stars"
@@ -1802,7 +1802,7 @@
   {
     "name": "Gusty Garden 3 - Chain ? Coin #4",
     "requires": "",
-    "region": "Gusty Garden - Vine Planet",
+    "region": "Gusty Garden 3 - Vine Planet",
     "category": [
       "Bedroom",
       "? Coins"
@@ -1930,7 +1930,7 @@
     "sort-key": "row-06-037"
   },
   {
-    "name": "Freezeflame 1 - Second Layer ? Block 1-Up",
+    "name": "Freezeflame 1 - Second Level ? Block 1-Up",
     "requires": "|Has Air Spin|",
     "region": "Freezeflame - Second Layer 1-Up",
     "category": [
@@ -1942,7 +1942,7 @@
   {
     "name": "Freezeflame 1 - Secret Path Start 1-Up",
     "requires": "((|Has Ice| or |Has Wall Jump|) and |Jump Height 3|) or |Jump Height 5|",
-    "region": "Freezeflame 1 - Second Layer",
+    "region": "Freezeflame 1 - Second Level",
     "category": [
       "Bedroom",
       "1-Ups"
@@ -2152,7 +2152,7 @@
   {
     "name": "Dusty Dune 1 - Secret 2D Thwomp ? Coin",
     "requires": "",
-    "region": "Dusty Dune 1 - Secret 2D Thowmps Top",
+    "region": "Dusty Dune 1 - Secret 2D Thwomps Top",
     "category": [
       "Bedroom",
       "? Coins"
@@ -2372,7 +2372,7 @@
   {
     "name": "Dusty Dune 3 - Pokey Planet 1-Up",
     "requires": "",
-    "region": "Dusty Dune 3 - Pokey Planet",
+    "region": "Dusty Dune 3 - Pokey Planets",
     "category": [
       "Bedroom",
       "1-Ups"
@@ -2751,7 +2751,7 @@
   },
   {
     "name": "Going after Guppy",
-    "requires": "|Has Koopa Shell| or ?",
+    "requires": "|Has Koopa Shell| or (|Has Ground Spin| and {medium_logic()})",
     "region": "Sea Slide 1 - Ocean Ring",
     "category": [
       "Engine",
@@ -3242,7 +3242,7 @@
   {
     "name": "Deep Dark 2 - Sling Stars Platform ? Coin",
     "requires": "",
-    "region": "Deep Dark 2 - Lake Cliffs",
+    "region": "Deep Dark 2 - Lake Cliffs Lower",
     "category": [
       "Garden",
       "? Coins"
@@ -3292,7 +3292,7 @@
   {
     "name": "Ghost Ship Daredevil Run",
     "requires": "|Has Koopa Shell| and (|Has Ground Spin| or {medium_logic()})",
-    "region": "Deep Dark C - Cavern",
+    "region": "Deep Dark C - Cavern Ship",
     "category": [
       "Garden",
       "Power Stars"
@@ -3352,7 +3352,7 @@
   {
     "name": "Dreadnought 1 - 1-Up In Cage Below Wall Jumps",
     "requires": "|Has Bob-ombs|",
-    "region": "Dreadnought 1 - Rising Wall Jumps|",
+    "region": "Dreadnought 1 - Rising Wall Jumps",
     "category": [
       "Garden",
       "1-Ups"
@@ -3412,7 +3412,7 @@
   {
     "name": "Dreadnought 3 - Pillar 1-Up",
     "requires": "|Has Air Spin| or (|Has Sideflip| and {medium_logic()}) or (|Has Backflip| and {hard_logic()}) or |Has Triple Jump|",
-    "region": "Dreadnought 3 - Pillars Plnaet",
+    "region": "Dreadnought 3 - Pillars Planet",
     "category": [
       "Garden",
       "1-Ups"
@@ -5612,7 +5612,7 @@
   {
     "name": "Honeyhive - Starting Slope Purple Coin #3",
     "requires": "|Has Ground Pound| or |Can Slope Jump| or (|Has Ground Spin| and {hard_logic()})",
-    "region": "Honeyhive P - ",
+    "region": "Honeyhive P - Start",
     "category": [
       "Honeyhive Purple Coins",
       "Purple Coin Locations"
@@ -5642,7 +5642,7 @@
   {
     "name": "Honeyhive - Pond Fence Purple Coin #2",
     "requires": "",
-    "region": "Honeyhive P - ",
+    "region": "Honeyhive P - Pond Ledge",
     "category": [
       "Honeyhive Purple Coins",
       "Purple Coin Locations"
@@ -5852,7 +5852,7 @@
   {
     "name": "Honeyhive - Purple Coin on Top of Wall Jumps #2",
     "requires": "",
-    "region": "Honeyhive P -Top Pond ",
+    "region": "Honeyhive P - Top Pond",
     "category": [
       "Honeyhive Purple Coins",
       "Purple Coin Locations"
@@ -8572,7 +8572,7 @@
   {
     "name": "Beach Bowl - Purple Coin Under Waterfall",
     "requires": "|Spring Crystals| or ((|Jump Height 6| or (|Has Sideflip| and |Has Air Spin|)) and {medium_logic()})",
-    "region": "Beach Bowl P - ",
+    "region": "Beach Bowl P - Ocean",
     "category": [
       "Beach Bowl Purple Coins",
       "Purple Coin Locations"
@@ -9152,7 +9152,7 @@
   {
     "name": "Beach Bowl - Peak Palm Tree Purple Coin #2",
     "requires": "",
-    "region": "Beach Bowl P - ",
+    "region": "Beach Bowl P - Top Area Palm Tree",
     "category": [
       "Beach Bowl Purple Coins",
       "Purple Coin Locations"
@@ -12742,7 +12742,7 @@
   {
     "name": "Freezeflame - Second Level Sling Star Purple Coin #1",
     "requires": "",
-    "region": "Freezeflame P - ",
+    "region": "Freezeflame P - Second Level",
     "category": [
       "Freezeflame Purple Coins",
       "Purple Coin Locations"
@@ -12752,7 +12752,7 @@
   {
     "name": "Freezeflame - Second Level Sling Star Purple Coin #2",
     "requires": "",
-    "region": "Freezeflame P - ",
+    "region": "Freezeflame P - Second Level",
     "category": [
       "Freezeflame Purple Coins",
       "Purple Coin Locations"
@@ -12762,7 +12762,7 @@
   {
     "name": "Freezeflame - Second Level Sling Star Purple Coin #3",
     "requires": "",
-    "region": "Freezeflame P - ",
+    "region": "Freezeflame P - Second Level",
     "category": [
       "Freezeflame Purple Coins",
       "Purple Coin Locations"
@@ -12980,9 +12980,9 @@
     "sort-key": "row-10-1404"
   },
   {
-    "name": "Freezeflame - Purple Coin before First Secret Layer Jump",
+    "name": "Freezeflame - Purple Coin on First Secret Layer",
     "requires": "",
-    "region": "Freezeflame P - ",
+    "region": "Freezeflame P - First Secret Layer",
     "category": [
       "Freezeflame Purple Coins",
       "Purple Coin Locations"
@@ -12991,7 +12991,7 @@
   },
   {
     "name": "Freezeflame - Purple Coin Behind First Secret Layer Snowman",
-    "requires": "|Has Fire| or (|Has Backflip| and |Has Air Spin|) or |Has Long Spin|",
+    "requires": "|Has Fire| or (|Has Backflip| and |Has Air Spin|) or |Can Long Spin|",
     "region": "Freezeflame P - First Secret Layer",
     "category": [
       "Freezeflame Purple Coins",
@@ -13001,7 +13001,7 @@
   },
   {
     "name": "Freezeflame - Purple Coin by First Secret Layer Sling Star",
-    "requires": "|Has Fire| or (|Has Backflip| and |Has Air Spin|) or (|Has Long Spin| and {medium_logic()})",
+    "requires": "|Has Fire| or (|Has Backflip| and |Has Air Spin|) or (|Can Long Spin| and {medium_logic()})",
     "region": "Freezeflame P - First Secret Layer",
     "category": [
       "Freezeflame Purple Coins",
@@ -13122,7 +13122,7 @@
   {
     "name": "Freezeflame - Mountaintop Purple Coin #2",
     "requires": "",
-    "region": "Freezeflame P - ",
+    "region": "Freezeflame P - Mountaintop",
     "category": [
       "Freezeflame Purple Coins",
       "Purple Coin Locations"
@@ -13132,7 +13132,7 @@
   {
     "name": "Freezeflame - Mountaintop Purple Coin #3",
     "requires": "",
-    "region": "Freezeflame P - ",
+    "region": "Freezeflame P - Mountaintop",
     "category": [
       "Freezeflame Purple Coins",
       "Purple Coin Locations"
@@ -13602,7 +13602,7 @@
   {
     "name": "Dusty Dune - Purple Coin in Air After Moving Platform #1",
     "requires": "",
-    "region": "Dusty Dune P - Back and Side Tornado Coins",
+    "region": "Dusty Dune P - Back or Side Tornado Coins",
     "category": [
       "Dusty Dune Purple Coins",
       "Purple Coin Locations"
@@ -13612,7 +13612,7 @@
   {
     "name": "Dusty Dune - Purple Coin in Air After Moving Platform #2",
     "requires": "",
-    "region": "Dusty Dune P - Back and Side Tornado Coins",
+    "region": "Dusty Dune P - Back or Side Tornado Coins",
     "category": [
       "Dusty Dune Purple Coins",
       "Purple Coin Locations"
@@ -13622,7 +13622,7 @@
   {
     "name": "Dusty Dune - Purple Coin in Air After Moving Platform #3",
     "requires": "|",
-    "region": "Dusty Dune P - Back and Side Tornado Coins",
+    "region": "Dusty Dune P - Back or Side Tornado Coins",
     "category": [
       "Dusty Dune Purple Coins",
       "Purple Coin Locations"
@@ -13812,7 +13812,7 @@
   {
     "name": "Dusty Dune - Purple Coin in Air on Blue Side #1",
     "requires": "",
-    "region": "Dusty Dune P - Tornado Coins",
+    "region": "Dusty Dune P - Tornado Only Coins",
     "category": [
       "Dusty Dune Purple Coins",
       "Purple Coin Locations"
@@ -13822,7 +13822,7 @@
   {
     "name": "Dusty Dune - Purple Coin in Air on Blue Side #2",
     "requires": "",
-    "region": "Dusty Dune P - Tornado Coins",
+    "region": "Dusty Dune P - Tornado Only Coins",
     "category": [
       "Dusty Dune Purple Coins",
       "Purple Coin Locations"
@@ -13832,7 +13832,7 @@
   {
     "name": "Dusty Dune - Purple Coin in Air on Blue Side #3",
     "requires": "",
-    "region": "Dusty Dune P - Tornado Coins",
+    "region": "Dusty Dune P - Tornado Only Coins",
     "category": [
       "Dusty Dune Purple Coins",
       "Purple Coin Locations"
@@ -13842,7 +13842,7 @@
   {
     "name": "Dusty Dune - Purple Coin in Air on Blue Side #4",
     "requires": "",
-    "region": "Dusty Dune P - Tornado Coins",
+    "region": "Dusty Dune P - Tornado Only Coins",
     "category": [
       "Dusty Dune Purple Coins",
       "Purple Coin Locations"
@@ -13852,7 +13852,7 @@
   {
     "name": "Dusty Dune - Purple Coin in Air on Blue Side #5",
     "requires": "",
-    "region": "Dusty Dune P - Tornado Coins",
+    "region": "Dusty Dune P - Tornado Only Coins",
     "category": [
       "Dusty Dune Purple Coins",
       "Purple Coin Locations"
@@ -13862,7 +13862,7 @@
   {
     "name": "Dusty Dune - Purple Coin in Air on Blue Side #6",
     "requires": "",
-    "region": "Dusty Dune P - Tornado Coins",
+    "region": "Dusty Dune P - Tornado Only Coins",
     "category": [
       "Dusty Dune Purple Coins",
       "Purple Coin Locations"
@@ -13872,7 +13872,7 @@
   {
     "name": "Dusty Dune - Purple Coin in Air on Blue Side #7",
     "requires": "",
-    "region": "Dusty Dune P - Tornado Coins",
+    "region": "Dusty Dune P - Tornado Only Coins",
     "category": [
       "Dusty Dune Purple Coins",
       "Purple Coin Locations"
@@ -13882,7 +13882,7 @@
   {
     "name": "Dusty Dune - Purple Coin in Air on Blue Side #8",
     "requires": "",
-    "region": "Dusty Dune P - Tornado Coins",
+    "region": "Dusty Dune P - Tornado Only Coins",
     "category": [
       "Dusty Dune Purple Coins",
       "Purple Coin Locations"
@@ -13892,7 +13892,7 @@
   {
     "name": "Dusty Dune - Purple Coin in Air on Blue Side #9",
     "requires": "",
-    "region": "Dusty Dune P - Tornado Coins",
+    "region": "Dusty Dune P - Tornado Only Coins",
     "category": [
       "Dusty Dune Purple Coins",
       "Purple Coin Locations"
@@ -15431,7 +15431,7 @@
   },
   {
     "name": "Sea Slide - Inner Purple Coin Under Start Banner",
-    "requires": "|Bee Crytals| or (|Has Backflip| and |Has Air Spin| and {hard_logic()})",
+    "requires": "|Bee Crystals| or (|Has Backflip| and |Has Air Spin| and {hard_logic()})",
     "region": "Sea Slide P - Ocean Ring",
     "category": [
       "Sea Purple Coins",
@@ -15582,7 +15582,7 @@
   {
     "name": "Sea Slide - Purple Coin in Air Behind Tower",
     "requires": "|Bee Crystals| or (|Can Wall Spin| and {medium_logic()} and |Can Back or Sideflip|)",
-    "region": "Sea Slide P - ",
+    "region": "Sea Slide P - Ocean Ring",
     "category": [
       "Sea Purple Coins",
       "Purple Coin Locations"
@@ -17902,7 +17902,7 @@
   {
     "name": "Deep Dark - Purple Coin Above Left Highest Ledge",
     "requires": "|Narrow Jump 5| or (|Has Double Jump| and |Has Air Spin|) or (|Jump Height 2| and |Has Wall Jump|)",
-    "region": "Deep Dark P - ",
+    "region": "Deep Dark P - Third Ledges",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17962,7 +17962,7 @@
   {
     "name": "Deep Dark - Purple Coin on Surface Near Walls #1",
     "requires": "",
-    "region": "Deep Dark P - Around Ship",
+    "region": "Deep Dark P - Around the Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17972,7 +17972,7 @@
   {
     "name": "Deep Dark - Purple Coin on Surface Near Walls #2",
     "requires": "",
-    "region": "Deep Dark P - Around Ship",
+    "region": "Deep Dark P - Around the Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17982,7 +17982,7 @@
   {
     "name": "Deep Dark - Purple Coin on Surface Near Walls #3",
     "requires": "",
-    "region": "Deep Dark P - Around Ship",
+    "region": "Deep Dark P - Around the Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -17992,7 +17992,7 @@
   {
     "name": "Deep Dark - Purple Coin on Surface Near Walls #4",
     "requires": "",
-    "region": "Deep Dark P - Around Ship",
+    "region": "Deep Dark P - Around the Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18002,7 +18002,7 @@
   {
     "name": "Deep Dark - Purple Coin on Surface Near Walls #5",
     "requires": "",
-    "region": "Deep Dark P - Around Ship",
+    "region": "Deep Dark P - Around the Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18012,7 +18012,7 @@
   {
     "name": "Deep Dark - Purple Coin on Surface Near Walls #6",
     "requires": "",
-    "region": "Deep Dark P - Around Ship",
+    "region": "Deep Dark P - Around the Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18022,7 +18022,7 @@
   {
     "name": "Deep Dark - Purple Coin on Surface Behind Ship #1",
     "requires": "",
-    "region": "Deep Dark P - Around Ship",
+    "region": "Deep Dark P - Around the Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18032,7 +18032,7 @@
   {
     "name": "Deep Dark - Purple Coin on Surface Behind Ship #2",
     "requires": "",
-    "region": "Deep Dark P - Around Ship",
+    "region": "Deep Dark P - Around the Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18042,7 +18042,7 @@
   {
     "name": "Deep Dark - Purple Coin on Surface Behind Ship #3",
     "requires": "",
-    "region": "Deep Dark P - Around Ship",
+    "region": "Deep Dark P - Around the Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18052,7 +18052,7 @@
   {
     "name": "Deep Dark - Purple Coin on Surface Behind Ship #4",
     "requires": "",
-    "region": "Deep Dark P - Around Ship",
+    "region": "Deep Dark P - Around the Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18062,7 +18062,7 @@
   {
     "name": "Deep Dark - Purple Coin on Surface Behind Ship #5",
     "requires": "",
-    "region": "Deep Dark P - Around Ship",
+    "region": "Deep Dark P - Around the Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18072,7 +18072,7 @@
   {
     "name": "Deep Dark - Purple Coin in Air Left of Ship #1",
     "requires": "|Has Air Spin| or |Has Wall Jump|",
-    "region": "Deep Dark P - ",
+    "region": "Deep Dark P - Around the Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18082,7 +18082,7 @@
   {
     "name": "Deep Dark - Purple Coin in Air Left of Ship #2",
     "requires": "|Has Air Spin| or |Has Wall Jump|",
-    "region": "Deep Dark P - ",
+    "region": "Deep Dark P - Around the Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18092,7 +18092,7 @@
   {
     "name": "Deep Dark - Purple Coin in Air Left of Ship #3",
     "requires": "|Has Air Spin| or |Has Wall Jump|",
-    "region": "Deep Dark P - ",
+    "region": "Deep Dark P - Around the Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18102,7 +18102,7 @@
   {
     "name": "Deep Dark - Underwater Purple Coin #1",
     "requires": "",
-    "region": "Deep Dark P - Around Ship",
+    "region": "Deep Dark P - Around the Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18112,7 +18112,7 @@
   {
     "name": "Deep Dark - Underwater Purple Coin #2",
     "requires": "",
-    "region": "Deep Dark P - Around Ship",
+    "region": "Deep Dark P - Around the Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18122,7 +18122,7 @@
   {
     "name": "Deep Dark - Underwater Purple Coin #3",
     "requires": "",
-    "region": "Deep Dark P - Around Ship",
+    "region": "Deep Dark P - Around the Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18132,7 +18132,7 @@
   {
     "name": "Deep Dark - Underwater Purple Coin #4",
     "requires": "",
-    "region": "Deep Dark P - Around Ship",
+    "region": "Deep Dark P - Around the Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18142,7 +18142,7 @@
   {
     "name": "Deep Dark - Underwater Purple Coin #5",
     "requires": "",
-    "region": "Deep Dark P - Around Ship",
+    "region": "Deep Dark P - Around the Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18152,7 +18152,7 @@
   {
     "name": "Deep Dark - Underwater Purple Coin #6",
     "requires": "",
-    "region": "Deep Dark P - Around Ship",
+    "region": "Deep Dark P - Around the Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18162,7 +18162,7 @@
   {
     "name": "Deep Dark - Underwater Purple Coin #7",
     "requires": "",
-    "region": "Deep Dark P - Around Ship",
+    "region": "Deep Dark P - Around the Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18172,7 +18172,7 @@
   {
     "name": "Deep Dark - Underwater Purple Coin #8",
     "requires": "",
-    "region": "Deep Dark P - Around Ship",
+    "region": "Deep Dark P - Around the Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18182,7 +18182,7 @@
   {
     "name": "Deep Dark - Underwater Purple Coin #9",
     "requires": "",
-    "region": "Deep Dark P - Around Ship",
+    "region": "Deep Dark P - Around the Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18192,7 +18192,7 @@
   {
     "name": "Deep Dark - Underwater Purple Coin #10",
     "requires": "",
-    "region": "Deep Dark P - Around Ship",
+    "region": "Deep Dark P - Around the Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18202,7 +18202,7 @@
   {
     "name": "Deep Dark - Underwater Purple Coin #11",
     "requires": "",
-    "region": "Deep Dark P - Around Ship",
+    "region": "Deep Dark P - Around the Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -18212,7 +18212,7 @@
   {
     "name": "Deep Dark - Underwater Purple Coin #12",
     "requires": "",
-    "region": "Deep Dark P - Around Ship",
+    "region": "Deep Dark P - Around the Ship",
     "category": [
       "Deep Dark Purple Coins",
       "Purple Coin Locations"
@@ -19682,7 +19682,7 @@
   {
     "name": "Melty Molten - Lava Pools Purple Coin #3",
     "requires": "",
-    "region": "Melty Molten P - ",
+    "region": "Melty Molten P - Lava Pools",
     "category": [
       "Melty Purple Coins",
       "Purple Coin Locations"
@@ -20182,7 +20182,7 @@
   {
     "name": "Melty Molten - Purple Coin Above Green Sinking Platform",
     "requires": "|Jump Height 3| or (|Has Double Jump| and {hard_logic()})",
-    "region": "Melty Molten P - ",
+    "region": "Melty Molten P - Sinking Platforms",
     "category": [
       "Melty Purple Coins",
       "Purple Coin Locations"
@@ -20422,7 +20422,7 @@
   {
     "name": "Melty Molten - Steam Vent Wall Lower Purple Coin",
     "requires": "|Jump Height 2| or |Has Wall Jump| or {hard_logic()}",
-    "region": "Melty Molten P -Sinking Platforms",
+    "region": "Melty Molten P - Sinking Platforms",
     "category": [
       "Melty Purple Coins",
       "Purple Coin Locations"
@@ -20432,7 +20432,7 @@
   {
     "name": "Melty Molten - Steam Vent Wall Upper Purple Coin #1",
     "requires": "",
-    "region": "Melty Molten P - V",
+    "region": "Melty Molten P - Side Wall",
     "category": [
       "Melty Purple Coins",
       "Purple Coin Locations"

@@ -1,11 +1,11 @@
 [
   {
     "name": "Has Ground Spin",
-    "requires": "{OptAll(|Spin| and |Progressive Spin|)} or {YamlCompare(Movement_Randomization == 1)}"
+    "requires": "{OptAll(|Spin| and |Progressive Spin|)} or {YamlCompare(movement_randomization == 1)}"
   },
   {
     "name": "Has Air Spin",
-    "requires": "{OptAll(|Spin| and |Progressive Spin:2|)} or ({OptOne(|Progressive Spin|)} and {YamlCompare(Movement_Randomization == 1)})"
+    "requires": "{OptAll(|Spin| and |Progressive Spin:2|)} or ({OptOne(|Progressive Spin|)} and {YamlCompare(movement_randomization == 1)})"
   },
   {
     "name": "Can Back or Sideflip",
@@ -196,14 +196,6 @@
     "requires": "|Can Back or Sideflip| and |Has Air Spin|"
   },
   {
-    "name": "Medium Logic",
-    "requires": "{YamlCompare(Logic_Difficulty >= 1)}"
-  },
-  {
-    "name": "Hard Logic",
-    "requires": "{YamlCompare(Logic_Difficulty == 1)}"
-  },
-  {
     "name": "Can Break Crates",
     "requires": "|Has Ground Spin| or |Has Ground Pound|"
   },
@@ -213,11 +205,11 @@
   },
   {
     "name": "Can Enter Galaxy Reactor",
-    "requires": "{OptionCount(@Power and Grand Stars, Galaxy_Reactor_Star_Count)}"
+    "requires": "{OptionCount(@Power and Grand Stars, galaxy_reactor_star_count)}"
   },
   {
     "name": "Can Enter Grand Finale Galaxy",
-    "requires": "{OptionCount(@Power and Grand Stars, Grand_Finale_Star_Count)}"
+    "requires": "{OptionCount(@Power and Grand Stars, grand_finale_star_count)}"
   },
   {
     "name": "Freezeflame P - Can Get Pillar Coin",
@@ -260,7 +252,7 @@
   {
     "name": "Sea Slide 3 - Can Reach Starshroom Silver",
     "requires": "|Has Pull Stars|",
-    "region": "Sea Slide 3 - Starshroom"
+    "region": "Sea Slide 3 - Red Starshroom"
   },
   {
     "name": "Sea Slide 3 - Can Reach Tree Silver",

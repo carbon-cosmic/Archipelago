@@ -92,7 +92,7 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
         star_hunt_count = world.options.star_hunt_star_count
     # Finds the greatest of the Star Count options, then sets that many stars to be progressive. The rest are set to useful. -7 for the Grand Stars
     progressive_star_count = max(
-        [world.options.galaxy_generator_star_count, world.options.grandmaster_star_count, star_hunt_count]) - 7
+        [world.options.galaxy_reactor_star_count, world.options.grand_finale_star_count, star_hunt_count]) - 7
     if progressive_star_count >= 7:
         item_config.update({"Power Star": {"progression_skip_balancing": progressive_star_count,
                                            "useful": 115 - progressive_star_count}})
@@ -150,7 +150,7 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
     new_pool = []
 
     # Movement Randomization OFF → give all Moves
-    if not world.options.Movement_Randomization:
+    if not world.options.movement_randomization:
         for item in item_pool:
             if "Moves" in world.item_name_to_item[item.name].get("category", []):
                 multiworld.push_precollected(item)
@@ -163,7 +163,7 @@ def before_create_items_starting(item_pool: list, world: World, multiworld: Mult
     new_pool = []
 
     # Mechanic Randomization OFF → give all Mechanics
-    if not world.options.Mechanic_Randomization:
+    if not world.options.mechanic_randomization:
         for item in item_pool:
             if "Mechanics" in world.item_name_to_item[item.name].get("category", []):
                 multiworld.push_precollected(item)
