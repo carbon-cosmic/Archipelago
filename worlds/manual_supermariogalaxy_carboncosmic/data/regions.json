@@ -2741,7 +2741,11 @@
       "Deep Dark - Bonus Room",
       "Deep Dark 2 - Lake Cliffs Lower"
     ],
-    "requires": ""
+    "requires": "",
+    "entrance_requires": {
+      "Deep Dark 2 - Beach w. Cannon": "|Has Cannon Permit| and {medium_logic()}",
+      "Deep Dark 2 - Lake Cliffs Lower": ""
+    }
   },
   "Deep Dark 2 - Cheep Cheep Planet": {
     "connects_to": [
@@ -2782,7 +2786,8 @@
       "Deep Dark P - Around the Ship",
       "Deep Dark P - Behind Start",
       "Deep Dark P - Second Ledge"
-    ]
+    ],
+    "requires": "{can_access_comet(4, Deep Dark)}"
   },
   "Deep Dark P - Cavern Ship": {
     "connects_to": [],

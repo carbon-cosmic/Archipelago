@@ -103,9 +103,9 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
         item_config.update({"Power Star": {"progression_skip_balancing": 7, "useful": 97}})
 
     if world.options.purple_coinsanity:
-        purple_coin_stars = ["Good Egg", "Honeyhive", "Space Junk", "Battlerock", "Beach Bowl", "Ghostly",
+        purple_coin_stars = ["Gateway", "Good Egg", "Honeyhive", "Space Junk", "Battlerock", "Beach Bowl", "Ghostly",
                              "Gusty Garden", "Freezeflame", "Dusty Dune", "Gold Leaf", "Sea Slide", "Toy Time",
-                             "Deep Dark", "Dreadnought", "Melty Molten"]
+                             "Deep Dark", "Dreadnought", "Melty Molten", "Grand Finale"]
         bundle_amounts = {
             1: " Purple Coin",
             5: " Purple Coin Bundle - 5",

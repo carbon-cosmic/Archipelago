@@ -2767,7 +2767,7 @@
       "Engine Room",
       "1-Ups"
     ],
-    "sort-key": "row-07-021"
+    "sort-key": "row-07-018"
   },
   {
     "name": "Faster Than a Speeding Penguin",
@@ -2777,7 +2777,7 @@
       "Engine Room",
       "Power Stars"
     ],
-    "sort-key": "row-07-018"
+    "sort-key": "row-07-019"
   },
   {
     "name": "The Silver Stars of Sea Slide",
@@ -2787,7 +2787,7 @@
       "Engine Room",
       "Power Stars"
     ],
-    "sort-key": "row-07-019"
+    "sort-key": "row-07-020"
   },
   {
     "name": "Sea Slide 3 - Pull Star 1-Up",
@@ -2797,7 +2797,7 @@
       "Engine Room",
       "1-Ups"
     ],
-    "sort-key": "row-07-020"
+    "sort-key": "row-07-021"
   },
   {
     "name": "Sea Slide 3 - Blue Crabber 1-Up",
@@ -3214,7 +3214,7 @@
   "requires": "",
   "region": "Deep Dark - Ship ? Coin",
   "category": [
-    "Kitchen",
+    "Garden",
     "? Coins"
   ],
     "sort-key": "row-08-006a"
@@ -3687,7 +3687,7 @@
       "Garden",
       "Life Mushrooms"
     ],
-    "sort-key": "row-08-054"
+    "sort-key": "row-08-052"
   },
   {
     "name": "Melty Molten 2 - Star Ball Stone Square 1-Up",
@@ -14115,7 +14115,7 @@
     "region": "Dusty Dune P - Blue Side",
     "category": [
       "Dusty Dune Purple Coins",
-      "Purple Coins"
+      "Purple Coin Locations"
     ],
     "sort-key": "row-10-107"
   },
@@ -14125,7 +14125,7 @@
     "region": "Dusty Dune P - Blue Side Tower",
     "category": [
       "Dusty Dune Purple Coins",
-      "Purple Coins"
+      "Purple Coin Locations"
     ],
     "sort-key": "row-10-108"
   },
@@ -14135,7 +14135,7 @@
     "region": "Dusty Dune P - Blue Side Tower",
     "category": [
       "Dusty Dune Purple Coins",
-      "Purple Coins"
+      "Purple Coin Locations"
     ],
     "sort-key": "row-10-109"
   },
@@ -14145,7 +14145,7 @@
     "region": "Dusty Dune P - Blue Side Tower",
     "category": [
       "Dusty Dune Purple Coins",
-      "Purple Coins"
+      "Purple Coin Locations"
     ],
     "sort-key": "row-10-110"
   },
@@ -14155,7 +14155,7 @@
     "region": "Dusty Dune P - Blue Side Tower",
     "category": [
       "Dusty Dune Purple Coins",
-      "Purple Coins"
+      "Purple Coin Locations"
     ],
     "sort-key": "row-10-111"
   },
@@ -15164,7 +15164,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1020"
@@ -15174,7 +15174,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1021"
@@ -15184,7 +15184,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1022"
@@ -15194,7 +15194,7 @@
     "requires": "",
     "region": "Sea Slide P - Palm Trees",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1023"
@@ -15204,7 +15204,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1024"
@@ -15214,7 +15214,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1025"
@@ -15224,7 +15224,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1026"
@@ -15234,7 +15234,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1027"
@@ -15244,7 +15244,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1028"
@@ -15254,7 +15254,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1029"
@@ -15264,7 +15264,7 @@
     "requires": "",
     "region": "Sea Slide P - Palm Trees",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1030"
@@ -15274,7 +15274,7 @@
     "requires": "",
     "region": "Sea Slide P - Ocean Ring",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1031"
@@ -15284,7 +15284,7 @@
     "requires": "",
     "region": "Sea Slide P - Red Starshroom",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1032"
@@ -15294,7 +15294,7 @@
     "requires": "",
     "region": "Sea Slide P - Red Starshroom",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1033"
@@ -15304,7 +15304,7 @@
     "requires": "",
     "region": "Sea Slide P - Red Starshroom",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1034"
@@ -15314,7 +15314,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1035"
@@ -15324,7 +15324,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1036"
@@ -15334,7 +15334,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1037"
@@ -15344,7 +15344,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1038"
@@ -15354,7 +15354,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1039"
@@ -15364,7 +15364,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1040"
@@ -15374,7 +15374,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1041"
@@ -15384,7 +15384,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1042"
@@ -15394,7 +15394,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1043"
@@ -15404,7 +15404,7 @@
     "requires": "",
     "region": "Sea Slide P - Ocean Ring",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1044"
@@ -15414,7 +15414,7 @@
     "requires": "|Bee Crystals| or (|Jump Height 5| and {medium_logic()}) or (|Can Back or Sideflip| and {hard_logic()})",
     "region": "Sea Slide P - Ocean Ring",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1045"
@@ -15424,7 +15424,7 @@
     "requires": "|Bee Crystals| or (|Jump Height 5| and |Has Air Spin| and {medium_logic()})",
     "region": "Sea Slide P - Ocean Ring",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1046"
@@ -15434,7 +15434,7 @@
     "requires": "|Bee Crystals| or (|Has Backflip| and |Has Air Spin| and {hard_logic()})",
     "region": "Sea Slide P - Ocean Ring",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1047"
@@ -15444,7 +15444,7 @@
     "requires": "",
     "region": "Sea Slide P - Palm Trees",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1048"
@@ -15454,7 +15454,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1049"
@@ -15464,7 +15464,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1050"
@@ -15474,7 +15474,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1051"
@@ -15484,7 +15484,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1052"
@@ -15494,7 +15494,7 @@
     "requires": "",
     "region": "Sea Slide P - Ocean Ring",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1053"
@@ -15504,7 +15504,7 @@
     "requires": "",
     "region": "Sea Slide P - Ocean Ring",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1054"
@@ -15514,7 +15514,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1055"
@@ -15524,7 +15524,7 @@
     "requires": "",
     "region": "Sea Slide P - Tower Palm Tree",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1056"
@@ -15534,7 +15534,7 @@
     "requires": "",
     "region": "Sea Slide P - Tower Palm Tree",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1057"
@@ -15544,7 +15544,7 @@
     "requires": "",
     "region": "Sea Slide P - Tower Palm Tree",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1058"
@@ -15554,7 +15554,7 @@
     "requires": "",
     "region": "Sea Slide P - Tower Palm Tree",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1059"
@@ -15564,7 +15564,7 @@
     "requires": "",
     "region": "Sea Slide P - Tower Palm Tree",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1060"
@@ -15574,7 +15574,7 @@
     "requires": "",
     "region": "Sea Slide P - Tower Palm Tree",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1061"
@@ -15584,7 +15584,7 @@
     "requires": "|Bee Crystals| or (|Can Wall Spin| and {medium_logic()} and |Can Back or Sideflip|)",
     "region": "Sea Slide P - Ocean Ring",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1062"
@@ -15594,7 +15594,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1063"
@@ -15604,7 +15604,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1064"
@@ -15614,7 +15614,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1065"
@@ -15624,7 +15624,7 @@
     "requires": "",
     "region": "Sea Slide P - Ocean Ring",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1066"
@@ -15634,7 +15634,7 @@
     "requires": "",
     "region": "Sea Slide P - Ocean Ring",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1067"
@@ -15644,7 +15644,7 @@
     "requires": "",
     "region": "Sea Slide P - Ocean Ring",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1068"
@@ -15654,7 +15654,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1069"
@@ -15664,7 +15664,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1070"
@@ -15674,7 +15674,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1071"
@@ -15684,7 +15684,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1072"
@@ -15694,7 +15694,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1073"
@@ -15704,7 +15704,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1074"
@@ -15714,7 +15714,7 @@
     "requires": "",
     "region": "Sea Slide P - Egg",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1075"
@@ -15724,7 +15724,7 @@
     "requires": "",
     "region": "Sea Slide P - Egg",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1076"
@@ -15734,7 +15734,7 @@
     "requires": "",
     "region": "Sea Slide P - Egg",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1077"
@@ -15744,7 +15744,7 @@
     "requires": "",
     "region": "Sea Slide P - Egg",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1078"
@@ -15754,7 +15754,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1079"
@@ -15764,7 +15764,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1080"
@@ -15774,7 +15774,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1081"
@@ -15784,7 +15784,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1082"
@@ -15794,7 +15794,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1083"
@@ -15804,7 +15804,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1084"
@@ -15814,7 +15814,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1085"
@@ -15824,7 +15824,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1086"
@@ -15834,7 +15834,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1087"
@@ -15844,7 +15844,7 @@
     "requires": "",
     "region": "Sea Slide P - Ocean Ring",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1088"
@@ -15854,7 +15854,7 @@
     "requires": "",
     "region": "Sea Slide P - Ocean Ring",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1089"
@@ -15864,7 +15864,7 @@
     "requires": "",
     "region": "Sea Slide P - Ocean Ring",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1090"
@@ -15874,7 +15874,7 @@
     "requires": "",
     "region": "Sea Slide P - Ocean Ring",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1091"
@@ -15884,7 +15884,7 @@
     "requires": "",
     "region": "Sea Slide P - Ocean Ring",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1092"
@@ -15894,7 +15894,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1093"
@@ -15904,7 +15904,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1094"
@@ -15914,7 +15914,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1095"
@@ -15924,7 +15924,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1096"
@@ -15934,7 +15934,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1097"
@@ -15944,7 +15944,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1098"
@@ -15954,7 +15954,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1099"
@@ -15964,7 +15964,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1100"
@@ -15974,7 +15974,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1101"
@@ -15984,7 +15984,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1102"
@@ -15994,7 +15994,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1103"
@@ -16004,7 +16004,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1104"
@@ -16014,7 +16014,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1105"
@@ -16024,7 +16024,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1106"
@@ -16034,7 +16034,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1107"
@@ -16044,7 +16044,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1108"
@@ -16054,7 +16054,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1109"
@@ -16064,7 +16064,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1110"
@@ -16074,7 +16074,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1111"
@@ -16084,7 +16084,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1112"
@@ -16094,7 +16094,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1113"
@@ -16104,7 +16104,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1114"
@@ -16114,7 +16114,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1115"
@@ -16124,7 +16124,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1116"
@@ -16134,7 +16134,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1117"
@@ -16144,7 +16144,7 @@
     "requires": "",
     "region": "Sea Slide P - Clouds",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1118"
@@ -16154,7 +16154,7 @@
     "requires": "",
     "region": "Sea Slide P - Ocean Ring",
     "category": [
-      "Sea Purple Coins",
+      "Sea Slide Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1119"
@@ -18651,7 +18651,7 @@
   },
   {
     "name": "Deep Dark - Right Purple Coin Below Top Ship Platform",
-    "requires": "|Has Wall Jump|",
+    "requires": "|Has Wall Jump| and |Has Air Spin|",
     "region": "Deep Dark P - Cavern Ship",
     "category": [
       "Deep Dark Purple Coins",
@@ -19664,7 +19664,7 @@
     "requires": "",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1121"
@@ -19674,7 +19674,7 @@
     "requires": "",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1122"
@@ -19684,7 +19684,7 @@
     "requires": "",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1123"
@@ -19694,7 +19694,7 @@
     "requires": "",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1124"
@@ -19704,7 +19704,7 @@
     "requires": "",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1125"
@@ -19714,7 +19714,7 @@
     "requires": "",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1126"
@@ -19724,7 +19724,7 @@
     "requires": "",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1127"
@@ -19734,7 +19734,7 @@
     "requires": "",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1128"
@@ -19744,7 +19744,7 @@
     "requires": "",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1129"
@@ -19754,7 +19754,7 @@
     "requires": "",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1130"
@@ -19764,7 +19764,7 @@
     "requires": "",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1131"
@@ -19774,7 +19774,7 @@
     "requires": "",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1132"
@@ -19784,7 +19784,7 @@
     "requires": "",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1133"
@@ -19794,7 +19794,7 @@
     "requires": "",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1134"
@@ -19804,7 +19804,7 @@
     "requires": "",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1135"
@@ -19814,7 +19814,7 @@
     "requires": "",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1136"
@@ -19824,7 +19824,7 @@
     "requires": "",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1137"
@@ -19834,7 +19834,7 @@
     "requires": "",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1138"
@@ -19844,7 +19844,7 @@
     "requires": "",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1139"
@@ -19854,7 +19854,7 @@
     "requires": "",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1140"
@@ -19864,7 +19864,7 @@
     "requires": "",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1141"
@@ -19874,7 +19874,7 @@
     "requires": "",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1142"
@@ -19884,7 +19884,7 @@
     "requires": "",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1143"
@@ -19894,7 +19894,7 @@
     "requires": "",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1144"
@@ -19904,7 +19904,7 @@
     "requires": "",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1145"
@@ -19914,37 +19914,37 @@
     "requires": "",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1146"
   },
   {
-    "name": "Melty Molten - Start Area Purple Coin #27",
+    "name": "Melty Molten - Lava Pools Purple Coin #27",
     "requires": "",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1147"
   },
   {
-    "name": "Melty Molten - Start Area Purple Coin #28",
+    "name": "Melty Molten - Lava Pools Purple Coin #28",
     "requires": "",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1148"
   },
   {
-    "name": "Melty Molten - Purple Coin Over Start Lava Pool",
+    "name": "Melty Molten - Purple Coin Over Lava Pool",
     "requires": "{medium_logic()} or |Has Long Jump|",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1149"
@@ -19954,7 +19954,7 @@
     "requires": "{medium_logic()} or |Has Long Jump|",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1150"
@@ -19964,7 +19964,7 @@
     "requires": "{medium_logic()} or |Has Long Jump|",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1151"
@@ -19974,7 +19974,7 @@
     "requires": "",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1152"
@@ -19984,7 +19984,7 @@
     "requires": "",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1153"
@@ -19994,7 +19994,7 @@
     "requires": "",
     "region": "Melty Molten P - Lava Pools",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1154"
@@ -20004,7 +20004,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1155"
@@ -20014,7 +20014,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1156"
@@ -20024,7 +20024,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1157"
@@ -20034,7 +20034,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1158"
@@ -20044,7 +20044,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1159"
@@ -20054,7 +20054,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1160"
@@ -20064,7 +20064,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1161"
@@ -20074,7 +20074,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1162"
@@ -20084,7 +20084,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1163"
@@ -20094,7 +20094,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1164"
@@ -20104,7 +20104,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1165"
@@ -20114,7 +20114,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1166"
@@ -20124,7 +20124,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1167"
@@ -20134,7 +20134,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1168"
@@ -20144,7 +20144,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1169"
@@ -20154,7 +20154,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1170"
@@ -20164,7 +20164,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1171"
@@ -20174,7 +20174,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1172"
@@ -20184,7 +20184,7 @@
     "requires": "|Jump Height 3| or (|Has Double Jump| and {hard_logic()})",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1173"
@@ -20194,7 +20194,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1174"
@@ -20204,7 +20204,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1175"
@@ -20214,7 +20214,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1176"
@@ -20224,7 +20224,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1177"
@@ -20234,7 +20234,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1178"
@@ -20244,7 +20244,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1179"
@@ -20254,7 +20254,7 @@
     "requires": "|Has Wall Jump| or |Has Air Spin| or |Has Sideflip| or {medium_logic()}",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1180"
@@ -20264,7 +20264,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1181"
@@ -20274,7 +20274,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1182"
@@ -20284,7 +20284,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1183"
@@ -20294,7 +20294,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1184"
@@ -20304,7 +20304,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1185"
@@ -20314,7 +20314,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1186"
@@ -20324,7 +20324,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1187"
@@ -20334,7 +20334,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1188"
@@ -20344,7 +20344,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1189"
@@ -20354,7 +20354,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1190"
@@ -20364,7 +20364,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1191"
@@ -20374,7 +20374,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1192"
@@ -20384,7 +20384,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1193"
@@ -20394,7 +20394,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1194"
@@ -20404,7 +20404,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1195"
@@ -20414,7 +20414,7 @@
     "requires": "",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1196"
@@ -20424,7 +20424,7 @@
     "requires": "|Jump Height 2| or |Has Wall Jump| or {hard_logic()}",
     "region": "Melty Molten P - Sinking Platforms",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1197"
@@ -20434,7 +20434,7 @@
     "requires": "",
     "region": "Melty Molten P - Side Wall",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1198"
@@ -20444,7 +20444,7 @@
     "requires": "",
     "region": "Melty Molten P - Side Wall",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1199"
@@ -20454,7 +20454,7 @@
     "requires": "|Jump Height 2| or (|Has Wall Jump| and |Has Ground Pound|)",
     "region": "Melty Molten P - Side Wall",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1200"
@@ -20464,7 +20464,7 @@
     "requires": "",
     "region": "Melty Molten P - Wall Top",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1201"
@@ -20474,7 +20474,7 @@
     "requires": "",
     "region": "Melty Molten P - Wall Top",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1202"
@@ -20484,7 +20484,7 @@
     "requires": "",
     "region": "Melty Molten P - Wall Top",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1203"
@@ -20494,7 +20494,7 @@
     "requires": "",
     "region": "Melty Molten P - Wall Top",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1204"
@@ -20504,7 +20504,7 @@
     "requires": "",
     "region": "Melty Molten P - Wall Top",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1205"
@@ -20514,7 +20514,7 @@
     "requires": "",
     "region": "Melty Molten P - Wall Top",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1206"
@@ -20524,7 +20524,7 @@
     "requires": "",
     "region": "Melty Molten P - Wall Top",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1207"
@@ -20534,7 +20534,7 @@
     "requires": "",
     "region": "Melty Molten P - Wall Top",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1208"
@@ -20544,7 +20544,7 @@
     "requires": "",
     "region": "Melty Molten P - Wall Top",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1209"
@@ -20554,7 +20554,7 @@
     "requires": "",
     "region": "Melty Molten P - Wall Top",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1210"
@@ -20564,7 +20564,7 @@
     "requires": "",
     "region": "Melty Molten P - Wall Top",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1211"
@@ -20574,7 +20574,7 @@
     "requires": "",
     "region": "Melty Molten P - Wall Top",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1212"
@@ -20584,7 +20584,7 @@
     "requires": "",
     "region": "Melty Molten P - Volcano Interior",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1213"
@@ -20594,7 +20594,7 @@
     "requires": "",
     "region": "Melty Molten P - Volcano Interior",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1214"
@@ -20604,7 +20604,7 @@
     "requires": "",
     "region": "Melty Molten P - Volcano Interior",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1215"
@@ -20614,7 +20614,7 @@
     "requires": "",
     "region": "Melty Molten P - Volcano Interior",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1216"
@@ -20624,7 +20624,7 @@
     "requires": "",
     "region": "Melty Molten P - Volcano Interior",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1217"
@@ -20634,7 +20634,7 @@
     "requires": "",
     "region": "Melty Molten P - Volcano Interior",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1218"
@@ -20644,7 +20644,7 @@
     "requires": "",
     "region": "Melty Molten P - Volcano Outside",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1219"
@@ -20654,7 +20654,7 @@
     "requires": "",
     "region": "Melty Molten P - Volcano Outside",
     "category": [
-      "Melty Purple Coins",
+      "Melty Molten Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1220"
@@ -21565,7 +21565,7 @@
   "region": "Gateway P - Blue House Roof",
   "category": [
     "Gateway Purple Coins",
-      "Purple Coins"  ],
+      "Purple Coin Locations"  ],
   "sort-key": "row-10-1615"
 },
 {
@@ -21574,7 +21574,7 @@
   "region": "Gateway P - Blue House Roof",
   "category": [
     "Gateway Purple Coins",
-      "Purple Coins"  ],
+      "Purple Coin Locations"  ],
   "sort-key": "row-10-1616"
 },
 {
@@ -21583,7 +21583,7 @@
   "region": "Gateway P - Blue House Roof",
   "category": [
     "Gateway Purple Coins",
-      "Purple Coins"  ],
+      "Purple Coin Locations"  ],
   "sort-key": "row-10-1617"
 },
 {
@@ -21592,7 +21592,7 @@
   "region": "Gateway P - Circle Stones",
   "category": [
     "Gateway Purple Coins",
-      "Purple Coins"  ],
+      "Purple Coin Locations"  ],
   "sort-key": "row-10-1618"
 },
 {
@@ -21601,7 +21601,7 @@
   "region": "Gateway P - Circle Stones",
   "category": [
     "Gateway Purple Coins",
-      "Purple Coins"  ],
+      "Purple Coin Locations"  ],
   "sort-key": "row-10-1619"
 },
 {
@@ -21610,7 +21610,7 @@
   "region": "Gateway P - Circle Stones",
   "category": [
     "Gateway Purple Coins",
-      "Purple Coins"  ],
+      "Purple Coin Locations"  ],
   "sort-key": "row-10-1620"
 },
 {
@@ -21619,7 +21619,7 @@
   "region": "Gateway P - Circle Stones",
   "category": [
     "Gateway Purple Coins",
-      "Purple Coins"  ],
+      "Purple Coin Locations"  ],
   "sort-key": "row-10-1621"
 },
 {
@@ -21628,7 +21628,7 @@
   "region": "Gateway P - Circle Stones",
   "category": [
     "Gateway Purple Coins",
-      "Purple Coins"  ],
+      "Purple Coin Locations"  ],
   "sort-key": "row-10-1622"
 },
 {
@@ -21637,7 +21637,7 @@
   "region": "Gateway P - Circle Stones",
   "category": [
     "Gateway Purple Coins",
-      "Purple Coins"  ],
+      "Purple Coin Locations"  ],
   "sort-key": "row-10-1623"
 },
 {
@@ -21646,7 +21646,7 @@
   "region": "Gateway P - Circle Stones",
   "category": [
     "Gateway Purple Coins",
-      "Purple Coins"  ],
+      "Purple Coin Locations"  ],
   "sort-key": "row-10-1624"
 },
   {
@@ -21654,7 +21654,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1626"
@@ -21664,7 +21664,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1627"
@@ -21674,7 +21674,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1628"
@@ -21684,7 +21684,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1629"
@@ -21694,7 +21694,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1630"
@@ -21704,7 +21704,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1631"
@@ -21714,7 +21714,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1632"
@@ -21724,7 +21724,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1633"
@@ -21734,7 +21734,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1634"
@@ -21744,7 +21744,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1635"
@@ -21754,7 +21754,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1636"
@@ -21764,7 +21764,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1637"
@@ -21774,7 +21774,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1638"
@@ -21784,7 +21784,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1639"
@@ -21794,7 +21794,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1640"
@@ -21804,7 +21804,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1641"
@@ -21814,7 +21814,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1642"
@@ -21824,7 +21824,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1643"
@@ -21834,7 +21834,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1644"
@@ -21844,7 +21844,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1645"
@@ -21854,7 +21854,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1646"
@@ -21864,7 +21864,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1647"
@@ -21874,7 +21874,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1648"
@@ -21884,7 +21884,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1649"
@@ -21894,7 +21894,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1650"
@@ -21904,7 +21904,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1651"
@@ -21914,7 +21914,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1652"
@@ -21924,7 +21924,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1653"
@@ -21934,7 +21934,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1654"
@@ -21944,7 +21944,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1655"
@@ -21954,7 +21954,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1656"
@@ -21964,7 +21964,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1657"
@@ -21974,7 +21974,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1658"
@@ -21984,7 +21984,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1659"
@@ -21994,7 +21994,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1660"
@@ -22004,7 +22004,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1661"
@@ -22014,7 +22014,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1662"
@@ -22024,7 +22024,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1663"
@@ -22034,7 +22034,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1664"
@@ -22044,7 +22044,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1665"
@@ -22054,7 +22054,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1666"
@@ -22064,7 +22064,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1667"
@@ -22074,7 +22074,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1668"
@@ -22084,7 +22084,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1669"
@@ -22094,7 +22094,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1670"
@@ -22104,7 +22104,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1671"
@@ -22114,7 +22114,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1672"
@@ -22124,7 +22124,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1673"
@@ -22134,7 +22134,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1674"
@@ -22144,7 +22144,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1675"
@@ -22154,7 +22154,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1676"
@@ -22164,7 +22164,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1677"
@@ -22174,7 +22174,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1678"
@@ -22184,7 +22184,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1679"
@@ -22194,7 +22194,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1680"
@@ -22204,7 +22204,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1681"
@@ -22214,7 +22214,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1682"
@@ -22224,7 +22224,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1683"
@@ -22234,7 +22234,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1684"
@@ -22244,7 +22244,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1685"
@@ -22254,7 +22254,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1686"
@@ -22264,7 +22264,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1687"
@@ -22274,7 +22274,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1688"
@@ -22284,7 +22284,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1689"
@@ -22294,7 +22294,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1690"
@@ -22304,7 +22304,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1691"
@@ -22314,7 +22314,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1692"
@@ -22324,7 +22324,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1693"
@@ -22334,7 +22334,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1694"
@@ -22344,7 +22344,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1695"
@@ -22354,7 +22354,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1696"
@@ -22364,7 +22364,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1697"
@@ -22374,7 +22374,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1698"
@@ -22384,7 +22384,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1699"
@@ -22394,7 +22394,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1700"
@@ -22404,7 +22404,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1701"
@@ -22414,7 +22414,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1702"
@@ -22424,7 +22424,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1703"
@@ -22434,7 +22434,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1704"
@@ -22444,7 +22444,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1705"
@@ -22454,7 +22454,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1706"
@@ -22464,7 +22464,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1707"
@@ -22474,7 +22474,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1708"
@@ -22484,7 +22484,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1709"
@@ -22494,7 +22494,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1710"
@@ -22504,7 +22504,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1711"
@@ -22514,7 +22514,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1712"
@@ -22524,7 +22524,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1713"
@@ -22534,7 +22534,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1714"
@@ -22544,7 +22544,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1715"
@@ -22554,7 +22554,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1716"
@@ -22564,7 +22564,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1717"
@@ -22574,7 +22574,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1718"
@@ -22584,7 +22584,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1719"
@@ -22594,7 +22594,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1720"
@@ -22604,7 +22604,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1721"
@@ -22614,7 +22614,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1722"
@@ -22624,7 +22624,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1723"
@@ -22634,7 +22634,7 @@
     "requires": "",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1724"
@@ -22644,7 +22644,7 @@
     "requires": "|Jump Height 5| or |Can Wall Spin|",
     "region": "Grand Finale - Festival",
     "category": [
-      "Grand Purple Coins",
+      "Grand Finale Purple Coins",
       "Purple Coin Locations"
     ],
     "sort-key": "row-10-1725"
