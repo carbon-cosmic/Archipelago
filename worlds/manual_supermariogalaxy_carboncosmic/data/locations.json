@@ -160,6 +160,16 @@
     "sort-key": "row-02-008"
   },
   {
+    "name": "Boo's Boneyard - Left 1-Up",
+    "requires": "",
+    "region": "Boo's Boneyard - Race",
+    "category": [
+      "Gateway",
+      "1-Ups"
+    ],
+    "sort-key": "row-02-008a"
+  },
+  {
     "name": "Boo's Boneyard - Springs Section ? Coin #1",
     "requires": "",
     "region": "Boo's Boneyard - Race",
@@ -580,7 +590,7 @@
     "sort-key": "row-03-040"
   },
   {
-    "name": "Sweet Sweet 1-Up",
+    "name": "Sweet Sweet - 1-Up",
     "requires": "",
     "region": "Sweet Sweet - Landing",
     "category": [
@@ -1891,7 +1901,7 @@
   },
   {
     "name": "Freezeflame 1 - Mountain Base Lake ? Coin",
-    "requires": "",
+    "requires": "|Has Air Spin| or |Has Ice| or |Has Wall Jump| or (|Has Long Jump| and {hard_logic()})",
     "region": "Freezeflame - Mountain Base Collectables",
     "category": [
       "Bedroom",
@@ -2841,7 +2851,7 @@
   },
   {
     "name": "Sea Slide C - Under Palm Tree Island 1-Up",
-    "requires": "",
+    "requires": "|Has Ground Spin| or |Has Koopa Shell|",
     "region": "Sea Slide C - Ocean Ring",
     "category": [
       "Engine Room",
@@ -3050,17 +3060,17 @@
     "sort-key": "row-07-046"
   },
   {
-  "name": "Luigi's Purple Coins",
-  "requires": "{needs_purple_coins(Toy Time)} and |Has Long Jump| and (|Has Air Spin| or {hard_logic()})",
-  "region": "Toy Time P - Luigi",
-  "category": [
-    "Engine",
-    "Power Stars"
-  ],
-  "sort-key": "row-07-047"
-},
+    "name": "Luigi's Purple Coins",
+    "requires": "{needs_purple_coins(Toy Time)} and |Has Long Jump| and (|Has Air Spin| or {hard_logic()})",
+    "region": "Toy Time P - Luigi",
+    "category": [
+      "Engine",
+      "Power Stars"
+    ],
+    "sort-key": "row-07-047"
+  },
   {
-    "name": "Toy Time Purple Luigi's Fist 1-Up",
+    "name": "Toy Time P - Luigi's Fist 1-Up",
     "requires": "",
     "region": "Toy Time P - Luigi",
     "category": [
@@ -8770,7 +8780,7 @@
     "sort-key": "row-10-727"
   },
   {
-    "name": "Beach Bowl - Vine Purple Coin #01",
+    "name": "Beach Bowl - Vine Purple Coin #10",
     "requires": "",
     "region": "Beach Bowl P - Ocean",
     "category": [

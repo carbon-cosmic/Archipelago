@@ -1721,9 +1721,15 @@
   },
   "Dusty Dune 1 - Sand Tower": {
     "connects_to": [
-      "Dusty Dune 1 - Sand Tower Top"
+      "Dusty Dune 1 - Sand Tower Middle"
     ],
     "requires": ""
+  },
+  "Dusty Dune 1 - Sand Tower Middle": {
+    "connects_to": [
+      "Dusty Dune 1 - Sand Tower Top"
+    ],
+    "requires": "|Jump Height 3| or ({medium_logic()} and (|Jump Height 2| or |Has Long Jump|)) or {hard_logic()}"
   },
   "Dusty Dune 1 - Sand Tower Top": {
     "connects_to": [],
@@ -2728,7 +2734,7 @@
     "requires": "",
     "entrance_requires": {
       "Deep Dark 2 - Underground Lake": "|Can Wall Spin| and {hard_logic()}",
-      "Deep Dark 2 - Lake w. Ice Flower": "|Has Ice Flower|",
+      "Deep Dark 2 - Lake w. Ice Flower": "|Has Ice|",
       "Deep Dark 2 - Lake Cliffs Upper": ""
     },
     "exit_requires": {
