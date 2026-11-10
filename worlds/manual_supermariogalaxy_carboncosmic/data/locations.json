@@ -2744,7 +2744,7 @@
   "requires": "{needs_purple_coins(Gold Leaf)}",
   "region": "Gold Leaf P - Tower Top",
   "category": [
-    "Engine",
+    "Engine Room",
     "Power Stars"
   ],
   "sort-key": "row-07-015"
@@ -2864,7 +2864,7 @@
   "requires": "{needs_purple_coins(Sea Slide)} and |Bee Crystals|",
   "region": "Sea Slide P - Ocean Ring",
   "category": [
-    "Engine",
+    "Engine Room",
     "Power Stars"
   ],
   "sort-key": "row-07-027"
@@ -3064,7 +3064,7 @@
     "requires": "{needs_purple_coins(Toy Time)} and |Has Long Jump| and (|Has Air Spin| or {hard_logic()})",
     "region": "Toy Time P - Luigi",
     "category": [
-      "Engine",
+      "Engine Room",
       "Power Stars"
     ],
     "sort-key": "row-07-047"
@@ -3160,7 +3160,7 @@
     "sort-key": "row-07-056"
   },
   {
-    "name": "Sand Spiral Water Cannon 1-Up",
+    "name": "Sand Spiral - Water Cannon 1-Up",
     "requires": "",
     "region": "Sand Spiral - Sand River",
     "category": [
@@ -3351,7 +3351,7 @@
   },
   {
     "name": "Dreadnought 1 - 2D Secret Ledge 1-Up",
-    "requires": "",
+    "requires": "|Narrow Jump 5| or |Has Wall Spin|",
     "region": "Dreadnought 1 - 2D Main",
     "category": [
       "Garden",
