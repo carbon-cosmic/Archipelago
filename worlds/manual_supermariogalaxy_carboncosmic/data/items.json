@@ -320,14 +320,6 @@
   },
   {
     "count": 1,
-    "name": "Bob-ombs",
-    "category": [
-      "Mechanics"
-    ],
-    "progression": true
-  },
-  {
-    "count": 1,
     "name": "Cannon Permit",
     "category": [
       "Mechanics"
@@ -377,6 +369,46 @@
   {
     "count": 1,
     "name": "Long Jump",
+    "category": [
+      "Moves"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Ledge Grab",
+    "category": [
+      "Moves"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Swim",
+    "category": [
+      "Moves"
+    ],
+    "progression": true
+  },
+  {
+    "count": 2,
+    "name": "Progressive Swim",
+    "category": [
+      "Moves"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Climb",
+    "category": [
+      "Moves"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Starbit Shooting",
     "category": [
       "Moves"
     ],

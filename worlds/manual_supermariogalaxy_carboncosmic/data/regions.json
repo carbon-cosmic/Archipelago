@@ -271,7 +271,7 @@
     "requires": "",
     "exit_requires": {
       "Honeyhive 1 - Pond Ledge": "(|Has Air Spin| and {medium_logic()}) or (|Has Ground Spin| and {hard_logic()}) or |Has Bee|",
-      "Honeyhive 1 - Behind the Waterfall": "|Can Wall Spin| or |Has Triple Jump| or |Has Bee| or |Narrow Jump 5| or |Can Long Spin| or {hard_logic()}",
+      "Honeyhive 1 - Behind the Waterfall": "|Can Wall Spin| or |Has Triple Jump| or |Has Bee| or |Narrow Jump 5| or |Can Long Spin| or (hard_logic() and |Has Ledge Grab|)",
       "Honeyhive 1 - Right Ledge": "|Has Wall Jump|"
     }
   },
@@ -492,7 +492,7 @@
     "requires": "{can_access_comet(2, Honeyhive)}"
   },
   "Honeyhive C - Honey Path": {
-    "connects_to": "",
+    "connects_to": [],
     "requires": "|Jump Height 3| or (|Has Long Jump| and {medium_logic()})"
   },
   "Honeyhive P - Start": {
@@ -807,7 +807,7 @@
       "Battlerock 2 - Pull Stars",
       "Battlerock S - Ammo Depot"
     ],
-    "requires": "|Has Bob-ombs|"
+    "requires": ""
   },
   "Battlerock 2 - Pull Stars": {
     "connects_to": [
@@ -841,11 +841,11 @@
     "connects_to": [
       "Battlerock 3 - Boss Planet"
     ],
-    "requires": "|Has Ground Spin|"
+    "requires": "|Has Ground Spin| or (|Has Ground Pound| and |Has Starbit Shooting| and {medium_logic()})"
   },
   "Battlerock 3 - Boss Planet": {
     "connects_to": [],
-    "requires": ""
+    "requires": "|Has Ground Spin| or (|Has Starbit Shooting| and {medium_logic()} and |Has Triple Jump|)"
   },
   "Battlerock C - Boss Planet": {
     "connects_to": [],
@@ -941,24 +941,28 @@
   "Beach Bowl 1 - Ocean": {
     "connects_to": [
       "Beach Bowl 1 - Underwater",
-      "Beach Bowl - Waterfall Bonus Room"
+      "Beach Bowl - Waterfall Bonus Room",
+      "Beach Bowl 1 - Top Pond Ledge"
     ]
   },
   "Beach Bowl 1 - Underwater": {
     "connects_to": [
       "Beach Bowl 1 - Top Pond Ledge"
     ],
-    "requires": ""
+    "requires": "|Has Swim|"
   },
   "Beach Bowl 1 - Top Pond Ledge": {
     "connects_to": [
       "Beach Bowl 1 - Top Area"
     ],
-    "requires": "|Has Ground Spin|"
+    "entrance_requires": {
+      "Beach Bowl 1 - Underwater": "|Has Swim Spin|",
+      "Beach Bowl 1 - Ocean": "|Has Air Spin| and (|Has Triple Jump| or |Has Backflip|) and {hard_logic()}"
+    }
   },
   "Beach Bowl 1 - Top Area": {
     "connects_to": [],
-    "requires": "(|Has Ground Pound| and |Has Wall Jump|) or (|Jump Height 5| and |Has Air Spin| and {medium_logic()})"
+    "requires": "(|Has Ground Pound| and |Has Wall Jump|) or (|Jump Height 5| and {medium_logic()})"
   },
   "Beach Bowl 2 - Ocean": {
     "connects_to": [
@@ -969,7 +973,7 @@
     "connects_to": [
       "Beach Bowl S - Waterfalls"
     ],
-    "requires": ""
+    "requires": "|Has Swim|"
   },
   "Beach Bowl 3 - Ocean": {
     "connects_to": [
@@ -982,7 +986,7 @@
       "Beach Bowl 3 - Cavern",
       "Beach Bowl S - Waterfalls"
     ],
-    "requires": ""
+    "requires": "|Has Swim|"
   },
   "Beach Bowl 3 - Cavern": {
     "connects_to": [
@@ -1008,17 +1012,17 @@
   },
   "Beach Bowl P - Underwater": {
     "connects_to": [],
-    "requires": ""
+    "requires": "|Has Swim|"
   },
   "Beach Bowl P - Palm Tree Swing": {
-    "connects_to": "",
+    "connects_to": [],
     "requires": "|Has Backflip| or |Has Air Spin| or |Has Triple Jump|"
   },
   "Beach Bowl P - Top Pond Ledge": {
     "connects_to": [
       "Beach Bowl P - Top Area"
     ],
-    "requires": "|Spring Crystals| or ({medium_logic()} and (|Jump Height 6| or (|Has Air Spin| and |Has Backflip|)))"
+    "requires": "|Spring Crystals| or (|Jump Height 5| and {medium_logic()})"
   },
   "Beach Bowl P - Top Area": {
     "connects_to": [
@@ -1036,7 +1040,7 @@
   },
   "Beach Bowl - Waterfall Bonus Room": {
     "connects_to": [],
-    "requires": ""
+    "requires": "|Has Swim|"
   },
   "Bubble Breeze Galaxy": {
     "connects_to": [
@@ -1097,7 +1101,7 @@
     "connects_to": [
       "Ghostly 1 - Luigi Room"
     ],
-    "requires": "|Has Pull Stars| or (|Can Long Spin| and {hard_logic()})"
+    "requires": "|Has Pull Stars| or (|Can Long Spin| and |Has Ledge Grab| and {hard_logic()})"
   },
   "Ghostly 1 - Luigi Room": {
     "connects_to": [],
@@ -1189,7 +1193,7 @@
       "Buoy Base G - Underside",
       "Buoy Base - Raised Platforms"
     ],
-    "requires": ""
+    "requires": "|Has Swim|"
   },
   "Buoy Base - Raised Platforms": {
     "connects_to": [
@@ -1201,19 +1205,19 @@
     "connects_to": [
       "Buoy Base - Second Tower Level"
     ],
-    "requires": "(|Can Back or Sideflip| and |Has Air Spin| and {medium_logic()}) or |Has Wall Jump|"
+    "requires": "(|Jump Height 5| and |Has Air Spin| and {medium_logic()} and |Has Ledge Grab|) or |Has Wall Jump|"
   },
   "Buoy Base - Second Tower Level": {
     "connects_to": [
       "Buoy Base - Tower Top"
     ],
-    "requires": "|Has Screwdriver| or |Jump Height 4| or |Has Sideflip| or (|Has Air Spin| and {medium_logic()})"
+    "requires": "|Has Screwdriver| or |Jump Height 5| or |Has Sideflip| or (|Has Air Spin| and {medium_logic()}) or ((hard_logic() or |Jump Height 4|) and |Has Ledge Grab)"
   },
   "Buoy Base - Tower Top": {
     "connects_to": [
       "Buoy Base - Pokeball Planet"
     ],
-    "requires": "|Jump Height 3| or |Has Screwdriver|"
+    "requires": "(|Has Sideflip| or |Has Air Spin| or |Has Ledge Grab| or |Has Screwdriver|) and (|Jump Height 4| or |Has Screwdriver| or (|Has Backflip| and {medium_logic()}) or (|Has Ledge Grab| and (|Can Sideflip| or |Can Air Spin|)))"
   },
   "Buoy Base - Pokeball Planet": {
     "connects_to": [],
@@ -1279,7 +1283,7 @@
   },
   "Drip Drop - Underwater": {
     "connects_to": [],
-    "requires": ""
+    "requires": "|Has Swim|"
   },
   "Bedroom": {
     "connects_to": [
@@ -1411,7 +1415,7 @@
     "connects_to": [
       "Gusty Garden 3 - Gravity Scramble Main"
     ],
-    "requires": ""
+    "requires": "|Has Climb| or ((|Has Double Jump| or |Has Backflip|) and |Has Air Spin| and {hard_logic()})"
   },
   "Gusty Garden 3 - Gravity Scramble Main": {
     "connects_to": [],
@@ -1428,7 +1432,7 @@
     "requires": "{can_access_comet(4, Gusty Garden)}"
   },
   "Gusty Garden - Puzzle Cube 1-Up": {
-    "connects_to": "",
+    "connects_to": [],
     "requires": ""
   },
   "Freezeflame Galaxy": {
@@ -1456,7 +1460,7 @@
     "requires": "|Has Ground Spin| or (|Has Long Jump| and {hard_logic()})",
     "exit_requires": {
       "Freezeflame 1 - Second Level": "|Has Ice|",
-      "Freezeflame 1 - Sling Star Ledge": "|Has Wall Jump| or |Can Long Spin| or (|Has Air Spin| and {medium_logic()})",
+      "Freezeflame 1 - Sling Star Ledge": "(|Has Wall Jump| and |Has Swim|) or |Can Long Spin| or (|Has Air Spin| and {medium_logic()})",
       "Freezeflame S - First Secret Layer": "|Has Ice| and (|Has Triple Jump| or (|Can Back or Sideflip| and |Has Air Spin| and {medium_logic()}))",
       "Freezeflame - Mountain Base Collectables": ""
     }
@@ -1489,7 +1493,7 @@
     ],
     "requires": "",
     "exit_requires": {
-      "Freezeflame 1 - Baron Brr": "|Has Wall Jump|"
+      "Freezeflame 1 - Baron Brr": "|Has Wall Jump| and (|Has Swim| or (|Has Ground Spin| and |Has Ice|))"
     }
   },
   "Freezeflame 1 - Baron Brr": {
@@ -1566,7 +1570,7 @@
     "requires": "{can_access_comet(4, Freezeflame)}",
     "exit_requires": {
       "Freezeflame P - Second Level": "|Has Ice|",
-      "Freezeflame P - Sling Star Ledge": "|Has Wall Jump| or |Can Long Spin| or (|Has Air Spin| and {medium_logic()})",
+      "Freezeflame P - Sling Star Ledge": "(|Has Wall Jump| and |Has Swim|) or |Can Long Spin| or (|Has Air Spin| and {medium_logic()})",
       "Freezeflame P - First Secret Layer": "|Has Ice| and (|Has Triple Jump| or (|Can Back or Sideflip| and |Has Air Spin| and {medium_logic()}))",
       "Freezeflame - Mountain Base Collectables": ""
     }
@@ -1613,7 +1617,7 @@
     ],
     "requires": "",
     "exit_requires": {
-      "Freezeflame P - Second Secret Layer": "|Fire Crystals| and (|Has Ground Spin| or |Has Backflip| or {medium_logic()})",
+      "Freezeflame P - Second Secret Layer": "|Fire Crystals| and (|Has Ground Spin| or |Has Backflip| or {medium_logic()}) and (|Has Ledge Grab| or |Jump Height 2|)",
       "Freezeflame P - Arena": "|Has Backflip| and (|Has Air Spin| and {medium_logic()}) and {hard_logic()}"
     }
   },
@@ -1628,7 +1632,7 @@
     "connects_to": [
       "Freezeflame P - Mountaintop"
     ],
-    "requires": "|Fire Crystals|"
+    "requires": "|Fire Crystals| and (|Has Ledge Grab| or |Jump Height 2|)"
   },
   "Freezeflame P - Mountaintop": {
     "connects_to": [
@@ -1654,7 +1658,7 @@
     ],
     "requires": "",
     "exit_requires": {
-      "Freezeflame S - Second Secret Layer": "|Fire Crystals| and (|Has Ground Spin| or |Has Backflip| or {medium_logic()})",
+      "Freezeflame S - Second Secret Layer": "|Fire Crystals| and (|Has Ground Spin| or |Has Backflip| or {medium_logic()}) and (|Has Ledge Grab| or |Jump Height 2|)",
       "Freezeflame 1 - Baron Brr Layer": "|Has Backflip| and (|Has Air Spin| and {medium_logic()}) and {hard_logic()}"
     }
   },
@@ -1669,7 +1673,7 @@
     "connects_to": [
       "Freezeflame S - Mountaintop"
     ],
-    "requires": "|Fire Crystals|"
+    "requires": "|Fire Crystals| and (|Has Ledge Grab| or |Jump Height 2|)"
   },
   "Freezeflame S - Mountaintop": {
     "connects_to": [],
@@ -1729,7 +1733,7 @@
     "connects_to": [
       "Dusty Dune 1 - Sand Tower Top"
     ],
-    "requires": "|Jump Height 3| or ({medium_logic()} and (|Jump Height 2| or |Has Long Jump|)) or {hard_logic()}"
+    "requires": "|Jump Height 3| or ({medium_logic()} and |Has Ledge Grab| and (|Jump Height 2| or |Has Long Jump|)) or (hard_logic() and |Has Ledge Grab|)"
   },
   "Dusty Dune 1 - Sand Tower Top": {
     "connects_to": [],
@@ -1746,7 +1750,7 @@
       "Dusty Dune 2 - Sand Stream",
       "Dusty Dune G - Pyramid"
     ],
-    "requires": "|Has Air Spin| or (|Jump Height 3| and {medium_logic()} and (|Has Ground Pound| or {hard_logic()}))"
+    "requires": "|Has Air Spin| or (|Jump Height 3| and {medium_logic()})"
   },
   "Dusty Dune 2 - Sand Stream": {
     "connects_to": [
@@ -1906,7 +1910,7 @@
   },
   "Dusty Dune P - Coins on Thwomp": {
     "connects_to": [],
-    "requires": "|Narrow Jump 5| or |Can Wall Spin| or (|Has Tornado Soaring| and {hard_logic()})"
+    "requires": "(|Narrow Jump 5| and |Has Ledge Grab|) or |Can Wall Spin|"
   },
   "Dusty Dune P - Orange Side End": {
     "connects_to": [],
@@ -1914,7 +1918,7 @@
   },
   "Dusty Dune P - Blue Side Tower": {
     "connects_to": [],
-    "requires": "|Has Ground Pound|"
+    "requires": "|Has Ground Pound| and (|Jump Height 2| or |Has Ledge Grab|"
   },
   "Dusty Dune S - Bullet Bill Tower": {
     "connects_to": [],
@@ -1977,7 +1981,7 @@
     "connects_to": [
       "Dark Matter Plant - 2D Gravity Wheel"
     ],
-    "requires": ""
+    "requires": "|Has Climb|"
   },
   "Dark Matter Plant - 2D Gravity Wheel": {
     "connects_to": [
@@ -2011,7 +2015,7 @@
     "connects_to": [
       "Bigmouth - Underwater with Shell"
     ],
-    "requires": ""
+    "requires": "|Has Swim|"
   },
   "Bigmouth - Underwater with Shell": {
     "connects_to": [],
@@ -2047,7 +2051,7 @@
     "requires": "",
     "exit_requires": {
       "Gold Leaf 1 - Pond Ledge": "",
-      "Gold Leaf 1 - Left Ledge": "(|Jump Height 2| and {medium_logic()}) or |Jump Height 4| or |Bee Crystals| or |Has Wall Jump|",
+      "Gold Leaf 1 - Left Ledge": "(|Jump Height 2| and {medium_logic()} and |Has Ledge Grab|) or |Jump Height 4| or |Bee Crystals| or |Has Wall Jump|",
       "Gold Leaf 1 - Fountain Ledge": "",
       "Gold Leaf 1 - Off the Cliff": "|Bee Crystals|",
       "Gold Leaf 1 - Wooden Planet": "|Gold Leaf 1 - Crate Pull Star Chip| and |Gold Leaf 1 - Spring Pull Star Chip| and |Gold Leaf 1 - Piranha Plants Pull Star Chip| and |Gold Leaf 1 - Stumps Pull Star Chip| and |Has Pull Stars|"
@@ -2084,7 +2088,7 @@
     ]
   },
   "Gold Leaf 1 - Wooden Planet": {
-    "connects_to": "",
+    "connects_to": [],
     "requires": ""
   },
   "Gold Leaf 2 - Start": {
@@ -2218,7 +2222,7 @@
     "connects_to": [
       "Gold Leaf P - Tower Grass Ledge"
     ],
-    "requires": "|Has Air Spin|"
+    "requires": "(|Has Air Spin| and (|Has Ledge Grab| or |Has Double Jump| or |Has Backflip|)) and (|Has Ledge Grab| or |Jump Height 4| or {medium_logic()})"
   },
   "Gold Leaf P - Tower Grass Ledge": {
     "connects_to": [
@@ -2231,33 +2235,46 @@
     "requires": "|Has Ground Pound|"
   },
   "Gold Leaf - Cliff ? Coin": {
-    "connects_to": "",
+    "connects_to": [],
     "requires": ""
   },
   "Gold Leaf - Bonus Room": {
-    "connects_to": "",
+    "connects_to": [],
     "requires": ""
   },
   "Sea Slide Galaxy": {
     "connects_to": [
-      "Sea Slide 1 - Ocean Ring",
-      "Sea Slide 2 - Ocean Ring",
-      "Sea Slide 3 - Ocean Ring",
-      "Sea Slide C - Ocean Ring",
-      "Sea Slide P - Ocean Ring"
+      "Sea Slide 1 - Ocean Ring Start",
+      "Sea Slide 2 - Ocean Ring Start",
+      "Sea Slide 3 - Ocean Ring Start",
+      "Sea Slide C - Ocean Ring Start",
+      "Sea Slide P - Ocean Ring Start"
+    ],
+    "requires": ""
+  },
+  "Sea Slide 1 - Ocean Ring Start": {
+    "connects_to": [
+      "Sea Slide 1 - Ocean Ring"
     ],
     "requires": ""
   },
   "Sea Slide 1 - Ocean Ring": {
     "connects_to": [],
+    "requires": "|Has Swim|"
+  },
+  "Sea Slide 2 - Ocean Ring Start": {
+    "connects_to": [
+      "Sea Slide 2 - Ocean Ring"
+    ],
     "requires": ""
   },
   "Sea Slide 2 - Ocean Ring": {
     "connects_to": [],
-    "requires": ""
+    "requires": "|Has Swim|"
   },
-  "Sea Slide 3 - Ocean Ring": {
+  "Sea Slide 3 - Ocean Ring Start": {
     "connects_to": [
+      "Sea Slide 3 - Ocean Ring",
       "Sea Slide 3 - Red Starshroom",
       "Sea Slide 3 - Center Planet",
       "Sea Slide 3 - Big Tree and Clouds",
@@ -2267,15 +2284,15 @@
   },
   "Sea Slide 3 - Red Starshroom": {
     "connects_to": [],
-    "requires": "|Has Cannon Permit|"
+    "requires": "|Has Cannon Permit| and (|Has Swim| or ((|Has Long Jump| or (|Has Air Spin| and {hard_logic()})) and |Bee Crystals| and {medium_logic()}))"
   },
   "Sea Slide 3 - Center Planet": {
     "connects_to": [],
-    "requires": "|Has Screwdriver| and (|Has Koopa Shell| or {medium_logic()} or |Bee Crystals|)"
+    "requires": "|Has Screwdriver| and (|Has Koopa Shell| or {medium_logic()} or |Bee Crystals|) and |Has Swim|"
   },
   "Sea Slide 3 - Big Tree and Clouds": {
     "connects_to": [],
-    "requires": "|Has Bee| and (|Can Break Crates| or |Has Koopa Shell|)"
+    "requires": "|Has Bee| and (|Can Break Crates| or |Has Koopa Shell|) and (|Has Swim| or (|Has Long Jump| and {medium_logic()} and |Can Break Crates|) or (|Has Air Spin| and {hard_logic()}))"
   },
   "Sea Slide C - Ocean Ring": {
     "connects_to": [],
@@ -2313,7 +2330,7 @@
   },
   "Sea Slide S - Satellite": {
     "connects_to": [],
-    "requires": "|Has Cannon Permit|"
+    "requires": "|Has Cannon Permit| and (|Has Swim| or ((|Has Long Jump| or (|Has Air Spin| and {hard_logic()})) and |Bee Crystals| and {medium_logic()}))"
   },
   "Toy Time Galaxy": {
     "connects_to": [
@@ -2352,7 +2369,7 @@
   },
   "Toy Time 1 - Bonus Room": {
     "connects_to": [],
-    "requires": "(((|Has Air Spin| and {medium_logic()}) or ({hard_logic()} and |Has Ground Spin|)) and (|Jump Height 5| or |Can Wall Spin| or (|Can Back or Sideflip| and {medium_logic()}))) or |Has Spring|"
+    "requires": "(((|Has Air Spin| and {medium_logic()}) or ({hard_logic()} and |Has Ground Spin|)) and ((|Jump Height 5| and (|Has Air Spin| or |Has Ledge Grab)) or |Can Wall Spin| or (|Can Back or Sideflip| and {medium_logic()}))) or |Has Spring|"
   },
   "Toy Time 1 - Conveyors Top": {
     "connects_to": [
@@ -2460,13 +2477,13 @@
     "connects_to": [
       "Toy Time 3 - Candle Cake"
     ],
-    "requires": ""
+    "requires": "|Has Climb| or (|Has Wall Jump| and (({hard_logic()} and |Can Back or Sideflip|) or ({medium_logic()} and |Has Air Spin|)))"
   },
   "Toy Time 3 - Candle Cake": {
     "connects_to": [
       "Toy Time 3 - Boss"
     ],
-    "requires": "|Has Cannon Permit|"
+    "requires": "|Has Cannon Permit| and (|Has Climb| or |Has Wall Jump|)"
   },
   "Toy Time 3 - Boss": {
     "connects_to": [],
@@ -2516,7 +2533,7 @@
     "connects_to": [
       "Bonefin - Arena w. Shell"
     ],
-    "requires": ""
+    "requires": "|Has Swim|"
   },
   "Bonefin - Arena w. Shell": {
     "connects_to": [],
@@ -3195,7 +3212,7 @@
     "connects_to": [
       "Melty Molten 3 - Lava Platforms"
     ],
-    "requires": ""
+    "requires": "|Has Ground Spin| or |Has Starbit Shooting|"
   },
   "Melty Molten 3 - Lava Platforms": {
     "connects_to": [

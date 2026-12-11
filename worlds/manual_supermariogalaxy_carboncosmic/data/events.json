@@ -36,6 +36,30 @@
     "requires": "{OptOne(|Long Jump|)}"
   },
   {
+    "name": "Has Ledge Grab",
+    "requires": "{OptOne(Ledge Grab)}"
+  },
+  {
+    "name": "Has Swim",
+    "requires": "{OptOne(Swim)}"
+  },
+  {
+    "name": "Has Climb",
+    "requires": "{OptOne(Climb)}"
+  },
+  {
+    "name": "Has Starbit Shooting",
+    "requires": "{OptOne(Starbit Shooting)}"
+  },
+  {
+    "name": "Has Swim",
+    "requires": "{OptAll(|Swim| and |Progressive Swim|)}"
+  },
+  {
+    "name": "Has Swim Spin",
+    "requires": "{OptAll(|Swim| and |Progressive Swim:2|)}"
+  },
+  {
     "name": "Can Long Spin",
     "requires": "|Has Long Jump| and |Has Air Spin|"
   },
@@ -114,10 +138,6 @@
   {
     "name": "Has Koopa Shell",
     "requires": "{OptOne(|Koopa Shell|)}"
-  },
-  {
-    "name": "Has Bob-ombs",
-    "requires": "{OptOne(|Bob-ombs|)}"
   },
   {
     "name": "Has Pull Stars",
@@ -226,7 +246,7 @@
   },
   {
     "name": "Gold Leaf 3 - Left Ledge Bee Mushroom",
-    "requires": "(|Has Wall Jump| or |Jump Height 2|) and |Has Bee|"
+    "requires": "(|Has Wall Jump| or |Jump Height 3| or (|Jump Height 2| and |Has Ledge Grab|)) and |Has Bee|"
   },
   {
     "name": "Gold Leaf 3 - Can Reach Pond Ledge",

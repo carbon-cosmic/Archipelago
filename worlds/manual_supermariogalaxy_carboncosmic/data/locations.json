@@ -41,7 +41,7 @@
   },
   {
     "name": "Comet Observatory - Top Spire 1-Up",
-    "requires": "|Red Crystals|",
+    "requires": "|Red Crystals| and |Has Air Spin|",
     "region": "Comet Observatory",
     "category": [
       "Rosalina's Observatory",
@@ -71,7 +71,7 @@
   },
   {
     "name": "Comet Observatory - 1-Up Below the Gate",
-    "requires": "|Red Crystals|",
+    "requires": "|Red Crystals| and |Has Air Spin|",
     "region": "Comet Observatory",
     "category": [
       "Rosalina's Observatory",
@@ -101,7 +101,7 @@
   },
   {
   "name": "Gateway's Purple Coins",
-  "requires": "{needs_purple_coins(Gateway)} and |Has Red Star|",
+  "requires": "{needs_purple_coins(Gateway)} and |Has Red Star| and |Has Air Spin|",
   "region": "Gateway P - In Air",
   "category": [
     "Gateway",
@@ -301,7 +301,7 @@
   },
   {
     "name": "Good Egg 3 - Airship Crate Life Mushroom",
-    "requires": "|Has Ground Spin|",
+    "requires": "|Can Break Crates|",
     "region": "Good Egg 3 - Fleet Planets",
     "category": [
       "Terrace",
@@ -511,7 +511,7 @@
 },
   {
     "name": "Luigi in the Honeyhive Kingdom",
-    "requires": "|Honeyhive Luigi Letter|",
+    "requires": "|Honeyhive Luigi Letter| and (|Has Starbit Shooting| or |Has Air Spin| or |Has Bee|)",
     "region": "Honeyhive 1 - Pond Ledge",
     "category": [
       "Terrace",
@@ -1111,7 +1111,7 @@
   },
   {
     "name": "Passing the Swim Test",
-    "requires": "|Has Koopa Shell| and (|Has Ground Spin| or {medium_logic()})",
+    "requires": "|Has Koopa Shell| and (|Has Swim Spin| or {medium_logic()})",
     "region": "Beach Bowl 2 - Underwater",
     "category": [
       "Kitchen",
@@ -1191,7 +1191,7 @@
   },
   {
   "name": "Beachcombing for Purple Coins",
-  "requires": "{needs_purple_coins(Beach Bowl)} and |Spring Crystals|",
+  "requires": "{needs_purple_coins(Beach Bowl)} and |Has Swim| and |Spring Crystals|",
   "region": "Beach Bowl P - Ocean",
   "category": [
     "Kitchen",
@@ -1230,7 +1230,7 @@
     "sort-key": "row-05-017"
   },
   {
-    "name": "Bubble Breeze First Area Fan ? Coin",
+    "name": "Bubble Breeze - First Area Fan ? Coin",
     "requires": "",
     "region": "Bubble Breeze - Start Swamp",
     "category": [
@@ -1240,7 +1240,7 @@
     "sort-key": "row-05-018"
   },
   {
-    "name": "Bubble Breeze First Area Left ? Coin",
+    "name": "Bubble Breeze - First Area Left ? Coin",
     "requires": "",
     "region": "Bubble Breeze - Start Swamp",
     "category": [
@@ -1250,7 +1250,7 @@
     "sort-key": "row-05-019"
   },
   {
-    "name": "Bubble Breeze Final Area Wooden Circle ? Coin",
+    "name": "Bubble Breeze - Final Area Wooden Circle ? Coin",
     "requires": "",
     "region": "Bubble Breeze - End Swamp",
     "category": [
@@ -1260,7 +1260,7 @@
     "sort-key": "row-05-020"
   },
   {
-    "name": "Bubble Breeze Final Area Fan ? Coin",
+    "name": "Bubble Breeze - Final Area Fan ? Coin",
     "requires": "",
     "region": "Bubble Breeze - End Swamp",
     "category": [
@@ -1270,7 +1270,7 @@
     "sort-key": "row-05-021"
   },
   {
-    "name": "Bubble Breeze Final Area 1-Up",
+    "name": "Bubble Breeze - Final Area 1-Up",
     "requires": "",
     "region": "Bubble Breeze - End Swamp",
     "category": [
@@ -1280,7 +1280,7 @@
     "sort-key": "row-05-022"
   },
   {
-    "name": "Bubble Breeze Final Area Mines ? Coin",
+    "name": "Bubble Breeze - Final Area Mines ? Coin",
     "requires": "",
     "region": "Bubble Breeze - End Swamp",
     "category": [
@@ -1421,7 +1421,7 @@
   },
   {
     "name": "Matter Splatter Mansion",
-    "requires": "",
+    "requires": "|Has Ledge Grab| or |Jump Height 2|",
     "region": "Ghostly S - Matter Splatter",
     "category": [
       "Kitchen",
@@ -1451,7 +1451,7 @@
   },
   {
     "name": "Ghostly S - 1-Up Behind Door",
-    "requires": "",
+    "requires": "|Has Ledge Grab| or |Jump Height 2|",
     "region": "Ghostly S - Matter Splatter",
     "category": [
       "Kitchen",
@@ -1651,7 +1651,7 @@
   },
   {
     "name": "The Dirty Tricks of Major Burrows",
-    "requires": "",
+    "requires": "|Has Ground Pound| and |Has Ground Spin|",
     "region": "Gusty Garden 2 - Major Burrows",
     "category": [
       "Bedroom",
@@ -1771,7 +1771,7 @@
   },
   {
     "name": "Gusty Garden's Gravity Scramble",
-    "requires": "",
+    "requires": "|Jump Height 2| or |Has Ledge Grab| or {hard_logic()}",
     "region": "Gusty Garden 3 - Gravity Scramble Main",
     "category": [
       "Bedroom",
@@ -1861,7 +1861,7 @@
   },
   {
   "name": "Purple Coins on the Puzzle Cube",
-  "requires": "{needs_purple_coins(Gusty Garden)}",
+  "requires": "{needs_purple_coins(Gusty Garden)} and (|Has Ledge Grab| or |Jump Height 3| or {medium_logic()})",
   "region": "Gusty Garden P - Puzzle Cube",
   "category": [
     "Bedroom",
@@ -2051,7 +2051,7 @@
   },
   {
     "name": "Freezeflame 3 - Split Planet Fire 1-Up",
-    "requires": "|Can Wall Spin| or (|Jump Height 5| and |Has Air Spin|)",
+    "requires": "|Can Wall Spin| or (|Jump Height 5| and |Has Air Spin| and |Has Ledge Grab|)",
     "region": "Freezeflame 3 - Split Planet Fire",
     "category": [
       "Bedroom",
@@ -2241,7 +2241,7 @@
   },
   {
     "name": "Blasting through the Sand",
-    "requires": "|Has Ground Pound|",
+    "requires": "|Has Ground Pound| and (|Jump Height 2| or |Has Ledge Grab|)",
     "region": "Dusty Dune 2 - Blue Side",
     "category": [
       "Bedroom",
@@ -2321,7 +2321,7 @@
   },
   {
     "name": "Dusty Dune 2 - 1-Up On Top Of Thwomp",
-    "requires": "|Can Wall Spin| or |Narrow Jump 5| or ({hard_logic()} and |Has Tornado Soaring|)",
+    "requires": "|Can Wall Spin| or (|Narrow Jump 5| and |Has Ledge Grab|)",
     "region": "Dusty Dune 2 - Orange Side",
     "category": [
       "Bedroom",
@@ -2401,7 +2401,7 @@
   },
   {
     "name": "Sandblast Speed Run",
-    "requires": "|Has Ground Pound|",
+    "requires": "|Has Ground Pound| and (|Jump Height 2| or |Has Ledge Grab|)",
     "region": "Dusty Dune C - Blue Side",
     "category": [
       "Bedroom",
@@ -2761,7 +2761,7 @@
   },
   {
     "name": "Going after Guppy",
-    "requires": "|Has Koopa Shell| or (|Has Ground Spin| and {medium_logic()})",
+    "requires": "|Has Koopa Shell| or (|Has Swim Spin| and {medium_logic()})",
     "region": "Sea Slide 1 - Ocean Ring",
     "category": [
       "Engine Room",
@@ -2781,7 +2781,7 @@
   },
   {
     "name": "Faster Than a Speeding Penguin",
-    "requires": "(|Has Koopa Shell| and (|Has Ground Spin| or {medium_logic()})) or (|Has Ground Spin| and {hard_logic()})",
+    "requires": "(|Has Koopa Shell| and (|Has Swim Spin| or {medium_logic()})) or (|Has Swim Spin| and {hard_logic()})",
     "region": "Sea Slide 2 - Ocean Ring",
     "category": [
       "Engine Room",
@@ -2792,7 +2792,7 @@
   {
     "name": "The Silver Stars of Sea Slide",
     "requires": "|Sea Slide 3 - Can Reach Starshroom Silver| and |Sea Slide 3 - Can Reach Center| and |Sea Slide 3 - Can Reach Tree Silver|",
-    "region": "Sea Slide 3 - Ocean Ring",
+    "region": "Sea Slide 3 - Ocean Ring Start",
     "category": [
       "Engine Room",
       "Power Stars"
@@ -2931,7 +2931,7 @@
   },
   {
     "name": "Toy Time 1 - Next to Secret Train 1-Up",
-    "requires": "|Has Spring| or (|Can Back or Sideflip| and {medium_logic()}) or |Jump Height 5| or |Can Wall Spin|",
+    "requires": "|Has Spring| or (|Can Back or Sideflip| and {medium_logic()}) or (|Jump Height 5| and (|Has Air Spin| or |Has Ledge Grab)) or |Can Wall Spin|",
     "region": "Toy Time 1 - Conveyors Middle",
     "category": [
       "Engine Room",
@@ -3110,7 +3110,7 @@
     "sort-key": "row-07-051"
   },
   {
-    "name": "Bonefin - Boss Fight Life Mushroom",
+    "name": "Bonefin - Life Mushroom in Breakable Column",
     "requires": "",
     "region": "Bonefin - Arena w. Shell",
     "category": [
@@ -3361,7 +3361,7 @@
   },
   {
     "name": "Dreadnought 1 - 1-Up In Cage Below Wall Jumps",
-    "requires": "|Has Bob-ombs|",
+    "requires": "",
     "region": "Dreadnought 1 - Rising Wall Jumps",
     "category": [
       "Garden",
@@ -3391,7 +3391,7 @@
   },
   {
     "name": "Dreadnought 2 - 1-Up Caged at Start",
-    "requires": "|Has Bob-ombs|",
+    "requires": "",
     "region": "Dreadnought 2 - Chain Chomps",
     "category": [
       "Garden",
@@ -3531,7 +3531,7 @@
   },
   {
     "name": "Dreadnought's Garbage Dump",
-    "requires": "|Has Bob-ombs|",
+    "requires": "",
     "region": "Dreadnought S - Ammo Depot",
     "category": [
       "Garden",

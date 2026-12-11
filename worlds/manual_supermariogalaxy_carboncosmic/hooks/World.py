@@ -49,6 +49,7 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
     This is the earliest hook called during generation, before anything else is done.
     Use it to check or modify incompatible options, or to set up variables for later use.
     """
+    world.options.purple_coinsanity.value = False #Disabled because purple coinsanity is broken with new additions
     if world.options.comet_randomization.value == 2:
         world.options.prankster_type_toggle.value = True
     if not world.options.purple_coinsanity:
@@ -199,11 +200,14 @@ def before_create_items_filler(item_pool: list, world: World, multiworld: MultiW
     if not progressive_movement_value and movement_randomization_value != 0:
         movement_items_to_remove.append("Progressive Triple Jump")
         movement_items_to_remove.append("Progressive Triple Jump")
+        movement_items_to_remove.append("Progressive Swim")
+        movement_items_to_remove.append("Progressive Swim")
         if movement_randomization_value == 2:
             movement_items_to_remove.append("Progressive Spin")
             movement_items_to_remove.append("Progressive Spin")
     elif progressive_movement_value == True and movement_randomization_value != 0:
         movement_items_to_remove.append("Triple Jump")
+        movement_items_to_remove.append("Swim")
         if movement_randomization_value == 2:
             movement_items_to_remove.append("Spin")
 
