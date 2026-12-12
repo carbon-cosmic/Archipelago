@@ -2694,7 +2694,7 @@
       "Deep Dark 1 - Cavern Ship",
       "Deep Dark - Ship ? Coin"
     ],
-    "requires": "|Has Ground Spin|"
+    "requires": "|Has Swim Spin|"
   },
   "Deep Dark 1 - Cavern Ship": {
     "connects_to": [],
@@ -2719,7 +2719,7 @@
       "Deep Dark 2 - Octoguy Planet",
       "Deep Dark 2 - Lake Cliffs Upper"
     ],
-    "requires": "|Has Ground Spin| or |Has Koopa Shell| or (|Has Ground Pound| and |Jump Height 3|)"
+    "requires": "|Has Ground Spin| or (|Has Koopa Shell| and |Has Swim|) or (|Has Ground Pound| and |Jump Height 3|)"
   },
   "Deep Dark 2 - Octoguy Planet": {
     "connects_to": [
@@ -2750,8 +2750,8 @@
     ],
     "requires": "",
     "entrance_requires": {
-      "Deep Dark 2 - Underground Lake": "|Can Wall Spin| and {hard_logic()}",
-      "Deep Dark 2 - Lake w. Ice Flower": "|Has Ice|",
+      "Deep Dark 2 - Underground Lake": "|Can Wall Spin| and |Has Swim| and ((|Has Climb| and {medium_logic()}) or {hard_logic()})",
+      "Deep Dark 2 - Lake w. Ice Flower": "|Has Ice| and |Has Climb|",
       "Deep Dark 2 - Lake Cliffs Upper": ""
     },
     "exit_requires": {
@@ -2760,21 +2760,32 @@
   },
   "Deep Dark 2 - Lake Cliffs Upper": {
     "connects_to": [
-      "Deep Dark 2 - Cheep Cheep Planet",
+      "Deep Dark 2 - Lake Cliffs Top Intermediate",
       "Deep Dark - Bonus Room",
       "Deep Dark 2 - Lake Cliffs Lower"
     ],
     "requires": "",
     "entrance_requires": {
       "Deep Dark 2 - Beach w. Cannon": "|Has Cannon Permit| and {medium_logic()}",
-      "Deep Dark 2 - Lake Cliffs Lower": ""
+      "Deep Dark 2 - Lake Cliffs Lower": "|Has Climb| or |Narrow Jump 3|"
     }
+  },
+  "Deep Dark 2 - Lake Cliffs Top Intermediate": {
+    "connects_to": [
+      "Deep Dark 2 - Cheep Cheep Planet"
+    ],
+    "requires": "(|Has Backflip| and {medium_logic()}) or |Has Sideflip| or (|Has Air Spin| and |Has Ledge Grab|) or |Has Wall Jump| or {hard_logic()} or (|Deep Dark 2 - Cannon Access| and {medium_logic()})"
+
   },
   "Deep Dark 2 - Cheep Cheep Planet": {
     "connects_to": [
       "Deep Dark 2 - Watermelon Planet"
     ],
-    "requires": "|Jump Height 3| or |Has Wall Jump| or {hard_logic()}"
+    "requires": "",
+    "entrance_requires": {
+      "Deep Dark 2 - Lake Cliffs Lower": "|Has Wall Spin| and {medium_logic()} and (|Has Climb| or ({medium_logic()} and |Narrow Jump 3|)) and (|Has Long Jump| or |Has Air Spin| or |Has Climb|))",
+      "Deep Dark 2 - Lake Cliffs Top Intermediate": "(|Can Back or Sideflip| and |Can Wall Spin|) or |Has Climb|"
+    }
   },
   "Deep Dark 2 - Watermelon Planet": {
     "connects_to": [],
@@ -2790,7 +2801,7 @@
     "connects_to": [
       "Deep Dark S - Boo Box"
     ],
-    "requires": ""
+    "requires": "|Has Swim|"
   },
   "Deep Dark C - Cavern Beach": {
     "connects_to": [
@@ -2818,7 +2829,7 @@
   },
   "Deep Dark P - Around the Ship": {
     "connects_to": [],
-    "requires": ""
+    "requires": "|Has Swim|"
   },
   "Deep Dark P - Behind Start": {
     "connects_to": [],
@@ -2836,7 +2847,7 @@
   },
   "Deep Dark S - Boo Box": {
     "connects_to": [],
-    "requires": "|Has Koopa Shell|"
+    "requires": "|Has Koopa Shell| and |Has Swim|"
   },
   "Deep Dark - Starshroom 1-Up": {
     "connects_to": [],
@@ -2844,11 +2855,15 @@
   },
   "Deep Dark - Bonus Room": {
     "connects_to": [],
-    "requires": ""
+    "requires": "",
+    "entrance_requires": {
+      "Deep Dark 1 - Beach": "",
+      "Deep Dark 2 - Lake Cliffs Upper": "|Deep Dark 2 - Cannon Access| or (|Has Backflip| and {medium_logic()}) or |Has Sideflip| or (|Has Air Spin| and |Has Ledge Grab|) or |Has Wall Jump| or {hard_logic()}"
+    }
   },
   "Deep Dark - Ship ? Coin": {
     "connects_to": [],
-    "requires": ""
+    "requires": "|Has Swim|"
   },
   "Dreadnought Galaxy": {
     "connects_to": [
@@ -2903,7 +2918,7 @@
   },
   "Dreadnought 1 - Water Spotlights": {
     "connects_to": [],
-    "requires": ""
+    "requires": "|Has Wall Jump|"
   },
   "Dreadnought 2 - Chain Chomps": {
     "connects_to": [
@@ -2938,7 +2953,7 @@
     "connects_to": [
       "Dreadnought 3 - Pull Stars"
     ],
-    "requires": "|Has Ground Spin|"
+    "requires": "|Has Ground Spin| or (|Has Starbit Shooting| and {hard_logic()})"
   },
   "Dreadnought 3 - Pull Stars": {
     "connects_to": [
@@ -2972,7 +2987,7 @@
     "connects_to": [
       "Dreadnought C - Pull Stars"
     ],
-    "requires": "|Has Ground Spin|"
+    "requires": "|Has Ground Spin| or (|Has Starbit Shooting| and {hard_logic()})"
   },
   "Dreadnought C - Pull Stars": {
     "connects_to": [
@@ -3000,7 +3015,7 @@
     "connects_to": [
       "Dreadnought P - End"
     ],
-    "requires": "|Jump Height 2|"
+    "requires": "|Jump Height 3| or (|Has Ledge Grab| and |Has Double Jump|)"
   },
   "Dreadnought P - End": {
     "connects_to": [],
@@ -3078,7 +3093,7 @@
     ],
     "requires": "",
     "entrance_requires": {
-      "Melty Molten 1 - Volcano Side Wall": "|Has Air Spin| or (|Has Backflip| and {hard_logic()})",
+      "Melty Molten 1 - Volcano Side Wall": "|Narrow Jump 5| or (|Has Backflip| and {hard_logic()}) or (|Has Air Spin| and |Has Ledge Grab|) or |Has Wall Spin|",
       "Melty Molten 1 - Volcano Front Wall": "|Has Ground Pound| and |Has Wall Jump|"
     }
   },
@@ -3161,7 +3176,7 @@
     "connects_to": [
       "Melty Molten 2 - Bullet Bill Planet"
     ],
-    "requires": ""
+    "requires": "|Jump Height 3| or (|Jump Height 2| and {medium_logic()}) or |Has Ledge Grab|"
   },
   "Melty Molten 2 - Bullet Bill Planet": {
     "connects_to": [
@@ -3173,7 +3188,7 @@
     "connects_to": [
       "Melty Molten 2 - Star Ball Section"
     ],
-    "requires": ""
+    "requires": "|Has Starbit Shooting| or |Has Ground Spin| or {medium_logic()}"
   },
   "Melty Molten 2 - Star Ball Section": {
     "connects_to": [],
@@ -3205,7 +3220,7 @@
     "requires": "",
     "entrance_requires": {
       "Melty Molten 3 - Volcano Front Wall": "|Has Ground Pound| and |Has Wall Jump|",
-      "Melty Molten 3 - Volcano Side Wall": "|Jump Height 2| or |Has Wall Jump| or {hard_logic()}"
+      "Melty Molten 3 - Volcano Side Wall": "|Jump Height 3| or |Has Wall Jump| or {hard_logic()} or (|Jump Height 2| and |Has Ledge Grab|)"
     }
   },
   "Melty Molten 3 - Rotating Platforms": {
@@ -3218,15 +3233,11 @@
     "connects_to": [
       "Melty Molten 3 - Boss Planet"
     ],
-    "requires": ""
+    "requires": "|Jump Height 3| or {medium_logic()}"
   },
   "Melty Molten 3 - Boss Planet": {
     "connects_to": [],
     "requires": ""
-  },
-  "Melty Molten S - Lava Tide": {
-    "connects_to": [],
-    "requires": "(|Has Ground Spin| and |Has Ground Pound|) or {hard_logic()}"
   },
   "Melty Molten C - Volcano Planet": {
     "connects_to": [
@@ -3253,7 +3264,7 @@
     ],
     "requires": "",
     "entrance_requires": {
-      "Melty Molten C - Volcano Side Wall": "|Has Air Spin| or (|Has Backflip| and {hard_logic()})",
+      "Melty Molten C - Volcano Side Wall": "|Narrow Jump 5| or (|Has Backflip| and {hard_logic()}) or (|Has Air Spin| and |Has Ledge Grab|) or |Has Wall Spin|",
       "Melty Molten C - Volcano Front Wall": "|Has Ground Pound| and |Has Wall Jump|"
     }
   },
@@ -3338,7 +3349,7 @@
       "Melty Molten P - Wall Top": ""
     },
     "exit_requires": {
-      "Melty Molten P - Wall Top": "|Has Air Spin| or (|Has Backflip| and {hard_logic()})"
+      "Melty Molten P - Wall Top": "|Narrow Jump 5| or (|Has Backflip| and {hard_logic()}) or (|Has Air Spin| and |Has Ledge Grab|) or |Has Wall Spin|"
     }
   },
   "Melty Molten P - Wall Top": {
@@ -3357,6 +3368,10 @@
   "Melty Molten P - Volcano Interior": {
     "connects_to": [],
     "requires": ""
+  },
+  "Melty Molten S - Lava Tide": {
+    "connects_to": [],
+    "requires": "(|Has Ground Spin| and |Has Ground Pound|) or {hard_logic()}"
   },
   "Snow Cap Galaxy": {
     "connects_to": [

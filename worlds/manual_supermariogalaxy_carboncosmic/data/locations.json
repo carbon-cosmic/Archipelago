@@ -691,7 +691,7 @@
   },
   {
     "name": "Rolling in the Clouds",
-    "requires": "",
+    "requires": "|Has Climb| or |Jump Height 6|",
     "region": "Rolling Green - Main Planet",
     "category": [
       "Fountain",
@@ -2601,7 +2601,7 @@
   },
   {
     "name": "Star Bunnies on the Hunt",
-    "requires": "|Has Ground Pound| or {hard_logic()}",
+    "requires": "|Has Ground Pound| or (|Has Starbit Shooting| and {hard_logic()})",
     "region": "Gold Leaf 1 - Wooden Planet",
     "category": [
       "Engine Room",
@@ -3191,7 +3191,7 @@
   },
   {
     "name": "Deep Dark 1 - Underwater Chest 1-Up",
-    "requires": "|Has Koopa Shell|",
+    "requires": "|Has Koopa Shell| and |Has Swim|",
     "region": "Deep Dark 1 - Beach",
     "category": [
       "Garden",
@@ -3201,7 +3201,7 @@
   },
   {
     "name": "Deep Dark 1 - Blue Crabber 1-Up",
-    "requires": "|Has Ground Spin| or |Has Koopa Shell|",
+    "requires": "|Has Ground Spin| or (|Has Koopa Shell| and |Has Swim|)",
     "region": "Deep Dark 1 - Beach",
     "category": [
       "Garden",
@@ -3221,7 +3221,7 @@
   },
   {
   "name": "Deep Dark 1 - ? Coin Under Ghost Ship",
-  "requires": "",
+  "requires": "|Has Swim|",
   "region": "Deep Dark - Ship ? Coin",
   "category": [
     "Garden",
@@ -3241,7 +3241,7 @@
   },
   {
     "name": "Deep Dark 2 - Lake Bottom Gringill 1-Up",
-    "requires": "|Has Koopa Shell|",
+    "requires": "(|Has Koopa Shell| and |Has Swim|)",
     "region": "Deep Dark 2 - Underground Lake",
     "category": [
       "Garden",
@@ -3311,7 +3311,7 @@
   },
   {
   "name": "Plunder the Purple Coins",
-  "requires": "{needs_purple_coins(Deep Dark)} and |Can Wall Spin| and |Has Long Jump| and (|Jump Height 4| or {medium_logic()})",
+  "requires": "{needs_purple_coins(Deep Dark)} and |Can Wall Spin| and |Has Long Jump| and (|Jump Height 4| or {medium_logic()}) and |Has Swim|",
   "region": "Deep Dark P - Cavern Beach",
   "category": [
     "Garden",
@@ -3370,7 +3370,7 @@
     "sort-key": "row-08-019"
   },
   {
-    "name": "Dreadnought 1 1-Up Next to Star",
+    "name": "Dreadnought 1 - 1-Up Next to Star",
     "requires": "",
     "region": "Dreadnought 1 - Water Spotlights",
     "category": [
@@ -3401,7 +3401,7 @@
   },
   {
     "name": "Dreadnought 2 - 1-Up Over Thwomp",
-    "requires": "|Jump Height 2|",
+    "requires": "|Narrow Jump 3| or (|Has Ledge Grab| and |Has Double Jump|)",
     "region": "Dreadnought 2 - Cannons",
     "category": [
       "Garden",
@@ -3411,7 +3411,7 @@
   },
   {
     "name": "Revenge of the Topman Tribe",
-    "requires": "",
+    "requires": "|Has Ground Spin|",
     "region": "Dreadnought 3 - Topmaniac UFO",
     "category": [
       "Garden",
@@ -3421,7 +3421,8 @@
   },
   {
     "name": "Dreadnought 3 - Pillar 1-Up",
-    "requires": "|Has Air Spin| or (|Has Sideflip| and {medium_logic()}) or (|Has Backflip| and {hard_logic()}) or |Has Triple Jump|",
+    "requires": "|Has Air Spin| or (|Has Sideflip| and {medium_logic()} and |Has Ledge Grab) or |Has Triple Jump|",
+    "other possible way that's too difficult": "(|Has Backflip| and {hard_logic()} and |Has Ledge Grab|)",
     "region": "Dreadnought 3 - Pillars Planet",
     "category": [
       "Garden",
@@ -3551,7 +3552,7 @@
   },
   {
     "name": "Matter Splatter Left Start Pillar 1-Up",
-    "requires": "|Has Wall Jump| or |Narrow Jump 5| or (|Has Triple Jump| and {medium_logic()})",
+    "requires": "|Has Wall Jump| or |Narrow Jump 5| or (|Has Triple Jump| and {medium_logic()} and |Has Ledge Grab|)",
     "region": "Matter Splatter - Start",
     "category": [
       "Garden",
@@ -3561,7 +3562,7 @@
   },
   {
     "name": "Matter Splatter - Spring Mushroom Start ? Coin",
-    "requires": "|Spring Crystals| or (|Narrow Jump 5|?)",
+    "requires": "|Spring Crystals| or (|Narrow Jump 5|)",
     "region": "Matter Splatter - Spring Mushroom Start",
     "category": [
       "Garden",
@@ -3671,7 +3672,7 @@
   },
   {
     "name": "Though the Meteor Storm",
-    "requires": "",
+    "requires": "|Has Climb| or |Jump Height 6|",
     "region": "Melty Molten 2 - Star Ball Section",
     "category": [
       "Garden",
@@ -3731,7 +3732,7 @@
   },
   {
     "name": "Melty Molten 3 - 1-Up Above Brick Block",
-    "requires": "|Jump Height 3| or (|Jump Height 2| and {hard_logic()})",
+    "requires": "|Jump Height 3| or (|Jump Height 2| and {hard_logic()} and |Has Ledge Grab|)",
     "region": "Melty Molten 3 - Volcano Planet",
     "category": [
       "Garden",
@@ -3771,7 +3772,7 @@
   },
   {
   "name": "Red-Hot Purple Coins",
-  "requires": "{needs_purple_coins(Melty Molten)} and (|Has Wall Jump| or |Has Air Spin| or |Has Sideflip| or {medium_logic()}) and (|Jump Height 3| or (|Has Double Jump| and {hard_logic()}))",
+  "requires": "{needs_purple_coins(Melty Molten)} and (|Has Wall Jump| or |Has Air Spin| or |Has Sideflip| or {medium_logic()}) and (|Jump Height 3| or (|Has Double Jump| and {hard_logic()} and |Has Ledge Grab|))",
   "region": "Melty Molten P - Wall Top",
   "category": [
     "Garden",
@@ -3801,7 +3802,7 @@
   },
   {
     "name": "Burning Tide",
-    "requires": "",
+    "requires": "|Has Climb|",
     "region": "Melty Molten S - Lava Tide",
     "category": [
       "Garden",
@@ -3811,7 +3812,7 @@
   },
   {
     "name": "Melty Molten Secret ? Block Life Mushroom",
-    "requires": "|Jump Height 2|",
+    "requires": "|Jump Height 3| or (|Jump Height 2| and |Has Ledge Grab| and {medium_logic()})",
     "region": "Melty Molten S - Lava Tide",
     "category": [
       "Garden",
@@ -3831,7 +3832,7 @@
   },
   {
     "name": "Gizmos, Gears, and Gadgets",
-    "requires": "",
+    "requires": "|Has Climb| or |Jump Height 6|",
     "region": "Rolling Gizmo - Final",
     "category": [
       "Planet of Trials",
@@ -4111,7 +4112,7 @@
   },
   {
     "name": "Galaxy Reactor - Ice Planet Right 1-Up",
-    "requires": "|Jump Height 3|?",
+    "requires": "|Jump Height 3|",
     "region": "Galaxy Reactor - Ice Planet",
     "category": [
       "Bowser's Galaxy Reactor",
@@ -4179,6 +4180,8 @@
     ],
     "sort-key": "row-09-024"
   },
+
+
   {
     "name": "Good Egg - Pear Planet Purple Coin #1",
     "requires": "",

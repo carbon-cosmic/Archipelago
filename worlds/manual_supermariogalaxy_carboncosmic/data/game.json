@@ -1,6 +1,6 @@
 {
   "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.game.schema.json",
-  "game": "SuperMarioGalaxy",
+  "game": "smgalaxy",
   "creator": "carboncosmic",
   "filler_item_name": "Star Bit",
   "starting_items": [

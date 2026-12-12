@@ -267,5 +267,10 @@
     "name": "Sea Slide 3 - Can Reach Tree Silver",
     "requires": "",
     "region": "Sea Slide 3 - Big Tree and Clouds"
+  },
+  {
+    "name": "Deep Dark 2 - Cannon Access",
+    "requires": "|Has Cannon Permit|",
+    "region": "Deep Dark 2 - Beach w. Cannon"
   }
 ]

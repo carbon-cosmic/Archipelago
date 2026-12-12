@@ -50,6 +50,7 @@ def before_generate_early(world: World, multiworld: MultiWorld, player: int) -> 
     Use it to check or modify incompatible options, or to set up variables for later use.
     """
     world.options.purple_coinsanity.value = False #Disabled because purple coinsanity is broken with new additions
+    #Leaving this stuff here in case we want to add it back later
     if world.options.comet_randomization.value == 2:
         world.options.prankster_type_toggle.value = True
     if not world.options.purple_coinsanity:
@@ -190,9 +191,10 @@ def before_create_items_filler(item_pool: list, world: World, multiworld: MultiW
     movement_randomization_value = world.options.movement_randomization.value
     progressive_movement_value = world.options.progressive_movement.value
     if movement_randomization_value == 0:
-        movement_items_to_remove = ["Backflip", "Sideflip", "Long Jump", "Wall Jump", "Ground Pound", "Spin",
-                                    "Progressive Spin", "Progressive Spin", "Triple Jump", "Progressive Triple Jump",
-                                    "Progressive Triple Jump"]
+        movement_items_to_remove = ["Backflip", "Sideflip", "Long Jump", "Wall Jump", "Ground Pound", "Climb",
+                                    "Starbit Shooting", "Ledge Grab", "Spin", "Progressive Spin", "Progressive Spin",
+                                    "Triple Jump", "Progressive Triple Jump","Progressive Triple Jump", "Swim",
+                                    "Progressive Swim", "Progressive Swim"]
     elif movement_randomization_value == 1:
         movement_items_to_remove = ["Spin", "Progressive Spin"]
         if not progressive_movement_value:
