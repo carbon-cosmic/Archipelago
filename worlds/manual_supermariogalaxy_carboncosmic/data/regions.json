@@ -271,7 +271,7 @@
     "requires": "",
     "exit_requires": {
       "Honeyhive 1 - Pond Ledge": "(|Has Air Spin| and {medium_logic()}) or (|Has Ground Spin| and {hard_logic()}) or |Has Bee|",
-      "Honeyhive 1 - Behind the Waterfall": "|Can Wall Spin| or |Has Triple Jump| or |Has Bee| or |Narrow Jump 5| or |Can Long Spin| or (hard_logic() and |Has Ledge Grab|)",
+      "Honeyhive 1 - Behind the Waterfall": "|Can Wall Spin| or |Has Triple Jump| or |Has Bee| or |Narrow Jump 5| or |Can Long Spin| or ({hard_logic()} and |Has Ledge Grab|)",
       "Honeyhive 1 - Right Ledge": "|Has Wall Jump|"
     }
   },
@@ -1211,13 +1211,13 @@
     "connects_to": [
       "Buoy Base - Tower Top"
     ],
-    "requires": "|Has Screwdriver| or |Jump Height 5| or |Has Sideflip| or (|Has Air Spin| and {medium_logic()}) or ((hard_logic() or |Jump Height 4|) and |Has Ledge Grab)"
+    "requires": "|Has Screwdriver| or |Jump Height 5| or |Has Sideflip| or (|Has Air Spin| and {medium_logic()}) or (({hard_logic()} or |Jump Height 4|) and |Has Ledge Grab|)"
   },
   "Buoy Base - Tower Top": {
     "connects_to": [
       "Buoy Base - Pokeball Planet"
     ],
-    "requires": "(|Has Sideflip| or |Has Air Spin| or |Has Ledge Grab| or |Has Screwdriver|) and (|Jump Height 4| or |Has Screwdriver| or (|Has Backflip| and {medium_logic()}) or (|Has Ledge Grab| and (|Can Sideflip| or |Can Air Spin|)))"
+    "requires": "(|Has Sideflip| or |Has Air Spin| or |Has Ledge Grab| or |Has Screwdriver|) and (|Jump Height 4| or |Has Screwdriver| or (|Has Backflip| and {medium_logic()}) or (|Has Ledge Grab| and (|Has Sideflip| or |Has Air Spin|)))"
   },
   "Buoy Base - Pokeball Planet": {
     "connects_to": [],
@@ -1225,7 +1225,7 @@
   },
   "Buoy Base G - Underside": {
     "connects_to": [],
-    "requires": ""
+    "requires": "|Has Swim|"
   },
   "Bowser Jr.'s Airship Armada": {
     "connects_to": [
@@ -1733,7 +1733,7 @@
     "connects_to": [
       "Dusty Dune 1 - Sand Tower Top"
     ],
-    "requires": "|Jump Height 3| or ({medium_logic()} and |Has Ledge Grab| and (|Jump Height 2| or |Has Long Jump|)) or (hard_logic() and |Has Ledge Grab|)"
+    "requires": "|Jump Height 3| or ({medium_logic()} and |Has Ledge Grab| and (|Jump Height 2| or |Has Long Jump|)) or ({hard_logic()} and |Has Ledge Grab|)"
   },
   "Dusty Dune 1 - Sand Tower Top": {
     "connects_to": [],
@@ -2282,6 +2282,10 @@
     ],
     "requires": ""
   },
+  "Sea Slide 3 - Ocean Ring": {
+    "connects_to": [],
+    "requires": "|Has Swim|"
+  },
   "Sea Slide 3 - Red Starshroom": {
     "connects_to": [],
     "requires": "|Has Cannon Permit| and (|Has Swim| or ((|Has Long Jump| or (|Has Air Spin| and {hard_logic()})) and |Bee Crystals| and {medium_logic()}))"
@@ -2294,11 +2298,17 @@
     "connects_to": [],
     "requires": "|Has Bee| and (|Can Break Crates| or |Has Koopa Shell|) and (|Has Swim| or (|Has Long Jump| and {medium_logic()} and |Can Break Crates|) or (|Has Air Spin| and {hard_logic()}))"
   },
-  "Sea Slide C - Ocean Ring": {
-    "connects_to": [],
+  "Sea Slide C - Ocean Ring Start": {
+    "connects_to": [
+      "Sea Slide C - Ocean Ring"
+    ],
     "requires": "{can_access_comet(2, Sea Slide)}"
   },
-  "Sea Slide P - Ocean Ring": {
+  "Sea Slide C - Ocean Ring": {
+    "connects_to": [],
+    "requires": "|Has Swim| and (|Has Koopa Shell| or |Has Swim Spin|)"
+  },
+  "Sea Slide P - Ocean Ring Start": {
     "connects_to": [
       "Sea Slide P - Clouds",
       "Sea Slide P - Palm Trees",
@@ -2369,7 +2379,7 @@
   },
   "Toy Time 1 - Bonus Room": {
     "connects_to": [],
-    "requires": "(((|Has Air Spin| and {medium_logic()}) or ({hard_logic()} and |Has Ground Spin|)) and ((|Jump Height 5| and (|Has Air Spin| or |Has Ledge Grab)) or |Can Wall Spin| or (|Can Back or Sideflip| and {medium_logic()}))) or |Has Spring|"
+    "requires": "(((|Has Air Spin| and {medium_logic()}) or ({hard_logic()} and |Has Ground Spin|)) and ((|Jump Height 5| and (|Has Air Spin| or |Has Ledge Grab|)) or |Can Wall Spin| or (|Can Back or Sideflip| and {medium_logic()}))) or |Has Spring|"
   },
   "Toy Time 1 - Conveyors Top": {
     "connects_to": [
@@ -2746,7 +2756,8 @@
   },
   "Deep Dark 2 - Lake Cliffs Lower": {
     "connects_to": [
-      "Deep Dark 2 - Lake Cliffs Upper"
+      "Deep Dark 2 - Lake Cliffs Upper",
+      "Deep Dark 2 - Cheep Cheep Planet"
     ],
     "requires": "",
     "entrance_requires": {
@@ -2783,7 +2794,7 @@
     ],
     "requires": "",
     "entrance_requires": {
-      "Deep Dark 2 - Lake Cliffs Lower": "|Has Wall Spin| and {medium_logic()} and (|Has Climb| or ({medium_logic()} and |Narrow Jump 3|)) and (|Has Long Jump| or |Has Air Spin| or |Has Climb|))",
+      "Deep Dark 2 - Lake Cliffs Lower": "|Has Wall Spin| and {medium_logic()} and (|Has Climb| or ({medium_logic()} and |Narrow Jump 3|)) and (|Has Long Jump| or |Has Air Spin| or |Has Climb|)",
       "Deep Dark 2 - Lake Cliffs Top Intermediate": "(|Can Back or Sideflip| and |Can Wall Spin|) or |Has Climb|"
     }
   },

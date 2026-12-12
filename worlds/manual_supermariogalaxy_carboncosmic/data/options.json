@@ -107,7 +107,8 @@
     },
     "purple_coinsanity": {
       "description": [
-        "Receive checks for collecting Purple Coins."
+        "Receive checks for collecting Purple Coins.",
+        "Currently does nothing, as purple coin checks haven't been updated for the new items."
       ],
       "display_name": "Purple Coin Checks",
       "type": "Toggle",
@@ -119,11 +120,11 @@
       "description": [
         "How many purple coin items are needed to collect a purple coin star.",
         "Maximum 100, minimum 0. Default is 50.",
-        "Warning: High values combined with low coin bundle amounts can slow down generation significantly."
+        "Currently does nothing."
       ],
       "display_name": "Purple Coin Count",
       "range_start": 0,
-      "default": 50,
+      "default": 0,
       "range_end": 100,
       "group": "Randomization Options"
     },
@@ -131,7 +132,8 @@
       "type": "Choice",
       "description": [
         "Whether Purple Coin items should be bundled or not.",
-        "Available values are off (or 1), 5, 10, 20, and 100."
+        "Available values are off (or 1), 5, 10, 20, and 100.",
+        "Currently does nothing, as there is no purple coinsanity."
       ],
       "display_name": "Purple Coin Bundles",
       "values": {
@@ -172,9 +174,10 @@
     },
     "progressive_movement": {
       "description": [
-        "Whether Triple Jump and Spin are split into two Progressive items",
-        "Spin will split into ground and underwater spins, and then air spins.",
-        "Triple Jump will split into Double Jump and Triple Jump."
+        "Whether Triple Jump, Swim, and Spin are split into two Progressive items each.",
+        "Spin will split into ground spins and air spins.",
+        "Triple Jump will split into Double Jump and Triple Jump.",
+        "Swim will split into regular swimming and underwater spins."
       ],
       "display_name": "Progressive Movement",
       "type": "Toggle",
@@ -184,8 +187,8 @@
     "mechanic_randomization": {
       "description": [
         "Access to various different level mechanics will be randomized in the multiworld.",
-        "These include: Pull Stars, Sling Pods, Koopa Shells, Bolts and Valves, the Star Ball, Bubbles, Manta Surfing,",
-        "Floaty Fluff, Tornadoes, Bob-omb explosions, and Cannons."
+        "These include: Pull Stars, Sling Pods, Koopa Shells, Bolts and Valves, the Star Ball, Bubbles, Ray Surfing,",
+        "Floaty Fluff, Tornadoes, and Cannons."
       ],
       "display_name": "Mechanic Randomization",
       "type": "Toggle",
