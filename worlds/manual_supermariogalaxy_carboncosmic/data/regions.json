@@ -271,7 +271,7 @@
     "requires": "",
     "exit_requires": {
       "Honeyhive 1 - Pond Ledge": "(|Has Air Spin| and {medium_logic()}) or (|Has Ground Spin| and {hard_logic()}) or |Has Bee|",
-      "Honeyhive 1 - Behind the Waterfall": "|Can Wall Spin| or |Has Triple Jump| or |Has Bee| or |Narrow Jump 5| or |Can Long Spin| or ({hard_logic()} and |Has Ledge Grab|)",
+      "Honeyhive 1 - Behind the Waterfall": "|Can Wall Spin| or |Has Triple Jump| or |Has Bee| or |Narrow Jump 5| or |Can Long Spin| or ((|Has Sideflip| or |Jump Height 4|) and |Has Ledge Grab|) or ({hard_logic()} and |Has Ledge Grab|)",
       "Honeyhive 1 - Right Ledge": "|Has Wall Jump|"
     }
   },
@@ -288,7 +288,7 @@
     ],
     "requires": "",
     "exit_requires": {
-      "Honeyhive 1 - Behind the Waterfall": "|Has Long Jump| or {hard_logic()} or |Has Air Spin|",
+      "Honeyhive 1 - Behind the Waterfall": "|Has Long Jump| or {medium_logic()} or |Has Air Spin|",
       "Honeyhive 1 - Cliff Path": "|Can Wall Spin| and {medium_logic()}"
     }
   },
@@ -317,7 +317,7 @@
     "connects_to": [
       "Honeyhive 1 - Flower Lake"
     ],
-    "requires": "|Has Bee| or (|Jump Height 5| and |Has Air Spin|) or |Can Wall Spin|"
+    "requires": "|Has Bee| or (|Jump Height 5| and |Has Air Spin|) or |Can Wall Spin| or ({medium_logic()} and |Has Air Spin| and |Has Ledge Grab|)"
   },
   "Honeyhive 1 - Flower Lake": {
     "connects_to": [
@@ -420,7 +420,7 @@
     "requires": "",
     "exit_requires": {
       "Honeyhive 3 - Pond Ledge": "",
-      "Honeyhive 3 - Behind the Waterfall": "|Can Wall Spin| or |Has Triple Jump| or |Narrow Jump 5| or |Can Long Spin|",
+      "Honeyhive 3 - Behind the Waterfall": "|Can Wall Spin| or |Has Triple Jump| or |Has Bee| or |Narrow Jump 5| or |Can Long Spin| or ((|Has Sideflip| or |Jump Height 4|) and |Has Ledge Grab|)",
       "Honeyhive 3 - Right Ledge": "|Has Wall Jump|",
       "Honeyhive 3 - Back Path": "|Has Air Spin| and {hard_logic()}"
     }
@@ -438,7 +438,7 @@
     ],
     "requires": "",
     "exit_requires": {
-      "Honeyhive 3 - Behind the Waterfall": "|Has Long Jump| or {hard_logic()} or |Has Air Spin| or |Bee Crystals|",
+      "Honeyhive 3 - Behind the Waterfall": "|Has Long Jump| or {medium_logic()} or |Has Air Spin| or |Bee Crystals|",
       "Honeyhive 3 - Cliff Path": "|Can Wall Spin| and {medium_logic()}"
     }
   },
@@ -471,7 +471,7 @@
     ],
     "requires": "",
     "entrance_requires": {
-      "Honeyhive 3 - Behind the Waterfall": "|Bee Crystals| or |Jump Height 5| or |Can Wall Spin|",
+      "Honeyhive 3 - Behind the Waterfall": "|Bee Crystals| or (|Jump Height 5| and |Has Air Spin|) or |Can Wall Spin|",
       "Honeyhive 3 - Start": "|Has Air Spin| and {hard_logic()}"
     }
   },
@@ -1257,7 +1257,7 @@
     "connects_to": [
       "Airship Armada - Moving Platform"
     ],
-    "requires": "|Has Cannon Permit|"
+    "requires": "|Has Cannon Permit| and (|Has Climb| or |Has Pull Stars|)"
   },
   "Airship Armada - Moving Platform": {
     "connects_to": [

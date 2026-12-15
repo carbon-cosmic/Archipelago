@@ -271,7 +271,7 @@
   },
   {
     "name": "Good Egg 2 - Pill Planet 1-Up",
-    "requires": "",
+    "requires": "|Has Ledge Grab| or |Jump Height 2|",
     "region": "Good Egg 2 - Pill Planet",
     "category": [
       "Terrace",
@@ -601,7 +601,7 @@
   },
   {
     "name": "Pull Star Path",
-    "requires": "",
+    "requires": "|Jump Height 2| or |Has Ledge Grab|",
     "region": "Space Junk 1 - Silver Stars",
     "category": [
       "Fountain",
@@ -661,7 +661,7 @@
   },
   {
     "name": "Pull Star Path Speed Run",
-    "requires": "",
+    "requires": "|Jump Height 2| or |Has Ledge Grab|",
     "region": "Space Junk C - Silver Stars",
     "category": [
       "Fountain",
@@ -1071,7 +1071,7 @@
   },
   {
     "name": "Beach Bowl - Waterfall Bonus Room ? Coin",
-    "requires": "|Has Wall Jump| or ((|Has Triple Jump| or |Has Air Spin|) and (|Has Sideflip| or (|Has Backflip| and ({hard_logic()} or |Has Air Spin|))))",
+    "requires": "|Has Wall Jump| or ((|Has Triple Jump| or |Has Air Spin|) and {hard_logic()} and (|Has Sideflip| or (|Has Backflip| and ({hard_logic()} or |Has Air Spin|))))",
     "region": "Beach Bowl - Waterfall Bonus Room",
     "category": [
       "Kitchen",
@@ -3291,7 +3291,7 @@
   },
   {
     "name": "Guppy and the Underground Lake",
-    "requires": "|Has Koopa Shell| or |Has Ground Spin| or {medium_logic()}",
+    "requires": "|Has Swim| and (|Has Koopa Shell| or |Has Ground Spin| or {medium_logic()})",
     "region": "Deep Dark 3 - Underground Lake",
     "category": [
       "Garden",
